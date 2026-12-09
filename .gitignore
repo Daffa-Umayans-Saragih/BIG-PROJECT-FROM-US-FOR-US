@@ -2,3 +2,7 @@
 .browser_profile/
 __pycache__/
 *.pyc
+Informasi/gemini_website/
+Informasi/antigravity/
+docs/PRE_MIGRATION_ANALYSIS.md
+docs/PRE_MIGRATION_EVIDENCE_MATRIX.json

@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import copy
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -15,6 +17,8 @@ if str(ROOT) not in sys.path:
 MASTER_JSON = ROOT / "Informasi" / "master_data" / "master_ycist.json"
 STATS_JSON = ROOT / "Informasi" / "master_data" / "laporan_akhir" / "analisis_statistik_dan_nilai.json"
 OUT_HTML = ROOT / "Informasi" / "master_data" / "laporan_akhir" / "dashboard_mitra_ycist_final.html"
+ROOT_INDEX_HTML = ROOT / "index.html"
+ROOT_BUKTI_PREFIX = "./Informasi/master_data/laporan_akhir/bukti_file/"
 
 BANNED_HTML_TOKENS = [
     "drive.google.com",
@@ -2007,17 +2011,62 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 """
 
 
-def main() -> None:
-    payload = build_dashboard_payload()
+def rewrite_payload_for_root(payload: Dict[str, Any]) -> Dict[str, Any]:
+    """Deep-copy payload and rewrite ./bukti_file/ paths for root ./index.html serving."""
+    root_payload = copy.deepcopy(payload)
+    for log in root_payload.get("logs", []):
+        for f in log.get("evidenceFiles", []):
+            rp = f.get("relative_path", "")
+            assert rp.startswith("./bukti_file/"), f"Unexpected relative_path in {log.get('collabId')}: {rp}"
+            f["relative_path"] = ROOT_BUKTI_PREFIX + rp[len("./bukti_file/"):]
+    return root_payload
+
+
+def verify_case_sensitive_evidence_paths(payload: Dict[str, Any], base_dir: Path) -> int:
+    """Verify every evidence file path exists on disk with exact case-sensitive segment matching."""
+    verified = 0
+    for log in payload.get("logs", []):
+        for f in log.get("evidenceFiles", []):
+            rp = f.get("relative_path", "")
+            rel_clean = rp[2:] if rp.startswith("./") else rp
+            parts = [seg for seg in rel_clean.replace("\\", "/").split("/") if seg]
+            cur = base_dir
+            for part in parts:
+                entries = os.listdir(cur)
+                assert part in entries, f"Case/path mismatch for {log.get('collabId')} segment '{part}' in '{cur}'"
+                cur = cur / part
+            assert cur.is_file() and cur.stat().st_size > 0, f"Invalid or empty evidence file: {cur}"
+            verified += 1
+    return verified
+
+
+def render_and_validate_html(payload: Dict[str, Any], out_path: Path, base_dir: Path) -> int:
+    """Verify paths, inject payload JSON, check privacy tokens, and write HTML output."""
+    verified_count = verify_case_sensitive_evidence_paths(payload, base_dir)
     payload_json = json.dumps(payload, ensure_ascii=False)
     html_out = HTML_TEMPLATE.replace("__DASHBOARD_PAYLOAD_JSON__", payload_json)
 
     for tok in BANNED_HTML_TOKENS:
         assert tok.lower() not in html_out.lower(), f"BANNED TOKEN FOUND IN HTML: {tok}"
 
-    OUT_HTML.parent.mkdir(parents=True, exist_ok=True)
-    OUT_HTML.write_text(html_out, encoding="utf-8")
-    print(f"DASHBOARD_BUILT: {OUT_HTML} ({OUT_HTML.stat().st_size:,} bytes)")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(html_out, encoding="utf-8")
+    return verified_count
+
+
+def main() -> None:
+    payload = build_dashboard_payload()
+    verified_sub = render_and_validate_html(payload, OUT_HTML, OUT_HTML.parent)
+    print(f"DASHBOARD_BUILT: {OUT_HTML} ({OUT_HTML.stat().st_size:,} bytes, verified_files={verified_sub})")
+
+    root_payload = rewrite_payload_for_root(payload)
+    for log in root_payload.get("logs", []):
+        for f in log.get("evidenceFiles", []):
+            assert not f.get("relative_path", "").startswith("./bukti_file/"), "Unrewritten relative_path remained"
+    verified_root = render_and_validate_html(root_payload, ROOT_INDEX_HTML, ROOT)
+    root_html = ROOT_INDEX_HTML.read_text(encoding="utf-8")
+    assert "<base " not in root_html.lower(), "Unexpected <base> tag found in root index.html"
+    print(f"ROOT_INDEX_BUILT: {ROOT_INDEX_HTML} ({ROOT_INDEX_HTML.stat().st_size:,} bytes, verified_files={verified_root})")
 
 
 if __name__ == "__main__":
