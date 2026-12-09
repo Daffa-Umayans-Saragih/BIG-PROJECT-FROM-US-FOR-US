@@ -128,6 +128,8 @@ def compute_scope_stats(partners_sub: List[Dict[str, Any]], logs_sub: List[Dict[
     ev_counts = Counter(p["tingkat_bukti"] for p in partners_sub)
     last_year_counts = Counter(str(p.get("tahun_terakhir", "")) for p in partners_sub if p.get("tahun_terakhir"))
     activity_counts = Counter(p.get("indikasi_aktivitas", DEFAULT_STR) for p in partners_sub)
+    id_partner_counts = Counter(p.get("jenis_identifikasi", DEFAULT_STR) for p in partners_sub)
+    id_log_counts = Counter(str(r.get("jenis_identifikasi", DEFAULT_STR)) for r in logs_sub)
     allowed_cids = {str(r["collab_id"]) for r in logs_sub}
 
     top_p = sorted(
@@ -139,6 +141,8 @@ def compute_scope_stats(partners_sub: List[Dict[str, Any]], logs_sub: List[Dict[
                 "tier_relasi": p["tier_relasi"],
                 "entitas_penghubung": p["entitas_penghubung"],
                 "tingkat_bukti": p["tingkat_bukti"],
+                "jenis_identifikasi": p.get("jenis_identifikasi", DEFAULT_STR),
+                "label_identifikasi": p.get("label_identifikasi", DEFAULT_STR),
                 "parent_entity": p.get("parent_entity"),
                 "awal_kerja_sama": p["awal_kerja_sama"],
                 "kolaborasi_terakhir": p.get("kolaborasi_terakhir", DEFAULT_STR),
@@ -165,6 +169,8 @@ def compute_scope_stats(partners_sub: List[Dict[str, Any]], logs_sub: List[Dict[
         "partners_by_evidence_strength": dict(ev_counts),
         "partners_by_last_year": dict(sorted(last_year_counts.items(), key=lambda x: x[0], reverse=True)),
         "partners_by_activity_status": dict(activity_counts),
+        "partners_by_identification": dict(id_partner_counts),
+        "collaborations_by_identification": dict(id_log_counts),
         "collaborations_by_year": dict(sorted(year_counts.items())),
         "verified_time_span": {
             "earliest": sorted_dates[0] if sorted_dates else DEFAULT_STR,
@@ -299,6 +305,8 @@ def main() -> None:
             "visual_coverage_pct": ev_summary.get("visual_coverage_pct", 0.0),
         },
         "evidence_enrichment_summary": ev_summary,
+        "logo_enrichment_summary": master.get("logo_enrichment_summary", {}),
+        "identification_summary": master.get("identification_summary", {}),
         "tiered_scopes": {
             "scope_a_tier1_ycist_core": scope_a,
             "scope_b_tier1_to_3_ycist_reach": scope_b,
@@ -359,6 +367,20 @@ def main() -> None:
         md.append(f"- **Kalibrasi `tingkat_bukti` Pasca-Pengayaan (Zero Fabrication):** **`{len(ev_summary.get('upgraded_partners', []))}`** mitra mengalami peningkatan status berdasarkan verifikasi pos/berita independen (`STRONG_MULTI_SOURCE`: `{ev_summary.get('evidence_strength_counts', {}).get('STRONG_MULTI_SOURCE', 37)}`, `MODERATE_DUAL_SOURCE`: `{ev_summary.get('evidence_strength_counts', {}).get('MODERATE_DUAL_SOURCE', 2)}`, `THIN_SINGLE_SOURCE`: `{ev_summary.get('evidence_strength_counts', {}).get('THIN_SINGLE_SOURCE', 7)}`).")
         md.append("")
 
+    id_sum = master.get("identification_summary", {})
+    if id_sum:
+        id_labels = id_sum.get("labels", {})
+        p_id_cnts = id_sum.get("partners_by_jenis_identifikasi", {})
+        l_id_cnts = id_sum.get("logs_by_jenis_identifikasi", {})
+        md.append("### Distribusi Jejak Identifikasi & Keterkaitan Langsung YCIST")
+        md.append("| Kode Jalur Identifikasi | Label Kategori | Jumlah Mitra (46) | Jumlah Log (82) |")
+        md.append("|---|---|---:|---:|")
+        for code in id_sum.get("priority_order", ["IG_RESMI_COLLAB", "IG_TAGGED_MENTION", "MEDIA_WEB_EKSPLISIT", "JEJARING_EKOSISTEM"]):
+            md.append(f"| `{code}` | {md_cell(id_labels.get(code, code))} | {p_id_cnts.get(code, 0)} | {l_id_cnts.get(code, 0)} |")
+        md.append("")
+        md.append("- **Rincian Klasifikasi Tautan Bukti (`interaction_type`, total 628 instansi):** " + ", ".join(f"{k}: `{v}`" for k, v in id_sum.get("links_by_interaction_type", {}).items()) + ".")
+        md.append("")
+
     md.append("### Sebaran Tahunan Aktivitas per Tier (2020–2026)")
     md.append("| Tahun | Tier 1 (Inti YCIST) | Tier 2 (Kampus) | Tier 3 (Sekolah & Media) | Subtotal Langsung YCIST (Tier 1–3) | Tier 4A (Ekosistem YPSIM/USTB) | Total Ekosistem (Tier 1–4A) |")
     md.append("|---|---:|---:|---:|---:|---:|---:|")
@@ -391,7 +413,7 @@ def main() -> None:
         for p in tier_partners:
             parent_note = f" *(Sub-unit di bawah induk: **{p['parent_entity']}**)*" if p.get("parent_entity") else ""
             md.append(f"#### {p['partner_id']} — {p['nama_mitra']}{parent_note}")
-            md.append(f"- **Tier & Penghubung:** `{p['tier_relasi']}` • Penghubung: `{p['entitas_penghubung']}` • Tingkat Bukti: `{p['tingkat_bukti']}`")
+            md.append(f"- **Tier & Penghubung:** `{p['tier_relasi']}` • Penghubung: `{p['entitas_penghubung']}` • Tingkat Bukti: `{p['tingkat_bukti']}` • Jejak Identifikasi: `{p.get('label_identifikasi', DEFAULT_STR)}` (`{p.get('jenis_identifikasi', DEFAULT_STR)}`)")
             md.append(f"- **Alias / Variasi Nama:** {p['alias']}")
             md.append(f"- **Kategori:** {p['kategori']}")
             md.append(f"- **Awal Kerja Sama Tercatat:** `{p['awal_kerja_sama']}`")

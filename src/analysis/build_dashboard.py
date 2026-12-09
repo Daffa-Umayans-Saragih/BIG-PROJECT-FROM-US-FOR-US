@@ -122,6 +122,8 @@ def build_dashboard_payload() -> Dict[str, Any]:
                 "type": c["bentuk_kerja_sama"],
                 "tier": c["tier_relasi"],
                 "connector": c["entitas_penghubung"],
+                "idType": c.get("jenis_identifikasi", "MEDIA_WEB_EKSPLISIT"),
+                "idLabel": c.get("label_identifikasi", "Berita / Web Sebut YCIST"),
                 "linkCount": len(ev_links),
                 "fileCount": len(ev_files),
                 "isInternalArchive": is_internal_only,
@@ -133,6 +135,8 @@ def build_dashboard_payload() -> Dict[str, Any]:
                 "partner": c["nama_mitra"],
                 "tier": c["tier_relasi"],
                 "connector": c["entitas_penghubung"],
+                "idType": c.get("jenis_identifikasi", "MEDIA_WEB_EKSPLISIT"),
+                "idLabel": c.get("label_identifikasi", "Berita / Web Sebut YCIST"),
                 "program": c["nama_program"],
                 "date": c["tanggal_pelaksanaan"],
                 "dateSortKey": to_std_date_key(c["tanggal_pelaksanaan"]),
@@ -183,6 +187,9 @@ def build_dashboard_payload() -> Dict[str, Any]:
             "website": p["website_resmi"],
             "social": p["akun_sosmed"],
             "status": p["status_verifikasi"],
+            "idType": p.get("jenis_identifikasi", "MEDIA_WEB_EKSPLISIT"),
+            "idLabel": p.get("label_identifikasi", "Berita / Web Sebut YCIST"),
+            "idTrail": p.get("daftar_jalur_identifikasi", []),
             "logoPath": p.get("logo_path") or None,
             "logoSourceUrl": p.get("logo_source_url") or None,
             "programs": programs,
@@ -196,6 +203,7 @@ def build_dashboard_payload() -> Dict[str, Any]:
         "privacyAudit": master.get("privacy_sanitization_audit", {}),
         "evidenceSummary": master.get("evidence_enrichment_summary", {}),
         "logoSummary": master.get("logo_enrichment_summary", {}),
+        "identificationSummary": master.get("identification_summary", {}),
         "yearly": yearly,
         "partners": partners_js,
         "logs": logs_js,
@@ -613,6 +621,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 </div>
 
                 <div class="flex flex-nowrap overflow-x-auto no-scrollbar pb-1 md:flex-wrap md:overflow-visible md:pb-0 gap-2 items-center pt-1" id="profileLastYearBar"></div>
+                <div class="flex flex-nowrap overflow-x-auto no-scrollbar pb-1 md:flex-wrap md:overflow-visible md:pb-0 gap-2 items-center pt-1" id="profileIdTrailBar"></div>
 
                 <div class="hidden flex-col md:flex-row md:flex-wrap gap-2.5 items-stretch md:items-center" id="logFilterBar">
                     <select id="logSortSelect" class="w-full md:w-auto min-h-[42px] px-3 py-2 rounded-lg text-base md:text-xs font-bold bg-[#EBF4FC] text-[#0A2463] border border-[#BFD9F2]">
@@ -626,6 +635,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <option value="Tier 3">Tier 3 Sekolah/Media (18)</option>
                         <option value="Tier 4A">Tier 4A YPSIM 2022 (7)</option>
                     </select>
+                    <select id="logIdTrailSelect" class="w-full md:w-auto min-h-[42px] px-3 py-2 rounded-lg text-base md:text-xs font-bold bg-[#F0F5FA] text-[#0A2463] border border-[#CBD5E1]"></select>
                     <div class="flex flex-nowrap overflow-x-auto no-scrollbar pb-1 md:flex-wrap md:overflow-visible md:pb-0 gap-1.5 items-center">
                         <button data-year="ALL" class="year-btn active shrink-0 whitespace-nowrap min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-bold bg-[#1E56A0] text-white transition">Semua</button>
                         <button data-year="2026" class="year-btn shrink-0 whitespace-nowrap min-h-[38px] px-3 py-1.5 rounded-lg text-xs font-bold bg-[#F0F5FA] text-[#334155] transition">2026</button>
@@ -1416,11 +1426,60 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         let activeView = 'profiles';
         let selectedProfileFilter = 'ALL';
         let selectedLastYear = 'ALL';
+        let selectedIdTrail = 'ALL';
         let selectedProfileSort = 'last_desc';
         let selectedLogTier = 'ALL';
+        let selectedLogIdTrail = 'ALL';
         let selectedYear = 'ALL';
         let selectedLogSort = 'desc';
         let searchKeyword = '';
+
+        const ID_TYPE_ORDER = ['IG_RESMI_COLLAB', 'IG_TAGGED_MENTION', 'MEDIA_WEB_EKSPLISIT', 'JEJARING_EKOSISTEM'];
+        const ID_TYPE_META = {
+            'IG_RESMI_COLLAB': {
+                icon: '📸',
+                shortLabel: 'IG Resmi / Collab',
+                fullLabel: 'IG Resmi / Collab YCIST',
+                lightCls: 'bg-indigo-50 text-indigo-800 border-indigo-200',
+                darkHeaderCls: 'bg-indigo-400/25 text-indigo-100 border-indigo-300/40'
+            },
+            'IG_TAGGED_MENTION': {
+                icon: '🏷️',
+                shortLabel: 'IG Tagged',
+                fullLabel: 'IG Tagged / Mention YCIST',
+                lightCls: 'bg-sky-50 text-sky-800 border-sky-200',
+                darkHeaderCls: 'bg-sky-400/25 text-sky-100 border-sky-300/40'
+            },
+            'MEDIA_WEB_EKSPLISIT': {
+                icon: '📰',
+                shortLabel: 'Berita / Web',
+                fullLabel: 'Berita / Web Sebut YCIST',
+                lightCls: 'bg-teal-50 text-teal-800 border-teal-200',
+                darkHeaderCls: 'bg-teal-400/25 text-teal-100 border-teal-300/40'
+            },
+            'JEJARING_EKOSISTEM': {
+                icon: '🏛️',
+                shortLabel: 'Jejaring Ekosistem',
+                fullLabel: 'Jejaring Ekosistem / Arsip',
+                lightCls: 'bg-amber-50 text-amber-800 border-amber-200',
+                darkHeaderCls: 'bg-amber-400/25 text-amber-100 border-amber-300/40'
+            }
+        };
+        const INTERACTION_TYPE_META = {
+            'Pos Resmi / Collab IG YCIST': { icon: '📸', cls: 'bg-indigo-50 text-indigo-800 border-indigo-200' },
+            'IG Tagged / Mention YCIST': { icon: '🏷️', cls: 'bg-sky-50 text-sky-800 border-sky-200' },
+            'Pos Sosmed Mitra': { icon: '📱', cls: 'bg-fuchsia-50 text-fuchsia-800 border-fuchsia-200' },
+            'Berita / Web Sebut YCIST': { icon: '📰', cls: 'bg-teal-50 text-teal-800 border-teal-200' },
+            'Jejaring Ekosistem / Arsip': { icon: '🏛️', cls: 'bg-amber-50 text-amber-800 border-amber-200' }
+        };
+
+        function renderIdBadge(idType, darkMode = false, useFullLabel = false) {
+            const meta = ID_TYPE_META[idType] || ID_TYPE_META['MEDIA_WEB_EKSPLISIT'];
+            const cls = darkMode ? meta.darkHeaderCls : meta.lightCls;
+            const txt = useFullLabel ? meta.fullLabel : meta.shortLabel;
+            const sz = darkMode ? 'px-2.5 py-0.5 text-[11px]' : 'px-2 py-0.5 text-[10px]';
+            return `<span class="inline-flex items-center gap-1 rounded-md font-bold border ${sz} ${cls}" title="${escHtml(meta.fullLabel)}">${meta.icon} ${escHtml(txt)}</span>`;
+        }
 
         const tierRankMap = { 'Tier 1': 1, 'Tier 2': 2, 'Tier 3': 3, 'Tier 4A': 4 };
         const recencyBadgeClass = {
@@ -1468,6 +1527,55 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         }
         buildLastYearChipBar();
 
+        function buildIdTrailChipBar() {
+            const bar = document.getElementById('profileIdTrailBar');
+            const labelPrefix = `<span class="shrink-0 whitespace-nowrap text-[11px] font-extrabold text-[#0A2463] mr-0.5">Jejak Identifikasi:</span>`;
+            const opts = ['ALL', ...ID_TYPE_ORDER];
+            const chips = opts.map(code => {
+                const cnt = code === 'ALL' ? partnersData.length : partnersData.filter(p => p.idType === code).length;
+                const isActive = code === selectedIdTrail;
+                const meta = ID_TYPE_META[code];
+                const txt = code === 'ALL' ? `Semua (${cnt})` : `${meta.icon} ${meta.fullLabel} (${cnt})`;
+                return `<button type="button" data-id-trail="${code}" class="id-trail-btn shrink-0 whitespace-nowrap min-h-[38px] inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-bold transition ${
+                    isActive
+                        ? 'active bg-[#0A2463] text-white shadow-sm'
+                        : 'bg-[#F0F5FA] text-[#334155] border border-[#DCE6F2] hover:bg-[#E0ECF8]'
+                }">${txt}</button>`;
+            }).join('');
+            bar.innerHTML = labelPrefix + chips;
+            bar.querySelectorAll('.id-trail-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    selectedIdTrail = this.getAttribute('data-id-trail');
+                    syncIdTrailChipStyles();
+                    renderPartnersGrid();
+                });
+            });
+
+            const logSel = document.getElementById('logIdTrailSelect');
+            const logOpts = [`<option value="ALL">Semua Jejak Identifikasi (${verifiedLogsData.length})</option>`];
+            ID_TYPE_ORDER.forEach(code => {
+                const meta = ID_TYPE_META[code];
+                const cnt = verifiedLogsData.filter(l => l.idType === code).length;
+                logOpts.push(`<option value="${code}">${meta.icon} ${meta.fullLabel} (${cnt})</option>`);
+            });
+            logSel.innerHTML = logOpts.join('');
+        }
+
+        function syncIdTrailChipStyles() {
+            document.querySelectorAll('.id-trail-btn').forEach(btn => {
+                const on = btn.getAttribute('data-id-trail') === selectedIdTrail;
+                btn.classList.toggle('active', on);
+                btn.classList.toggle('bg-[#0A2463]', on);
+                btn.classList.toggle('text-white', on);
+                btn.classList.toggle('shadow-sm', on);
+                btn.classList.toggle('bg-[#F0F5FA]', !on);
+                btn.classList.toggle('text-[#334155]', !on);
+                btn.classList.toggle('border', !on);
+                btn.classList.toggle('border-[#DCE6F2]', !on);
+            });
+        }
+        buildIdTrailChipBar();
+
         const tierBadgeClass = {
             'Tier 1': 'bg-[#EBF2FA] text-[#0A2463] border-[#BFD4EE]',
             'Tier 2': 'bg-[#E0F2FE] text-[#0369A1] border-[#BAE6FD]',
@@ -1495,6 +1603,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             document.getElementById('profileFilterBar').classList.toggle('hidden', viewName !== 'profiles');
             document.getElementById('profileSortWrap').classList.toggle('hidden', viewName !== 'profiles');
             document.getElementById('profileLastYearBar').classList.toggle('hidden', viewName !== 'profiles');
+            document.getElementById('profileIdTrailBar').classList.toggle('hidden', viewName !== 'profiles');
             document.getElementById('logFilterBar').classList.toggle('hidden', viewName !== 'logs');
             document.getElementById('logFilterBar').classList.toggle('flex', viewName === 'logs');
 
@@ -1508,7 +1617,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             selectedProfileFilter = filterVal;
             if (shouldScroll) {
                 selectedLastYear = 'ALL';
+                selectedIdTrail = 'ALL';
                 syncLastYearChipStyles();
+                syncIdTrailChipStyles();
             }
             document.querySelectorAll('.tier-btn').forEach(btn => {
                 const on = btn.getAttribute('data-filter') === filterVal;
@@ -1539,6 +1650,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 else if (selectedProfileFilter !== 'ALL') matchFilter = p.tier === selectedProfileFilter;
 
                 const matchLastYear = selectedLastYear === 'ALL' || String(p.lastYear) === selectedLastYear;
+                const matchIdTrail = selectedIdTrail === 'ALL' || p.idType === selectedIdTrail;
 
                 const matchSearch = !q ||
                     p.name.toLowerCase().includes(q) ||
@@ -1549,9 +1661,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                     p.lastCollab.toLowerCase().includes(q) ||
                     p.collabRange.toLowerCase().includes(q) ||
                     p.activityStatus.toLowerCase().includes(q) ||
+                    (p.idLabel && p.idLabel.toLowerCase().includes(q)) ||
                     (p.parentEntity && p.parentEntity.toLowerCase().includes(q)) ||
                     p.programs.some(prog => prog.toLowerCase().includes(q));
-                return matchFilter && matchLastYear && matchSearch;
+                return matchFilter && matchLastYear && matchIdTrail && matchSearch;
             });
 
             filtered.sort((a, b) => {
@@ -1577,7 +1690,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
             const fText = selectedProfileFilter === 'EDUCATION_ALL' ? 'Simpul Pendidikan Tier 1–3' : selectedProfileFilter;
             const yText = selectedLastYear === 'ALL' ? '' : ` • Tahun Terakhir ${selectedLastYear}`;
-            label.textContent = `Menampilkan ${filtered.length} dari ${partnersData.length} entitas (${fText}${yText})`;
+            const idText = selectedIdTrail === 'ALL' ? '' : ` • ${(ID_TYPE_META[selectedIdTrail]?.shortLabel || selectedIdTrail)}`;
+            label.textContent = `Menampilkan ${filtered.length} dari ${partnersData.length} entitas (${fText}${yText}${idText})`;
 
             if (!filtered.length) {
                 grid.innerHTML = '';
@@ -1618,6 +1732,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                                     <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold border ${tierBadgeClass[p.tier] || ''}">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
                                     <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border ${recencyBadgeClass[p.activityStatus] || 'bg-slate-100 text-slate-700 border-slate-200'}">${escHtml(p.activityStatus)}</span>
                                     <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border ${evBadgeClass[p.evidence] || ''}">${p.evidence === 'THIN_SINGLE_SOURCE' ? '⚠️ BUKTI TIPIS' : (p.evidence === 'STRONG_MULTI_SOURCE' ? '✓ MULTI-SUMBER' : 'DUAL-SUMBER')}</span>
+                                    ${renderIdBadge(p.idType, false, false)}
                                 </div>
                                 <h3 class="font-extrabold text-[#0A2463] text-[15px] sm:text-base leading-snug break-words">${escHtml(p.name)}</h3>
                             </div>
@@ -1710,14 +1825,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
             const filtered = verifiedLogsData.filter(l => {
                 const matchTier = selectedLogTier === 'ALL' || l.tier === selectedLogTier;
+                const matchIdTrail = selectedLogIdTrail === 'ALL' || l.idType === selectedLogIdTrail;
                 const matchYear = selectedYear === 'ALL' || l.year === selectedYear;
                 const matchSearch = !q ||
                     l.partner.toLowerCase().includes(q) ||
                     l.program.toLowerCase().includes(q) ||
                     l.type.toLowerCase().includes(q) ||
                     l.date.toLowerCase().includes(q) ||
+                    (l.idLabel && l.idLabel.toLowerCase().includes(q)) ||
                     l.connector.toLowerCase().includes(q);
-                return matchTier && matchYear && matchSearch;
+                return matchTier && matchIdTrail && matchYear && matchSearch;
             });
 
             const sortSign = selectedLogSort === 'asc' ? 1 : -1;
@@ -1743,9 +1860,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <span class="inline-block px-2 py-0.5 rounded bg-[#EBF2FA] text-[#0A2463] font-extrabold text-[11px]">${escHtml(l.collabId)}</span>
                         <div class="text-[11px] font-semibold text-[#334155] mt-1">${escHtml(l.date)}</div>
                     </td>
-                    <td class="px-4 py-3 align-top">
+                    <td class="px-4 py-3 align-top space-y-1">
                         <span class="inline-block px-2 py-0.5 rounded border text-[10px] font-extrabold ${tierBadgeClass[l.tier] || ''}">${escHtml(l.tier)}</span>
-                        <div class="text-[11px] text-[#475569] mt-1">${escHtml(l.connector)}</div>
+                        <div class="text-[11px] text-[#475569]">${escHtml(l.connector)}</div>
+                        <div>${renderIdBadge(l.idType, false, false)}</div>
                     </td>
                     <td class="px-4 py-3 align-top">
                         <button type="button" onclick="openPartnerModal('${escHtml(l.partnerId)}')" class="flex items-center gap-2.5 min-w-0 text-left group w-full">
@@ -1773,6 +1891,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <div class="flex flex-wrap items-center gap-1.5">
                             <span class="px-2 py-0.5 rounded bg-[#0A2463] text-white font-extrabold text-[11px]">${escHtml(l.collabId)}</span>
                             <span class="px-2 py-0.5 rounded border text-[11px] font-extrabold ${tierBadgeClass[l.tier] || ''}">${escHtml(l.tier)}</span>
+                            ${renderIdBadge(l.idType, false, false)}
                             <span class="text-[11px] font-semibold text-[#475569]">${escHtml(l.connector)}</span>
                         </div>
                         <span class="text-xs font-extrabold text-[#0A2463]">${escHtml(l.date)}</span>
@@ -1850,6 +1969,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
                             <span class="px-2.5 py-0.5 rounded-md text-[11px] font-extrabold bg-white/15 text-white border border-white/25">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
                             <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-[#00B4D8]/25 text-[#E0F2FE] border border-[#90E0EF]/40">${escHtml(p.evidence)}</span>
+                            ${renderIdBadge(p.idType, true, true)}
                             ${p.parentEntity ? `<span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-indigo-500/30 text-indigo-100 border border-indigo-300/40">Induk: ${escHtml(p.parentEntity)}</span>` : ''}
                         </div>
                         <h3 class="text-base sm:text-xl font-extrabold text-white leading-snug break-words">${escHtml(p.name)}</h3>
@@ -1932,6 +2052,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                                             <span class="px-2 py-0.5 rounded bg-[#0A2463] text-white font-extrabold">${safeCid}</span>
                                             <span class="px-2 py-0.5 rounded bg-white border border-[#DCE6F2] font-bold text-[#334155]">${escHtml(c.date)}</span>
                                             <span class="px-2 py-0.5 rounded border font-bold ${tierBadgeClass[c.tier] || ''}">${escHtml(c.tier)}</span>
+                                            ${renderIdBadge(c.idType, false, true)}
                                         </div>
                                         ${renderEvidenceButtons(c.collabId, c.linkCount || 0, c.fileCount || 0, c.isInternalArchive, false)}
                                     </div>
@@ -2009,11 +2130,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             } else {
                 body.innerHTML = shown.map(l => {
                     const pmeta = platformBadgeMeta[l.platform] || { icon: '🔗', cls: 'bg-slate-100 text-slate-800 border-slate-200' };
+                    const itype = l.interaction_type || 'Berita / Web Sebut YCIST';
+                    const imeta = INTERACTION_TYPE_META[itype] || INTERACTION_TYPE_META['Berita / Web Sebut YCIST'];
                     return `
                         <div class="bg-white rounded-xl border border-[#DCE6F2] p-4 shadow-sm hover:border-[#0096C7] transition space-y-2 min-w-0">
                             <div class="flex flex-wrap items-center justify-between gap-2">
                                 <div class="flex flex-wrap items-center gap-1.5 min-w-0">
                                     <span class="px-2.5 py-0.5 rounded-md border text-[11px] font-extrabold ${pmeta.cls}">${pmeta.icon} ${escHtml(l.platform || 'Website Resmi')}</span>
+                                    <span class="px-2 py-0.5 rounded-md border text-[11px] font-bold ${imeta.cls}">${imeta.icon} ${escHtml(itype)}</span>
                                     <span class="text-xs font-bold text-[#0A2463] break-all">${escHtml(l.domain || '')}</span>
                                     ${l.published_date ? `<span class="text-[11px] font-semibold text-[#64748B]">• ${escHtml(l.published_date)}</span>` : ''}
                                 </div>
@@ -2192,6 +2316,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         });
         document.getElementById('logTierSelect').addEventListener('change', e => {
             selectedLogTier = e.target.value;
+            renderLogsTable();
+        });
+        document.getElementById('logIdTrailSelect').addEventListener('change', e => {
+            selectedLogIdTrail = e.target.value;
             renderLogsTable();
         });
         document.querySelectorAll('.year-btn').forEach(btn => {

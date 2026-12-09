@@ -59,6 +59,9 @@ PROFIL_COLUMNS = [
     "kolaborasi_terakhir_sort_key",
     "rentang_kolaborasi",
     "indikasi_aktivitas",
+    "jenis_identifikasi",
+    "label_identifikasi",
+    "daftar_jalur_identifikasi",
     "deskripsi_organisasi",
     "tujuan_visi_misi",
     "motto",
@@ -75,6 +78,8 @@ LOG_COLUMNS = [
     "nama_mitra",
     "tier_relasi",
     "entitas_penghubung",
+    "jenis_identifikasi",
+    "label_identifikasi",
     "nama_program",
     "tanggal_pelaksanaan",
     "tahun",
@@ -90,6 +95,107 @@ LOG_COLUMNS = [
 ]
 
 TIER_ORDER = {"Tier 1": 1, "Tier 2": 2, "Tier 3": 3, "Tier 4A": 4}
+
+IDENTIFICATION_LABELS = {
+    "IG_RESMI_COLLAB": "IG Resmi / Collab YCIST",
+    "IG_TAGGED_MENTION": "IG Tagged / Mention YCIST",
+    "MEDIA_WEB_EKSPLISIT": "Berita / Web Sebut YCIST",
+    "JEJARING_EKOSISTEM": "Jejaring Ekosistem / Arsip",
+}
+IDENTIFICATION_PRIORITY = {
+    "IG_RESMI_COLLAB": 0,
+    "IG_TAGGED_MENTION": 1,
+    "MEDIA_WEB_EKSPLISIT": 2,
+    "JEJARING_EKOSISTEM": 3,
+}
+IG_SHORTCODE_RE = re.compile(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([A-Za-z0-9_-]+)", re.IGNORECASE)
+
+
+def load_local_ig_shortcode_index() -> Dict[str, Dict[str, Any]]:
+    """Load local Instagram archive posts indexed by shortcode without network calls."""
+    ig_files = sorted(IG_DIR.glob("*instagram_full.json"))
+    if not ig_files:
+        return {}
+    ig_raw = json.loads(ig_files[-1].read_text(encoding="utf-8"))
+    return {p["shortcode"]: p for p in ig_raw.get("posts", []) if p.get("shortcode")}
+
+
+def classify_evidence_link_interaction(
+    lnk: Dict[str, Any], collab_meta: Dict[str, Any], ig_by_sc: Dict[str, Dict[str, Any]]
+) -> str:
+    """Deterministically classify a single evidence link into YCIST interaction trail categories."""
+    cid = str(collab_meta.get("collab_id", ""))
+    tier = str(collab_meta.get("tier_relasi", ""))
+    conn = str(collab_meta.get("entitas_penghubung", "")).upper()
+    if cid == "CLB-056" or tier == "Tier 4A" or ("YCIST" not in conn):
+        return "Jejaring Ekosistem / Arsip"
+
+    url = str(lnk.get("url") or "").strip()
+    ulow = url.lower()
+    plat = str(lnk.get("platform") or "")
+    dom = str(lnk.get("domain") or "").lower()
+    title = str(lnk.get("title") or "").lower()
+    note = str(lnk.get("evidence_note") or "").lower()
+
+    if plat == "Instagram" or "instagram.com" in ulow:
+        ms = IG_SHORTCODE_RE.search(url)
+        if ms and ms.group(1) in ig_by_sc:
+            post = ig_by_sc[ms.group(1)]
+            sa = str(post.get("source_area") or "").lower()
+            pa = str(post.get("primary_author") or "").lower()
+            collabs = [str(x).lower().lstrip("@") for x in (post.get("author_and_collab_handles") or [])]
+            utags = [str(x).lower().lstrip("@") for x in (post.get("photo_usertags") or [])]
+            mentions = [str(x).lower().lstrip("@") for x in (post.get("mentions") or [])]
+            cap = str(post.get("caption") or "").lower()
+            if (
+                pa == "cahaya.inspirasi.sofyantan"
+                or "cahaya.inspirasi.sofyantan" in collabs
+                or "ycist_feed:@cahaya.inspirasi.sofyantan" in sa
+            ):
+                return "Pos Resmi / Collab IG YCIST"
+            if (
+                "ycist_tagged:@cahaya.inspirasi.sofyantan" in sa
+                or "cahaya.inspirasi.sofyantan" in utags
+                or "cahaya.inspirasi.sofyantan" in mentions
+                or "@cahaya.inspirasi.sofyantan" in cap
+            ):
+                return "IG Tagged / Mention YCIST"
+            return "Pos Sosmed Mitra"
+        if "cahaya.inspirasi.sofyantan" in ulow or "cahaya.inspirasi.sofyantan" in dom:
+            return "Pos Resmi / Collab IG YCIST"
+        if "@cahaya.inspirasi.sofyantan" in title or "@cahaya.inspirasi.sofyantan" in note:
+            return "IG Tagged / Mention YCIST"
+        return "Pos Sosmed Mitra"
+
+    if plat == "Facebook" or "facebook.com" in ulow:
+        if "cahaya.inspirasi" in ulow or "ycist" in ulow or "cahaya inspirasi sofyan tan" in dom:
+            return "Pos Resmi / Collab IG YCIST"
+        return "Pos Sosmed Mitra"
+
+    return "Berita / Web Sebut YCIST"
+
+
+def classify_collab_identification(
+    collab_meta: Dict[str, Any], tagged_links: List[Dict[str, Any]]
+) -> Tuple[str, str]:
+    """Assign primary jenis_identifikasi & human-readable label for a collaboration log."""
+    cid = str(collab_meta.get("collab_id", ""))
+    tier = str(collab_meta.get("tier_relasi", ""))
+    conn = str(collab_meta.get("entitas_penghubung", "")).upper()
+    if cid == "CLB-056" or tier == "Tier 4A" or ("YCIST" not in conn):
+        code = "JEJARING_EKOSISTEM"
+        return code, IDENTIFICATION_LABELS[code]
+
+    itypes = {str(l.get("interaction_type", "")) for l in tagged_links}
+    if "Pos Resmi / Collab IG YCIST" in itypes:
+        code = "IG_RESMI_COLLAB"
+    elif "IG Tagged / Mention YCIST" in itypes:
+        code = "IG_TAGGED_MENTION"
+    elif "Berita / Web Sebut YCIST" in itypes or "Pos Sosmed Mitra" in itypes:
+        code = "MEDIA_WEB_EKSPLISIT"
+    else:
+        code = "JEJARING_EKOSISTEM"
+    return code, IDENTIFICATION_LABELS[code]
 
 BANNED_PRIVACY_TOKENS = [
     "drive.google.com",
@@ -1339,6 +1445,7 @@ def main() -> None:
         })
 
     # Sort logs chronologically across 2020-2026
+    ig_by_sc = load_local_ig_shortcode_index()
     sorted_collabs = sorted(
         grouped_collabs.values(),
         key=lambda g: (date_sort_key(g["tanggal_pelaksanaan"]), TIER_ORDER.get(g["tier_relasi"], 9), partner_id_map.get(g["nama_mitra"], "MTR-999"), g["nama_program"].lower()),
@@ -1350,8 +1457,16 @@ def main() -> None:
         pid = partner_id_map[g["nama_mitra"]]
         enr = enriched_items.get(cid, {})
         is_san_gm04 = (cid == "CLB-056") or (SANITIZED_GM04_LABEL in g["url_sumber"])
-        ev_links = [] if is_san_gm04 else enr.get("evidence_links", [])
+        raw_links = [] if is_san_gm04 else enr.get("evidence_links", [])
         ev_files = [] if is_san_gm04 else enr.get("evidence_files", [])
+
+        collab_meta = {"collab_id": cid, "tier_relasi": g["tier_relasi"], "entitas_penghubung": g["entitas_penghubung"]}
+        ev_links: List[Dict[str, Any]] = []
+        for lnk in raw_links:
+            lnk_copy = dict(lnk)
+            lnk_copy["interaction_type"] = classify_evidence_link_interaction(lnk_copy, collab_meta, ig_by_sc)
+            ev_links.append(lnk_copy)
+        jenis_id, label_id = classify_collab_identification(collab_meta, ev_links)
 
         synced_url = SANITIZED_GM04_LABEL if is_san_gm04 else (
             merge_pipe_values(g["url_sumber"], *[l.get("url", "") for l in ev_links]) if ev_links else g["url_sumber"]
@@ -1364,6 +1479,8 @@ def main() -> None:
             "nama_mitra": g["nama_mitra"],
             "tier_relasi": g["tier_relasi"],
             "entitas_penghubung": g["entitas_penghubung"],
+            "jenis_identifikasi": jenis_id,
+            "label_identifikasi": label_id,
             "nama_program": g["nama_program"],
             "tanggal_pelaksanaan": g["tanggal_pelaksanaan"],
             "tahun": g["tahun"],
@@ -1383,6 +1500,21 @@ def main() -> None:
         json_row["evidence_links"] = ev_links
         json_row["evidence_files"] = ev_files
         collabs_by_partner.setdefault(pid, []).append(json_row)
+
+    # Aggregate identification trail onto partner profiles using strict priority order
+    partner_trails_map: Dict[str, List[str]] = {}
+    for pr in profil_rows:
+        pid = pr["partner_id"]
+        p_collabs = collabs_by_partner.get(pid, [])
+        trails = sorted(
+            {c["jenis_identifikasi"] for c in p_collabs if c.get("jenis_identifikasi")},
+            key=lambda code: IDENTIFICATION_PRIORITY.get(code, 9),
+        )
+        best_code = trails[0] if trails else "JEJARING_EKOSISTEM"
+        partner_trails_map[pid] = trails or [best_code]
+        pr["jenis_identifikasi"] = best_code
+        pr["label_identifikasi"] = IDENTIFICATION_LABELS[best_code]
+        pr["daftar_jalur_identifikasi"] = " | ".join(partner_trails_map[pid])
 
     # Write CSV outputs
     profil_csv = MASTER_DIR / "profil_mitra.csv"
@@ -1411,6 +1543,7 @@ def main() -> None:
         p_obj["tahun_terakhir"] = int(pr["tahun_terakhir"]) if str(pr["tahun_terakhir"]).isdigit() else 0
         p_obj["tahun_awal"] = int(pr["tahun_awal"]) if str(pr["tahun_awal"]).isdigit() else 0
         p_obj["parent_entity"] = parent_map.get(pr["nama_mitra"], None)
+        p_obj["daftar_jalur_identifikasi"] = partner_trails_map.get(pr["partner_id"], [pr["jenis_identifikasi"]])
         l_entry = logo_manifest.get(pr["partner_id"], {})
         lp = l_entry.get("logo_path")
         if lp and (MASTER_DIR / "laporan_akhir" / lp.lstrip("./")).exists():
@@ -1492,6 +1625,22 @@ def main() -> None:
         "upgraded_partners": upgraded_partners,
     }
 
+    links_by_interaction = Counter(
+        l.get("interaction_type", "Berita / Web Sebut YCIST")
+        for p in master_partners
+        for c in p["collaborations"]
+        for l in c.get("evidence_links", [])
+    )
+    logs_by_identification = Counter(r["jenis_identifikasi"] for r in log_rows)
+    partners_by_identification = Counter(r["jenis_identifikasi"] for r in profil_rows)
+    identification_summary = {
+        "priority_order": ["IG_RESMI_COLLAB", "IG_TAGGED_MENTION", "MEDIA_WEB_EKSPLISIT", "JEJARING_EKOSISTEM"],
+        "labels": IDENTIFICATION_LABELS,
+        "partners_by_jenis_identifikasi": dict(partners_by_identification),
+        "logs_by_jenis_identifikasi": dict(logs_by_identification),
+        "links_by_interaction_type": dict(links_by_interaction.most_common()),
+    }
+
     master_payload = {
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "gemini_website_integration": {
@@ -1540,6 +1689,7 @@ def main() -> None:
         },
         "evidence_enrichment_summary": evidence_enrichment_summary,
         "logo_enrichment_summary": logo_enrichment_summary,
+        "identification_summary": identification_summary,
         "ycist_profile": ycist_profile,
         "partners": master_partners,
         "single_coverage_media": gemini_data["single_coverage_media"],
@@ -1579,8 +1729,8 @@ def main() -> None:
     # Round-trip, file existence & privacy assertions
     df_p = pd.read_csv(profil_csv, sep=";", encoding="utf-8-sig", keep_default_na=False)
     df_l = pd.read_csv(log_csv, sep=";", encoding="utf-8-sig", keep_default_na=False)
-    assert list(df_p.columns) == PROFIL_COLUMNS and len(df_p.columns) == 22, f"Unexpected profil columns: {list(df_p.columns)}"
-    assert list(df_l.columns) == LOG_COLUMNS and len(df_l.columns) == 17, f"Unexpected log columns ({len(df_l.columns)}): {list(df_l.columns)}"
+    assert list(df_p.columns) == PROFIL_COLUMNS and len(df_p.columns) == 25, f"Unexpected profil columns: {list(df_p.columns)}"
+    assert list(df_l.columns) == LOG_COLUMNS and len(df_l.columns) == 19, f"Unexpected log columns ({len(df_l.columns)}): {list(df_l.columns)}"
     assert set(df_l["partner_id"]).issubset(set(df_p["partner_id"])), "Referential integrity violated!"
     assert len(df_p) == 46, f"Expected 46 partners, got {len(df_p)}"
     assert len(df_l) == 82, f"Expected 82 logs, got {len(df_l)}"
@@ -1591,6 +1741,8 @@ def main() -> None:
     actual_last_years = dict(Counter(int(p["tahun_terakhir"]) for p in master_partners))
     expected_last_years = {2026: 24, 2025: 2, 2024: 7, 2023: 2, 2022: 5, 2021: 5, 2020: 1}
     assert actual_last_years == expected_last_years, f"Unexpected tahun_terakhir distribution: {actual_last_years}"
+    assert dict(partners_by_identification) == {"IG_RESMI_COLLAB": 22, "IG_TAGGED_MENTION": 3, "MEDIA_WEB_EKSPLISIT": 16, "JEJARING_EKOSISTEM": 5}, f"Unexpected partner identification counts: {dict(partners_by_identification)}"
+    assert dict(logs_by_identification) == {"IG_RESMI_COLLAB": 42, "IG_TAGGED_MENTION": 5, "MEDIA_WEB_EKSPLISIT": 27, "JEJARING_EKOSISTEM": 8}, f"Unexpected log identification counts: {dict(logs_by_identification)}"
     assert total_link_instances >= 628 and total_visual_files >= 581, f"Evidence loss detected: links={total_link_instances}, files={total_visual_files}"
     if enriched_items:
         laporan_dir = MASTER_DIR / "laporan_akhir"

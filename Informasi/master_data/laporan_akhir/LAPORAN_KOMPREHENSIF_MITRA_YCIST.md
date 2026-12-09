@@ -1,6 +1,6 @@
 # LAPORAN KOMPREHENSIF JEJARING MITRA & EKOSISTEM YAYASAN CAHAYA INSPIRASI SOFYAN TAN (YCIST)
 
-*Dihasilkan secara otonomus (Edisi Terpadu Tier 1–4A + Sanitasi Privasi) pada: 2026-12-09T08:44:37+07:00*
+*Dihasilkan secara otonomus (Edisi Terpadu Tier 1–4A + Sanitasi Privasi) pada: 2026-12-09T15:13:16+07:00*
 
 > **Profil Singkat Entitas Fokus (YCIST):** Lembaga nirlaba yang didirikan pada 25 September 2019 oleh dr. Sofyan Tan di Medan, berfokus pada pembaruan pemikiran, pembelajaran, pelatihan, penelitian pendidikan, serta pemberdayaan pemuda berbasis nilai inklusivitas, keberagaman, kemanusiaan, dan keberlanjutan.
 
@@ -22,6 +22,16 @@
 - **Total Tautan Bukti Terverifikasi:** **`628`** instansi tautan (**`278`** URL unik lintas platform: Instagram: `401`, Portal Berita: `149`, Website Resmi: `42`, YouTube: `19`, Blog/Komunitas: `9`, Dokumen PDF: `7`, Facebook: `1`).
 - **Total Berkas Visual Portabel (`bukti_file/`):** **`581`** gambar teroptimasi (Foto Dokumentasi: `304`, Poster/Flyer: `193`, Screenshot Berita: `31`, Screenshot Video/Web: `30`, Halaman PDF: `16`, Screenshot Sosmed: `7`) mencakup **`81/82`** log (**`98.8%`**; `CLB-056` tetap arsip internal tersanitasi tanpa berkas publik).
 - **Kalibrasi `tingkat_bukti` Pasca-Pengayaan (Zero Fabrication):** **`7`** mitra mengalami peningkatan status berdasarkan verifikasi pos/berita independen (`STRONG_MULTI_SOURCE`: `37`, `MODERATE_DUAL_SOURCE`: `2`, `THIN_SINGLE_SOURCE`: `7`).
+
+### Distribusi Jejak Identifikasi & Keterkaitan Langsung YCIST
+| Kode Jalur Identifikasi | Label Kategori | Jumlah Mitra (46) | Jumlah Log (82) |
+|---|---|---:|---:|
+| `IG_RESMI_COLLAB` | IG Resmi / Collab YCIST | 22 | 42 |
+| `IG_TAGGED_MENTION` | IG Tagged / Mention YCIST | 3 | 5 |
+| `MEDIA_WEB_EKSPLISIT` | Berita / Web Sebut YCIST | 16 | 27 |
+| `JEJARING_EKOSISTEM` | Jejaring Ekosistem / Arsip | 5 | 8 |
+
+- **Rincian Klasifikasi Tautan Bukti (`interaction_type`, total 628 instansi):** Pos Resmi / Collab IG YCIST: `350`, Berita / Web Sebut YCIST: `209`, IG Tagged / Mention YCIST: `31`, Jejaring Ekosistem / Arsip: `24`, Pos Sosmed Mitra: `14`.
 
 ### Sebaran Tahunan Aktivitas per Tier (2020–2026)
 | Tahun | Tier 1 (Inti YCIST) | Tier 2 (Kampus) | Tier 3 (Sekolah & Media) | Subtotal Langsung YCIST (Tier 1–3) | Tier 4A (Ekosistem YPSIM/USTB) | Total Ekosistem (Tier 1–4A) |
@@ -95,7 +105,7 @@
 ### Tier 1 — Mitra Operasional & Strategis Langsung YCIST (28 Entitas)
 
 #### MTR-001 — MIMPI Movement
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @mimpimovement
 - **Kategori:** Komunitas Pemuda
 - **Awal Kerja Sama Tercatat:** `2020-10-24`
@@ -116,7 +126,7 @@
 | CLB-010 | Tier 1 | YCIST | Navigating the Infrastructure Sector (Sumpah Pemuda Talk & Career Outreach) | 2021-10-30 (2021) | Co-Organizer Tripartit (YCIST x MIMPI Movement x INKI Association) | Instagram · Poster: https://www.instagram.com/p/CVm69KdDhEB/ · https://www.instagram.com/p/CVjUGQ5PeNo/ · https://www.instagram.com/p/CVbM1q4MZf-/ | [3 link · 3 file] ig_20211025_CVbM1q4MZf-.jpg · ig_20211028_CVjUGQ5PeNo.jpg · ig_20211029_CVm69KdDhEB.jpg |
 
 #### MTR-002 — Aequum Health Ltd
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @aequum.health.ltd | Aequum Health
 - **Kategori:** Korporasi / Organisasi Kesehatan
 - **Awal Kerja Sama Tercatat:** `2020-11-23`
@@ -136,7 +146,7 @@
 | CLB-002 | Tier 1 | YCIST | Webinar Hari Guru Nasional ke-75: Guru, Teruslah Menginspirasi Meski di Masa Pandemi & Hari Guru Challenge | 2020-11-23 (2020) | Co-Organizer Webinar Pendidik & Kampanye Media Sosial Hari Guru | Instagram · Poster · YouTube: https://www.instagram.com/p/CHwAdWujrPl/ · https://www.instagram.com/p/CH5E2MGDOdQ/ · https://www.instagram.com/p/CH5Eq_TDt_a/ · https://www.instagram.com/p/CH7g0CrjIek/ · https://www.youtube.com/watch?v=_qlWHrkjzcE · https://www.instagram.com/p/CH78Zq4A_lv/ · https://www.instagram.com/p/CH7bWRLgptz/ · https://www.instagram.com/p/CH7g7g8jDk3/ · https://www.instagram.com/p/CH8IN3upaN3/ | [9 link · 8 file] ig_20201119_CHwAdWujrPl.jpg · ig_20201122_CH5E2MGDOdQ.jpg · ig_20201122_CH5Eq_TDt_a.jpg · ig_20201123_CH7g0CrjIek.jpg · ig_nodate_CH7bWRLgptz.jpg |
 
 #### MTR-003 — Komisi X DPR RI
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** DPR RI | Dewan Perwakilan Rakyat Republik Indonesia | Komisi X Dewan Perwakilan Rakyat Republik Indonesia
 - **Kategori:** Pemerintah / Legislatif
 - **Awal Kerja Sama Tercatat:** `2020-11-23`
@@ -158,7 +168,7 @@
 | CLB-069 | Tier 1 | YCIST | Kampanye Gerakan Masyarakat Aktif dan Bugar (GEMAR) & Turnamen Basketball 3x3 Piala Kemenpora | 2026-09-19 (2026) | Kolaborator Program Pemuda dan Olahraga Nasional · Inisiator dan kolaborator legislatif (diwakili dr. Sofyan Tan) bersama Kemenpora RI, YCIST, ST Bhinneka, YPSIM, dan PERBASI Sumut | Web Berita (AnalisaDaily · Waspada · Gesuri · LensaMedan · ProSumut · ArmadaBerita · SeputarSumut) · Gesuri.id · Analisadaily.com: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua · https://www.instagram.com/p/Ddirt4NzOO7/ · https://www.youtube.com/watch?v=kH3S3pacPXA | [9 link · 4 file] web_nodate_lensamedan_co_id_04f2f4f9.jpg · web_nodate_lensamedan_co_id_881f75fe.jpg |
 
 #### MTR-004 — Yayasan Perguruan Sultan Iskandar Muda
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @anakasuhsultaniskandarmuda | @layananpsikologiypsim | @perguruansultaniskandarmuda | @sdsultaniskandarmuda | @smasultaniskandarmuda | @smksultaniskandarmuda | Anak Asuh YPSIM | Auditorium Bung Karno | Perguruan Sultan Iskandar Muda | SD Sultan Iskandar Muda | SMA Sultan Iskandar Muda | SMK Sultan Iskandar Muda | TK Sultan Iskandar Muda | Unit Layanan Psikologi YPSIM | YP SIM | YP SIM (termasuk unit SMA dan SMK Sultan Iskandar Muda) | YPSIM
 - **Kategori:** Yayasan Pendidikan
 - **Awal Kerja Sama Tercatat:** `2020-11-23`
@@ -186,7 +196,7 @@
 | CLB-058 | Tier 1 | YCIST | Pentas Prestasi 2026, ST Scholarship, Layanan Psikologi YPSIM, InspirAction, Basketball 3x3 & PAABS 2026/2027 | 2026-02-06 (2026) | Co-Organizer Kolaborasi Unit Sekolah (TK, SD, SMA, SMK, Layanan Psikologi YPSIM, & Anak Asuh YPSIM) · Mitra kolaborator yayasan pendidikan dan keikutsertaan tim putra SMA SIM (meraih Juara 1 Putra) | Instagram · Poster · Web Berita · Gesuri.id · Analisadaily.com · LensaMedan: https://www.instagram.com/p/DUWxxF5E_F9/ · https://www.instagram.com/p/DWlMXtDjy_i/ · https://www.instagram.com/p/DZHfZt0D3S6/ · https://www.instagram.com/p/DfZInNNToAd/ · https://www.instagram.com/p/DgeZm_7PFPb/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://ypsim.com/ · https://ypsim.com/program-unggulan/beasiswa/sofyan-tan · https://ypsim.com/program-unggulan/beasiswa/anak-asuh · https://ypsim.com/publikasi/berita/menteri-pendidikan-dasar-dan-menengah-prof-abdul-muti-apresiasi-39-tahun-perjalanan-ypsim · https://ypsim.com/publikasi/berita/yayasan-perguruan-sultan-iskandar-muda-resmi-buka-tahun-ajaran-20262027-bentuk-direktorat-olimpiade-untuk-cetak-prestasi-nasional-dan-internasional · https://ypsim.com/publikasi/berita/pentas-prestasi-next-gen-talent-2026-jadi-ajang-unjuk-bakat-dan-kreativitas-generasi-muda · https://www.instagram.com/reel/DVA38Q3Dw1l/ · https://www.instagram.com/p/DXVuaKaD5_u/ · https://www.instagram.com/p/DXoD01ojxlX/ · https://www.instagram.com/p/DZ7C0v9j4ZA/ · https://www.instagram.com/p/DZ9fRHED3LS/ · https://www.instagram.com/p/DZKKGVGjzk9/ · https://www.instagram.com/p/DZzH4b5j8z_/ · https://www.instagram.com/reel/DctG_ZYBEcF/ · https://www.instagram.com/reel/Ddc8dDXPZyh/ · https://www.instagram.com/reel/DeRHE-hv5MM/ · https://www.instagram.com/reel/DfZInNNToAd/ · https://www.instagram.com/reel/DfZp1v-i80D/ · https://www.instagram.com/reel/DfhZWJyiVpm/ · https://www.instagram.com/p/DgZdi2yP0vh/ · https://www.instagram.com/reel/DgeZm_7PFPb/ | [28 link · 18 file] ig_20260205_DUWxxF5E_F9.jpg · ig_20260401_DWlMXtDjy_i_s1.jpg · ig_20260420_DXVuaKaD5_u.jpg · ig_20260427_DXoD01ojxlX.jpg · ig_20260603_DZHfZt0D3S6_s1.jpg · ig_20260604_DZKKGVGjzk9_s1.jpg · ig_20260620_DZzH4b5j8z__s1.jpg · ig_20260623_DZ7C0v9j4ZA_s1.jpg · ig_20260624_DZ9fRHED3LS_s1.jpg · ig_20261201_DgZdi2yP0vh.jpg · web_nodate_analisadaily_com_8bfc6dfb.jpg |
 
 #### MTR-005 — King's College London ASEAN Society
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `MODERATE_DUAL_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `MODERATE_DUAL_SOURCE` • Jejak Identifikasi: `IG Tagged / Mention YCIST` (`IG_TAGGED_MENTION`)
 - **Alias / Variasi Nama:** @kclaseansociety | @kclseasoc | KCL ASEAN Society
 - **Kategori:** Organisasi Mahasiswa Internasional
 - **Awal Kerja Sama Tercatat:** `2021-01-31`
@@ -206,7 +216,7 @@
 | CLB-005 | Tier 1 | YCIST | Podcast SEA of Change Episode 6: Education Inequality | 2021-01-31 (2021) | Co-Host & Penyelenggara Podcast ASEAN | Instagram · Spotify Podcast · Poster: https://www.instagram.com/p/CKsxpj0MhU8/ · https://www.instagram.com/p/CJdtSWPgZyS/ · https://www.nusantaraif.com/ | [3 link · 4 file] ig_nodate_CKsxpj0MhU8_s2.jpg |
 
 #### MTR-006 — Nusantara Innovation Forum
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Tagged / Mention YCIST` (`IG_TAGGED_MENTION`)
 - **Alias / Variasi Nama:** @nusantaraif | NIF
 - **Kategori:** Komunitas Riset & Diaspora
 - **Awal Kerja Sama Tercatat:** `2021-01-31`
@@ -226,7 +236,7 @@
 | CLB-006 | Tier 1 | YCIST | Podcast SEA of Change Episode 6: Education Inequality | 2021-01-31 (2021) | Co-Creator / Penyelenggara Bersama Konten Edukasi | Instagram · Spotify Podcast · Poster: https://www.instagram.com/p/CKsxpj0MhU8/ · https://www.instagram.com/p/CJdtSWPgZyS/ | [2 link · 3 file] ig_nodate_CKsxpj0MhU8_s1.jpg · ig_nodate_CKsxpj0MhU8_s2.jpg · ig_nodate_CKsxpj0MhU8_s3.jpg |
 
 #### MTR-007 — SabangMerauke
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `IG Tagged / Mention YCIST` (`IG_TAGGED_MENTION`)
 - **Alias / Variasi Nama:** @sabangmerauke | Seribu Anak Bangsa Merantau Untuk Kembali
 - **Kategori:** NGO Pendidikan & Toleransi
 - **Awal Kerja Sama Tercatat:** `2021-01-31`
@@ -246,7 +256,7 @@
 | CLB-007 | Tier 1 | YCIST | Podcast SEA of Change Episode 6: Education Inequality | 2021-01-31 (2021) | Panelis Mitra Lintas Organisasi Pendidikan | Instagram · Spotify Podcast: https://www.instagram.com/p/CKsxpj0MhU8/ · https://www.instagram.com/p/CJdtSWPgZyS/ | [2 link · 3 file] ig_nodate_CKsxpj0MhU8_s2.jpg |
 
 #### MTR-008 — INKI Association
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @inki.association | INKI
 - **Kategori:** Asosiasi Profesional & Pelajar
 - **Awal Kerja Sama Tercatat:** `2021-04-10`
@@ -267,7 +277,7 @@
 | CLB-011 | Tier 1 | YCIST | Navigating the Infrastructure Sector (Sumpah Pemuda Talk & Career Outreach) | 2021-10-30 (2021) | Co-Organizer Tripartit & Penyedia Narasumber Praktisi Infrastruktur | Instagram · Poster: https://www.instagram.com/p/CVbM1q4MZf-/ · https://www.instagram.com/p/CVjUGQ5PeNo/ · https://www.instagram.com/p/CVm69KdDhEB/ | [3 link · 3 file] ig_20211025_CVbM1q4MZf-.jpg · ig_20211028_CVjUGQ5PeNo.jpg · ig_20211029_CVm69KdDhEB.jpg |
 
 #### MTR-009 — Universitas Satya Terra Bhinneka
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @pamas.stbhinneka | @stbhinneka.career | @stbhinneka_uni | SLL, dan Satya Council) | ST Bhinneka | ST Bhinneka (termasuk Centre for RISE, Sustainability Living Lab | Satya Council | UNIV. ST BHINNEKA | USTB | Universitas ST Bhinneka
 - **Kategori:** Universitas
 - **Awal Kerja Sama Tercatat:** `2023-08-09`
@@ -292,7 +302,7 @@
 | CLB-059 | Tier 1 | YCIST | InspirAction, Hari Bumi, Seminar Keluarga, GEMAR Fun Run (Satya Council), Basketball 3x3 & Komting Leadership Forum (2026) | 2026-03-07 (2026) | Co-Organizer Akademik (Konversi 2 SKS), Tuan Rumah Kampus/Auditorium, Biro Karier & Satya Council · Penyelenggara bersama (co-host) lintas disiplin antara YCIST, Sustainability Living Lab (SLL), dan Centre for RISE ST Bhinneka dengan rekognisi akademik konversi hingga 2 SKS · Tuan rumah lokasi, co-organizer (bersama Satya Council dan Rektor Bobby Christian Halim), serta penyedia hadiah beasiswa kuliah ST Bhinneka | Instagram · Poster · Web Berita · Website RISE USTB · Facebook (Bio Resmi) · Situs Resmi RISE Universitas Satya Terra Bhinneka · Analisadaily.com · Gesuri.id · Waspada.id · LensaMedan: https://www.instagram.com/p/DVlDWWcD1z5/ · https://www.instagram.com/reel/DXbj55ICMsl/ · https://www.instagram.com/p/DYExZ0TgfRC/ · https://www.instagram.com/p/DbpznhDjxOH/ · https://www.instagram.com/reel/DeOxGo7PKIr/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://www.facebook.com/univstbhinneka · https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua · https://www.instagram.com/p/DPAYD5Uj5zw/ · https://www.instagram.com/reel/DV-hDMOj9nS/ · https://www.instagram.com/reel/DV27mGuDzXq/ · https://www.instagram.com/p/DV8CD40jyUy/ · https://www.instagram.com/reel/DVzuYFaD4h4/ · https://www.instagram.com/reel/DW01ROFiDI-/ · https://www.instagram.com/p/DW_CZSlD4bc/ · https://www.instagram.com/p/DWinV08D0H_/ · https://www.instagram.com/reel/DWxvm1ED4K6/ · https://www.instagram.com/reel/DXEUp46DzWP/ · https://www.instagram.com/p/DXVuaKaD5_u/ · https://www.instagram.com/p/DXeG_vmD8er/ · https://www.instagram.com/reel/DXgk817Dx_g/ · https://www.instagram.com/p/DXoD01ojxlX/ · https://www.instagram.com/reel/DXq8PPxj4n_/ · https://www.instagram.com/p/DYBaZeVj8mL/ · https://www.instagram.com/reel/DYEdKDjvfSY/ · https://www.instagram.com/reel/DYI1j-7SODQ/ · https://www.instagram.com/p/DYLcE5gjxHs/ · https://www.instagram.com/p/DYM1TJFj0mK/ · https://www.instagram.com/reel/DYMPYqUvhMx/ · https://www.instagram.com/reel/DYO7EpnPbw8/ · https://www.instagram.com/reel/DYtQiY4PokB/ · https://www.instagram.com/reel/DcNTUgxPxZR/ · https://www.instagram.com/p/Ddirt4NzOO7/ · https://www.instagram.com/reel/De9SERGvpDR/ · https://www.instagram.com/reel/DgozqeTvFoO/ · https://satyaterrabhinneka.ac.id/partnership/climate-u/ · https://rise.satyaterrabhinneka.ac.id/category/events/ | [43 link · 18 file] ig_20260307_DVlDWWcD1z5_s1.jpg · ig_20260316_DV8CD40jyUy_s1.jpg · ig_20260331_DWinV08D0H__s1.jpg · ig_20260411_DW_CZSlD4bc.jpg · ig_20260420_DXVuaKaD5_u.jpg · ig_20260423_DXeG_vmD8er.jpg · ig_20260427_DXoD01ojxlX.jpg · ig_20260507_DYBaZeVj8mL.jpg · ig_20260508_DYExZ0TgfRC.jpg · ig_20260511_DYLcE5gjxHs.jpg · ig_20260511_DYM1TJFj0mK.jpg · ig_20260805_DbpznhDjxOH_s1.jpg |
 
 #### MTR-010 — Kementerian Pemuda dan Olahraga RI
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @kemenpora | GEMAR | Kemenpora | Kemenpora RI | Kementerian Pemuda dan Olahraga Republik Indonesia
 - **Kategori:** Pemerintah
 - **Awal Kerja Sama Tercatat:** `2023-09-26`
@@ -313,7 +323,7 @@
 | CLB-070 | Tier 1 | YCIST | Kampanye Gerakan Masyarakat Aktif dan Bugar (GEMAR) & Turnamen Basketball 3x3 Piala Kemenpora | 2026-09-19 (2026) | Penyelenggara Utama Nasional & Mitra Turnamen Basketball 3x3 bersama YCIST · Penyelenggara bersama (co-host) dan pendukung nasional kampanye GEMAR bersama Komisi X DPR RI, YCIST, ST Bhinneka, YPSIM, dan PERBASI Sumut | Web Berita · Instagram · Poster · Analisadaily.com · Gesuri.id · Waspada.id · LensaMedan · Prosumut.com: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.instagram.com/p/Ddirt4NzOO7/ · https://www.youtube.com/watch?v=kH3S3pacPXA | [9 link · 4 file] web_nodate_lensamedan_co_id_04f2f4f9.jpg · web_nodate_lensamedan_co_id_881f75fe.jpg |
 
 #### MTR-011 — Duta Muda Indonesia
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @dutamudaindonesia | @officialdutamudasumut | Duta Muda Sumatera Utara | Yayasan Duta Muda Indonesia
 - **Kategori:** Komunitas Pemuda
 - **Awal Kerja Sama Tercatat:** `2023-10-28`
@@ -335,7 +345,7 @@
 | CLB-054 | Tier 1 | YCIST | Mini Bootcamp Impact Collaboration Gerak Dampak Academy | 2025-09-13 (2025) | Mitra Partisipan Komunitas (Duta Muda Sumatera Utara) | Instagram: https://www.instagram.com/p/DOuxluSD8TL/ · https://www.instagram.com/p/DOsLEUTj9ds/ · https://www.instagram.com/reel/DO-bY5Sj_yh/ · https://www.instagram.com/reel/DOdOdeFD91b/ · https://www.instagram.com/p/DOf1KWvj4Pz/ · https://www.instagram.com/reel/DOsLEUTj9ds/ · https://www.instagram.com/p/DOvbrrDD0O7/ · https://www.instagram.com/p/DPYDfyrjyAu/ · https://www.instagram.com/p/DQGniEqDyI7/ | [9 link · 18 file] ig_20250918_DOuxluSD8TL_s1.jpg |
 
 #### MTR-012 — Majelis Permusyawaratan Rakyat RI
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** MPR RI
 - **Kategori:** Pemerintah / Legislatif
 - **Awal Kerja Sama Tercatat:** `2023-12-15`
@@ -355,7 +365,7 @@
 | CLB-028 | Tier 1 | YCIST | Sosialisasi Empat Pilar Kebangsaan MPR RI bersama YCIST | 2023-12-15 (2023) | Co-Organizer Lembaga Negara & Narasumber Sosialisasi (dr. Sofyan Tan, Anggota MPR RI) | Instagram · Poster: https://www.instagram.com/p/C03vfD8S0T7/ · https://www.instagram.com/p/C0_GnqwJsC9/ · https://www.instagram.com/reel/C0_GnqwJsC9/ | [3 link · 6 file] ig_20231215_C03vfD8S0T7_s1.jpg · ig_20231215_C03vfD8S0T7_s2.jpg · ig_20231215_C03vfD8S0T7_s3.jpg · ig_20231215_C03vfD8S0T7_s4.jpg · ig_20231215_C03vfD8S0T7_s5.jpg |
 
 #### MTR-013 — Indika Foundation
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @indikafoundation | @kamarbelajar.if | Gerak Dampak Academy | IF | Kamar Belajar Indika Foundation | Yayasan Indika Untuk Indonesia
 - **Kategori:** Yayasan / NGO / Donor
 - **Awal Kerja Sama Tercatat:** `2024-03`
@@ -379,7 +389,7 @@
 | CLB-057 | Tier 1 | YCIST | Impact Appreciation Indika Foundation 2026 | 2026-02-05 (2026) | Mitra Undangan Forum Refleksi & Apresiasi Dampak Lintas Daerah | Instagram · Poster: https://www.instagram.com/p/DUXV1Z1E80d/ · https://www.instagram.com/p/DUkLw72D46T/ · https://backend.indikafoundation.org/uploads/Compressed_Laporan_Tahunan_Indika_Foundation_2025_a623485a21.pdf | [3 link · 6 file] ig_20260205_DUXV1Z1E80d.jpg · ig_20260210_DUkLw72D46T_s1.jpg |
 
 #### MTR-014 — Campaign.com
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @campaign.id | Campaign
 - **Kategori:** Platform Sosial / Teknologi
 - **Awal Kerja Sama Tercatat:** `2024-07-29`
@@ -399,7 +409,7 @@
 | CLB-039 | Tier 1 | YCIST | Challenge #PeaceBuilderHeroes (#Friendship4Peace) di Platform Campaign | 2024-07-29 (2024) | Mitra Platform Aksi Sosial Digital (573 Heroes Berpartisipasi) | Instagram · Poster · Aplikasi/Web Campaign.com: https://www.instagram.com/p/C-AAOgLys3D/ · https://www.instagram.com/p/C_fs109ybF9/ · https://www.campaign.com/challenge/id/peacegen-ycist-jul-2024 · https://www.instagram.com/reel/C-7NbsxSVhc/ · https://www.instagram.com/reel/C-HWuJFS7Cp/ · https://www.instagram.com/reel/C-KLAxMSrLQ/ · https://www.instagram.com/reel/C-MyrsbysKQ/ · https://www.instagram.com/p/C-URYumSKw2/ · https://www.instagram.com/p/C-Uofxgyb4F/ · https://www.instagram.com/reel/C-WhPHEy68z/ · https://www.instagram.com/p/C-cLLugy0MU/ · https://www.instagram.com/reel/C-eQMQ8SGXy/ · https://www.instagram.com/reel/C91xO6-yuKo/ · https://www.instagram.com/reel/C94TJ77Sc_Q/ · https://www.instagram.com/reel/C9y9f6YvYKF/ | [15 link · 18 file] ig_20240806_C-Uofxgyb4F.jpg · ig_20240809_C-cLLugy0MU_s1.jpg · ig_20240904_C_fs109ybF9_s1.jpg · ig_20240904_C_fs109ybF9_s4.jpg · ig_20240904_C_fs109ybF9_s5.jpg · ig_20240904_C_fs109ybF9_s2.jpg · ig_20240904_C_fs109ybF9_s3.jpg · ig_20240904_C_fs109ybF9_s6.jpg · ig_20240904_C_fs109ybF9_s7.jpg |
 
 #### MTR-015 — PeaceGeneration Indonesia
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @peacegenid | Peace Generation | PeaceGen
 - **Kategori:** NGO Perdamaian
 - **Awal Kerja Sama Tercatat:** `2024-07-29`
@@ -419,7 +429,7 @@
 | CLB-040 | Tier 1 | YCIST | Kampanye #PeaceBuilderHeroes (#Friendship4Peace) & Peacebuilding Workshop: Building Bridges, Not Walls | 2024-07-29 (2024) | Co-Organizer Kampanye Perdamaian & Workshop Kebebasan Beragama | Instagram · Poster · Website Campaign.com: https://www.instagram.com/p/C-AAOgLys3D/ · https://www.instagram.com/p/C-Uofxgyb4F/ · https://www.instagram.com/p/C-cLLugy0MU/ · https://www.instagram.com/p/C_fs109ybF9/ · https://www.campaign.com/challenge/id/peacegen-ycist-jul-2024 · https://www.instagram.com/reel/C-7NbsxSVhc/ · https://www.instagram.com/reel/C-HWuJFS7Cp/ · https://www.instagram.com/reel/C-KLAxMSrLQ/ · https://www.instagram.com/reel/C-MyrsbysKQ/ · https://www.instagram.com/p/C-URYumSKw2/ · https://www.instagram.com/reel/C-WhPHEy68z/ · https://www.instagram.com/reel/C-cZMauy2XF/ · https://www.instagram.com/reel/C-eQMQ8SGXy/ · https://www.instagram.com/reel/C91xO6-yuKo/ · https://www.instagram.com/reel/C94TJ77Sc_Q/ · https://www.instagram.com/reel/C9y9f6YvYKF/ | [16 link · 18 file] ig_20240729_C-AAOgLys3D_s1.jpg · ig_20240806_C-Uofxgyb4F.jpg · ig_20240809_C-cLLugy0MU_s1.jpg · ig_20240904_C_fs109ybF9_s1.jpg · ig_20240904_C_fs109ybF9_s2.jpg · ig_20240904_C_fs109ybF9_s3.jpg · ig_20240904_C_fs109ybF9_s4.jpg · ig_20240904_C_fs109ybF9_s5.jpg · ig_20240904_C_fs109ybF9_s6.jpg · ig_20240904_C_fs109ybF9_s7.jpg |
 
 #### MTR-016 — Yayasan Dunia Lebih Baik
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @yayasandunialebihbaik | A Better World Foundation
 - **Kategori:** Yayasan / Sponsor Filantropi
 - **Awal Kerja Sama Tercatat:** `2024-07-29`
@@ -439,7 +449,7 @@
 | CLB-041 | Tier 1 | YCIST | Sponsor & Dukungan Kampanye #PeaceBuilderHeroes (#ForABetterWorld) & Peacebuilding Workshop | 2024-07-29 (2024) | Sponsor / Pendukung Penyaluran Donasi Program | Instagram · Poster: https://www.instagram.com/p/C_fs109ybF9/ · https://www.instagram.com/p/C-Uofxgyb4F/ · https://www.instagram.com/p/C-cLLugy0MU/ · https://www.instagram.com/reel/C-7NbsxSVhc/ · https://www.instagram.com/p/C-AAOgLys3D/ · https://www.instagram.com/reel/C-HWuJFS7Cp/ · https://www.instagram.com/reel/C-KLAxMSrLQ/ · https://www.instagram.com/reel/C-MyrsbysKQ/ · https://www.instagram.com/p/C-URYumSKw2/ · https://www.instagram.com/reel/C-WhPHEy68z/ · https://www.instagram.com/reel/C-cZMauy2XF/ · https://www.instagram.com/reel/C-eQMQ8SGXy/ · https://www.instagram.com/reel/C91xO6-yuKo/ · https://www.instagram.com/reel/C94TJ77Sc_Q/ · https://www.instagram.com/reel/C9y9f6YvYKF/ | [15 link · 18 file] ig_20240806_C-Uofxgyb4F.jpg · ig_20240809_C-cLLugy0MU_s1.jpg · ig_20240904_C_fs109ybF9_s1.jpg · ig_20240904_C_fs109ybF9_s2.jpg · ig_20240904_C_fs109ybF9_s6.jpg · ig_20240904_C_fs109ybF9_s7.jpg · ig_20240904_C_fs109ybF9_s3.jpg · ig_20240904_C_fs109ybF9_s4.jpg · ig_20240904_C_fs109ybF9_s5.jpg |
 
 #### MTR-017 — Pusat Data dan Teknologi Informasi Kemendikdasmen
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** PUSDATIN | Pusat Data dan Teknologi Informasi Kementerian Pendidikan Dasar dan Menengah | Pusdatin | Pusdatin Kemendikbudristek | Pusdatin Kemendikdasmen | Pusdatin Kemendikdasmen (sebelumnya Pusdatin Kemendikbudristek)
 - **Kategori:** Pemerintah
 - **Awal Kerja Sama Tercatat:** `2024-11-02`
@@ -460,7 +470,7 @@
 | CLB-050 | Tier 1 | YCIST | PTP Connect 2024: Ekshibisi dan Konferensi Inovasi Teknologi Pembelajaran | 2024-11-18 (2024) | Penyelenggara Forum Nasional & Narasumber Undangan Resmi (YCIST Sumatera Utara) · Penyelenggara konferensi dan ekshibisi nasional yang mengundang YCIST Sumatera Utara sebagai narasumber praktisi teknologi pembelajaran | Website Resmi Pemerintah (jabfungptp.kemendikdasmen.go.id) · Instagram · Poster · Situs Resmi Jabfung PTP Kemendikdasmen · Hetanews.com: https://jabfungptp.kemendikdasmen.go.id/index.php/2024/11/21/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran · https://www.instagram.com/p/DCoA4qLyP8E/ · https://www.instagram.com/reel/DCseX43yjs8/ · https://jabfungptp.kemendikdasmen.go.id/index.php/2024/11/21/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran/ · https://www.instagram.com/reel/DEMsP34veZr/ · https://www.instagram.com/reel/DPXtfAkiP8c/ | [5 link · 8 file] ig_20241121_DCoA4qLyP8E_s1.jpg |
 
 #### MTR-018 — Centre for RISE Universitas Satya Terra Bhinneka *(Sub-unit di bawah induk: **Universitas Satya Terra Bhinneka**)*
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @rise.stbhinneka | RISE | RISE USTB | RISE Universitas Satya Terra Bhinneka
 - **Kategori:** Pusat Riset Universitas
 - **Awal Kerja Sama Tercatat:** `2026-03-07`
@@ -481,7 +491,7 @@
 | CLB-062 | Tier 1 | YCIST | Penanaman Bibit Pohon Hari Bumi & Kampanye Edukasi Karhutla/Pelestarian Alam | 2026-04-22 (2026) | Kolaborator Kampanye Lingkungan & Penanaman Pohon Bersama | Instagram: https://www.instagram.com/reel/DXbj55ICMsl/ · https://www.instagram.com/reel/De9SERGvpDR/ · https://www.instagram.com/reel/DgozqeTvFoO/ | [3 link · 3 file] TIDAK_TERCANTUM |
 
 #### MTR-019 — Sustainability Living Lab Universitas Satya Terra Bhinneka *(Sub-unit di bawah induk: **Universitas Satya Terra Bhinneka**)*
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @sll.stbhinneka | @sll.ustb | SLL | Sustainability Living Lab | Sustainability Living Lab USTB
 - **Kategori:** Unit / Lab Universitas
 - **Awal Kerja Sama Tercatat:** `2026-03-07`
@@ -501,7 +511,7 @@
 | CLB-061 | Tier 1 | YCIST | InspirAction: Interdisciplinary Climate Literacy Mini-Series, Hari Bumi & Webinar SLL 2 SDGs | 2026-03-07 (2026) | Co-Organizer Laboratorium Keberlanjutan & Penyelenggara Webinar SDGs | Instagram · Poster · Website Resmi RISE USTB: https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project · https://www.instagram.com/p/DVlDWWcD1z5/ · https://www.instagram.com/reel/DXbj55ICMsl/ · https://www.instagram.com/reel/DewAFIgP2pa/ · https://www.instagram.com/reel/DgozqeTvFoO/ · https://www.instagram.com/p/DPAYD5Uj5zw/ · https://www.instagram.com/reel/DV-hDMOj9nS/ · https://www.instagram.com/reel/DV27mGuDzXq/ · https://www.instagram.com/p/DV8CD40jyUy/ · https://www.instagram.com/reel/DVzuYFaD4h4/ · https://www.instagram.com/reel/DW01ROFiDI-/ · https://www.instagram.com/p/DW_CZSlD4bc/ · https://www.instagram.com/p/DWinV08D0H_/ · https://www.instagram.com/reel/DWxvm1ED4K6/ · https://www.instagram.com/reel/DXEUp46DzWP/ · https://www.instagram.com/p/DXVuaKaD5_u/ · https://www.instagram.com/p/DXeG_vmD8er/ · https://www.instagram.com/reel/DXgk817Dx_g/ · https://www.instagram.com/p/DXoD01ojxlX/ · https://www.instagram.com/reel/DXq8PPxj4n_/ · https://www.instagram.com/p/DYBaZeVj8mL/ · https://www.instagram.com/reel/DYEdKDjvfSY/ · https://www.instagram.com/p/DYLcE5gjxHs/ · https://www.instagram.com/p/DYM1TJFj0mK/ · https://www.instagram.com/reel/DYMPYqUvhMx/ · https://www.instagram.com/reel/DYO7EpnPbw8/ · https://www.instagram.com/reel/DYtQiY4PokB/ · https://www.instagram.com/p/DbpznhDjxOH/ · https://www.instagram.com/reel/DcNTUgxPxZR/ · https://rise.satyaterrabhinneka.ac.id/category/events/ | [30 link · 18 file] ig_20260307_DVlDWWcD1z5_s1.jpg · ig_20260316_DV8CD40jyUy_s1.jpg · ig_20260331_DWinV08D0H__s1.jpg · ig_20260411_DW_CZSlD4bc.jpg · ig_20260423_DXeG_vmD8er.jpg · ig_20260507_DYBaZeVj8mL.jpg · ig_20260511_DYLcE5gjxHs.jpg · ig_20260511_DYM1TJFj0mK.jpg · ig_20260805_DbpznhDjxOH_s1.jpg |
 
 #### MTR-020 — Climate-U
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** Transforming Universities for a Changing Climate
 - **Kategori:** Jaringan Riset Internasional
 - **Awal Kerja Sama Tercatat:** `2026-05-09`
@@ -521,7 +531,7 @@
 | CLB-063 | Tier 1 | YCIST | Dukungan Jaringan Climate-U pada Seminar Keluarga: Anak Ingin Didengar, Keluarga Ingin Dipahami | 2026-05-09 (2026) | Pendukung / Supported By (Logo Resmi pada Poster Acara) | Poster · Instagram: https://www.instagram.com/p/DYExZ0TgfRC/ · https://www.instagram.com/reel/DYI1j-7SODQ/ · https://satyaterrabhinneka.ac.id/partnership/climate-u/ | [3 link · 2 file] ig_20260508_DYExZ0TgfRC.jpg |
 
 #### MTR-021 — Diktisaintek Berdampak (Kemdiktisaintek)
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** Diktisaintek Berdampak | Kementerian Pendidikan Tinggi, Sains, dan Teknologi RI
 - **Kategori:** Pemerintah
 - **Awal Kerja Sama Tercatat:** `2026-05-09`
@@ -541,7 +551,7 @@
 | CLB-064 | Tier 1 | YCIST | Dukungan Kebijakan Diktisaintek Berdampak pada Seminar Keluarga Universitas Satya Terra Bhinneka & YCIST | 2026-05-09 (2026) | Pendukung / Payung Program Kementerian Pendidikan Tinggi, Sains, dan Teknologi RI | Poster · Instagram: https://www.instagram.com/p/DYExZ0TgfRC/ · https://www.instagram.com/reel/DYI1j-7SODQ/ · https://kemdiktisaintek.go.id/news/article/mendiktisaintek-dorong-penguatan-kampus-tingkatkan-kualitas-riset-sains-dan-teknologi | [3 link · 3 file] ig_20260508_DYExZ0TgfRC.jpg |
 
 #### MTR-022 — Healing Space Universitas Satya Terra Bhinneka *(Sub-unit di bawah induk: **Universitas Satya Terra Bhinneka**)*
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @stbhinneka.healingspace | Healing Space ST Bhinneka
 - **Kategori:** Unit Layanan Psikologi Kampus
 - **Awal Kerja Sama Tercatat:** `2026-05-09`
@@ -562,7 +572,7 @@
 | CLB-080 | Tier 1 | YCIST | Kampanye World Mental Health Day & Layanan Ruang Aman Konseling Mahasiswa | 2026-10-03 (2026) | Mitra Penyedia Layanan Konseling Mahasiswa & Kolaborator Konten Kesehatan Mental | Instagram · Poster: https://www.instagram.com/p/DeBjuwOvM0-/ · https://www.instagram.com/reel/DeTnbnMvmWe/ · https://www.instagram.com/p/DfUf1c5v1G0/ · https://www.instagram.com/p/DgP0tEoj_PO/ · https://www.instagram.com/reel/DeBjuwOvM0-/ · https://www.instagram.com/reel/DfUf1c5v1G0/ | [6 link · 6 file] ig_20261127_DgP0tEoj_PO_s1.jpg |
 
 #### MTR-023 — Beneran Indonesia
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @beneran.indonesia | Beneran Race | Beneran Race Indonesia
 - **Kategori:** NGO Pendidikan Kewarganegaraan
 - **Awal Kerja Sama Tercatat:** `2026-09-12`
@@ -582,7 +592,7 @@
 | CLB-066 | Tier 1 | YCIST | Beneran Race Medan di Museum Negeri Sumatera Utara | 2026-09-12 (2026) | Penyelenggara Utama & Mitra Kolaborasi Komunitas Pemuda | Instagram · Poster: https://www.instagram.com/p/DdFZ_uJkz6_/ · https://www.instagram.com/p/DdQOW16j1pw/ · https://www.indorelawan.org/activity/dTl4Bd43/beneran-race-malang · https://www.youtube.com/watch?v=ta8VvgnWiII | [4 link · 8 file] ig_nodate_DdFZ_uJkz6__s1.jpg · ig_20260914_DdQOW16j1pw_s1.jpg · ig_20260914_DdQOW16j1pw_s2.jpg |
 
 #### MTR-024 — Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @disbudparekrafsumut | Dinas Budparekraf Sumatera Utara | Disbudparekraf Sumut
 - **Kategori:** Pemerintah Daerah
 - **Awal Kerja Sama Tercatat:** `2026-09-12`
@@ -602,7 +612,7 @@
 | CLB-067 | Tier 1 | YCIST | Dukungan Penyelenggaraan Beneran Race Medan bersama Beneran Indonesia & YCIST | 2026-09-12 (2026) | Pendukung Instansi Pemerintah Daerah | Instagram · Poster: https://www.instagram.com/p/DdFZ_uJkz6_/ · https://www.instagram.com/p/DdQOW16j1pw/ | [2 link · 6 file] ig_nodate_DdFZ_uJkz6__s1.jpg |
 
 #### MTR-025 — UPTD Museum Negeri Sumatera Utara
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `IG Resmi / Collab YCIST` (`IG_RESMI_COLLAB`)
 - **Alias / Variasi Nama:** @museumsumut.official | Museum Negeri Sumatera Utara
 - **Kategori:** Pemerintah Daerah / Lembaga Budaya
 - **Awal Kerja Sama Tercatat:** `2026-09-12`
@@ -622,7 +632,7 @@
 | CLB-068 | Tier 1 | YCIST | Beneran Race Medan di Museum Negeri Sumatera Utara | 2026-09-12 (2026) | Pendukung Acara & Penyedia Lokasi Resmi Kegiatan | Instagram · Poster: https://www.instagram.com/p/DdFZ_uJkz6_/ · https://www.instagram.com/p/DdQOW16j1pw/ · https://www.indorelawan.org/activity/dTl4Bd43/beneran-race-malang · https://www.youtube.com/watch?v=ta8VvgnWiII | [4 link · 8 file] ig_nodate_DdFZ_uJkz6__s1.jpg · ig_nodate_DdFZ_uJkz6__s2.jpg · ig_20260914_DdQOW16j1pw_s1.jpg · ig_20260914_DdQOW16j1pw_s2.jpg |
 
 #### MTR-026 — Pengurus Provinsi Perbasi Sumatera Utara
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** Pemprov Perbasi Sumut | Pengprov PERBASI Sumut | Pengurus Provinsi Persatuan Bola Basket Seluruh Indonesia Sumatera Utara | Perbasi Sumut
 - **Kategori:** Organisasi Olahraga
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -642,7 +652,7 @@
 | CLB-071 | Tier 1 | YCIST | Turnamen Basketball 3x3 Piala Kemenpora dalam Rangkaian Kampanye GEMAR | 2026-09-19 (2026) | Mitra Organisasi Olahraga Pendukung Teknis, Perwasitan & Penutupan Turnamen (Waketum 1 & Kabid 3x3 Irsan Budiman) · Dukungan teknis perwasitan, kepelatihan, pengurus pertandingan, serta kehadiran Wakil Ketua Umum I / Kabid 3x3 Irsan Budiman | Web Berita (AnalisaDaily · Waspada · Gesuri · LensaMedan · ProSumut · SeputarSumut) · Analisadaily.com · Gesuri.id · Waspada.id: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.instagram.com/p/Ddirt4NzOO7/ · https://sumut.antaranews.com/berita/329546/sofyan-tan-serahkan-bantuan-bola-basket-ke-perbasi-sumut | [9 link · 3 file] TIDAK_TERCANTUM |
 
 #### MTR-027 — SMP IT Khairul Imam Medan
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** SMP Sekolah Islam Terpadu Khairul Imam
 - **Kategori:** Sekolah / Mitra Pelaksana Aksi Nyata
 - **Awal Kerja Sama Tercatat:** `2026-10-17`
@@ -662,7 +672,7 @@
 | CLB-081 | Tier 1 | YCIST | Aksi Nyata Gerak Dampak Academy: Edukasi Kesiapsiagaan Bencana Berbasis Permainan Kartu & Praktik | 2026-10-17 (2026) | Sekolah Mitra Lokasi Pelaksanaan Aksi Nyata Peserta GDA (19 Siswi Peserta) | Web Artikel (Kompasiana): https://www.kompasiana.com/adindaameliaputri8038/6af428dbed64154e634ec576/aksi-nyata-gerakdampak-academy-dari-sosialisasi-hingga-edukasi · https://www.sit-khairulimam.sch.id/ | [2 link · 2 file] TIDAK_TERCANTUM |
 
 #### MTR-028 — SMA Muhammadiyah 02 Medan
-- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 1` • Penghubung: `YCIST` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** SMAMDA Medan
 - **Kategori:** Sekolah / Mitra Pelaksana Aksi Nyata
 - **Awal Kerja Sama Tercatat:** `2026-10-22`
@@ -684,7 +694,7 @@
 ### Tier 2 — Kepakaran Akademisi & Kampus Studi (3 Entitas)
 
 #### MTR-029 — Universitas Sumatera Utara
-- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** USU
 - **Kategori:** Universitas
 - **Awal Kerja Sama Tercatat:** `2023`
@@ -704,7 +714,7 @@
 | CLB-029 | Tier 2 | YCIST | Penyaluran Beasiswa Pendidikan Program Sofyan Tan Scholarship bagi Mahasiswa Studi di USU | 2023 (2023) | Perguruan tinggi negeri tujuan studi penerima manfaat beasiswa (pembebasan UKT penuh dan mentoring berkala oleh Ekosistem Yayasan YPSIM-YCIST) | YouTube Resmi YPSIM Official · Arsip Internal Terverifikasi: https://www.youtube.com/c/YPSIMOfficial/videos · https://www.youtube.com/watch?v=Hwk2Sjys9Zk · https://www.greenberita.com/2023/12/program-sofyan-tan-scholarship-ujudkan.html · https://ypsim.com/program-unggulan/beasiswa/sofyan-tan · https://luarkampus.id/kelas/208 | [5 link · 4 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-030 — Universitas Negeri Medan
-- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** UNIMED
 - **Kategori:** Universitas
 - **Awal Kerja Sama Tercatat:** `2024-05-25`
@@ -724,7 +734,7 @@
 | CLB-035 | Tier 2 | YCIST | FGD Harmony Talk: Exploring Diversity and Peace Empowerment | 2024-05-25 (2024) | Kontribusi kepakaran narasumber ahli bidang Suku dan Etnis (Dedi Andriansyah, S.Pd., M.Si., Dosen Pendidikan Antropologi UNIMED) | RMOLSUMUT.ID · SINTA Kemdiktisaintek: https://rmolsumut.id/fgd-ycist-perkaya-pemahaman-keberagaman-kerukunan-dan-kesetaraan · https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html · https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan/2 · https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan/all · https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan | [5 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-031 — Universitas Methodist Indonesia
-- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `MODERATE_DUAL_SOURCE`
+- **Tier & Penghubung:** `Tier 2` • Penghubung: `YCIST` • Tingkat Bukti: `MODERATE_DUAL_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** UMI
 - **Kategori:** Universitas
 - **Awal Kerja Sama Tercatat:** `2025`
@@ -746,7 +756,7 @@
 ### Tier 3 — Penerima Manfaat Kompetisi & Media Peliputan Berulang (10 Entitas)
 
 #### MTR-032 — Analisadaily.com
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** Analisadaily | Harian Analisa
 - **Kategori:** Media
 - **Awal Kerja Sama Tercatat:** `2023-09-16`
@@ -768,7 +778,7 @@
 | CLB-072 | Tier 3 | YCIST | Liputan Kampanye GEMAR dan Turnamen Basketball 3x3 Bertabur Beasiswa | 2026-09-19 (2026) | Peliputan jurnalistik / publikasi pers | Portal Berita Analisadaily.com: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia | [1 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-033 — RMOLSUMUT.ID
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** RMOL Sumut
 - **Kategori:** Media
 - **Awal Kerja Sama Tercatat:** `2023-09-16`
@@ -790,7 +800,7 @@
 | CLB-045 | Tier 3 | YCIST | Liputan Peluncuran Harmony Cards: A Journey for Peace | 2024-11-02 (2024) | Peliputan jurnalistik / publikasi pers | Portal Berita RMOLSUMUT.ID: https://www.rmolsumut.id/yayasan-cahaya-inspirasi-sofyan-tan-luncurkan-harmony-cards | [1 link · 1 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-034 — iNewsMedan.id
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** iNews Medan
 - **Kategori:** Media
 - **Awal Kerja Sama Tercatat:** `2024-05-25`
@@ -811,7 +821,7 @@
 | CLB-046 | Tier 3 | YCIST | Liputan Peluncuran Harmony Cards: A Journey for Peace | 2024-11-02 (2024) | Peliputan jurnalistik / publikasi pers dan pengindeksan tag khusus YCIST | Portal Berita iNewsMedan.id: https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman · https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman/2 · https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman/all | [3 link · 1 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-035 — LensaMedan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** lensamedan.co.id
 - **Kategori:** Media
 - **Awal Kerja Sama Tercatat:** `2024-05-25`
@@ -833,7 +843,7 @@
 | CLB-073 | Tier 3 | YCIST | Liputan Kampanye GEMAR dan Turnamen Basketball 3x3 | 2026-09-19 (2026) | Peliputan jurnalistik / publikasi pers | Portal Berita LensaMedan: https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html | [1 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-036 — Kitakini News
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** Kitakini.news (PT. Kitakini Media Perkasa) | kitakininews.co.id
 - **Kategori:** Media
 - **Awal Kerja Sama Tercatat:** `2024-11-02`
@@ -854,7 +864,7 @@
 | CLB-074 | Tier 3 | YCIST | Liputan Turnamen 3x3 ST Bhinneka Bertabur Beasiswa | 2026-09-19 (2026) | Peliputan jurnalistik / publikasi pers dan pengindeksan tag khusus YCIST | Portal Berita Kitakini News: https://www.kitakininews.co.id/tag/Yayasan-Cahaya-Inspirasi-Sofyan-Tan/ · https://www.kitakininews.co.id/tag/Yayasan-Cahaya-Inspirasi-Sofyan-Tan | [1 link · 1 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-037 — Kingston School Medan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** Kingston School | SMA Kingston
 - **Kategori:** Sekolah
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -874,7 +884,7 @@
 | CLB-075 | Tier 3 | YCIST | Turnamen Basketball 3x3 Kampanye GEMAR Bertabur Beasiswa | 2026-09-19 (2026) | Sekolah peserta turnamen dan penerima manfaat institusional (Juara 2 Kategori Putra peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka) | Analisadaily.com · Gesuri.id: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua | [7 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-038 — PrimeOne School Medan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** POS | SMA PrimeOne School | SMA Primeone A
 - **Kategori:** Sekolah
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -894,7 +904,7 @@
 | CLB-076 | Tier 3 | YCIST | Turnamen Basketball 3x3 Kampanye GEMAR Bertabur Beasiswa | 2026-09-19 (2026) | Sekolah peserta turnamen dan penerima manfaat institusional (Juara 3 Kategori Putra melalui tim SMA Primeone A peraih piala, uang tunai, dan beasiswa kuliah ST Bhinneka) | Analisadaily.com · Gesuri.id: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua | [7 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-039 — SMA Negeri 1 Medan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** SMAN 1 Medan | Smansa Medan
 - **Kategori:** Sekolah
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -914,7 +924,7 @@
 | CLB-077 | Tier 3 | YCIST | Turnamen Basketball 3x3 Kampanye GEMAR Bertabur Beasiswa | 2026-09-19 (2026) | Sekolah peserta turnamen dan penerima manfaat institusional (Juara 3 Kategori Putri peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka) | Analisadaily.com · Gesuri.id · Waspada.id: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua | [7 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-040 — SMA Negeri 13 Medan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** SMAN 13 Medan
 - **Kategori:** Sekolah
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -934,7 +944,7 @@
 | CLB-078 | Tier 3 | YCIST | Turnamen Basketball 3x3 Kampanye GEMAR Bertabur Beasiswa | 2026-09-19 (2026) | Sekolah peserta turnamen dan penerima manfaat institusional (Juara 2 Kategori Putri peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka) | Analisadaily.com · Gesuri.id · LensaMedan: https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/ · https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia · https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan · https://sumutcyber.com/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa · https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq · https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html · https://www.seputarsumut.com/berita/kemenpora-dan-komisi-x-dpr-gelar-gerakan-masyarakat-bugar-di-medan · https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua | [7 link · 2 file] Laporan Ekosistem Website Gemini (terverifikasi lintas sumber) |
 
 #### MTR-041 — SMA Negeri 8 Medan
-- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 3` • Penghubung: `YCIST` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Berita / Web Sebut YCIST` (`MEDIA_WEB_EKSPLISIT`)
 - **Alias / Variasi Nama:** SMAN 8 Medan | SMANDEL
 - **Kategori:** Sekolah
 - **Awal Kerja Sama Tercatat:** `2026-09-19`
@@ -956,7 +966,7 @@
 ### Tier 4A — Ekosistem Pendidikan & Sosial Saudara 2022 (YPSIM / USTB) (5 Entitas)
 
 #### MTR-042 — Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI
-- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM / USTB` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM / USTB` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Jejaring Ekosistem / Arsip` (`JEJARING_EKOSISTEM`)
 - **Alias / Variasi Nama:** BSKAP Kemendikbudristek | Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP) Kemendikbudristek | Kemendikbudristek | Kemendikbudristek RI
 - **Kategori:** Pemerintah
 - **Awal Kerja Sama Tercatat:** `2022-01-18`
@@ -977,7 +987,7 @@
 | CLB-015 | Tier 4A | YPSIM / USTB | Penerbitan SK Pendirian (No. 601/E/O/2022) & Peletakan Batu Pertama Universitas Satya Terra Bhinneka | 2022-08-16 (2022) | Penerbitan Izin Pendirian Perguruan Tinggi & Peletakan Batu Pertama oleh Mendikbudristek RI | Portal Berita (SuaraTani) · Instagram (@pamasdr.sofyantan) · Arsip Facebook USTB: https://www.suaratani.com/2022/08/cegah-anak-tidak-mampu-tak-bisa-kuliah.html · https://www.instagram.com/p/ChriByYgzEV/ · https://www.instagram.com/reel/ChriByYgzEV/ · https://www.instagram.com/reel/Dd9JZFvhVNF/ · https://www.youtube.com/watch?v=-PQowLEShS4 · https://www.youtube.com/watch?v=YHIqMxmI7EA · https://www.youtube.com/watch?v=S5wbSFNrnjo | [7 link · 6 file] SK Mendikbudristek RI No. 601/E/O/2022 · 2026-12-07_facebook_recheck.json · 2026-12-08_audit_tahun_2022.json (C-02) |
 
 #### MTR-043 — Komunitas ARMY Medan
-- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `THIN_SINGLE_SOURCE`
+- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `THIN_SINGLE_SOURCE` • Jejak Identifikasi: `Jejaring Ekosistem / Arsip` (`JEJARING_EKOSISTEM`)
 - **Alias / Variasi Nama:** ARMY Medan | Komunitas ARMY Medan (BTS)
 - **Kategori:** Komunitas Sosial
 - **Awal Kerja Sama Tercatat:** `2022-03-12`
@@ -997,7 +1007,7 @@
 | CLB-013 | Tier 4A | YPSIM | Donasi 'J-Hope & Suga Birthday's Charity for Orphans' bagi Siswa Anak Asuh YPSIM | 2022-03-12 (2022) | Filantropi Komunitas & Penyaluran Donasi Santunan Yatim/Piatu Siswa Anak Asuh YPSIM | Instagram (@anakasuhsultaniskandarmuda): https://www.instagram.com/p/CbFOKA1JIqx/ | [1 link · 1 file] instagram/@anakasuhsultaniskandarmuda (CbFOKA1JIqx) · 2026-12-08_audit_tahun_2022.json (C-05) |
 
 #### MTR-044 — Tanoto Foundation
-- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Jejaring Ekosistem / Arsip` (`JEJARING_EKOSISTEM`)
 - **Alias / Variasi Nama:** @tanotofoundation | Yayasan Tanoto
 - **Kategori:** Yayasan / NGO / Donor
 - **Awal Kerja Sama Tercatat:** `2022-07-01`
@@ -1017,7 +1027,7 @@
 | CLB-014 | Tier 4A | YPSIM | Pelatihan Guru/Kepala Sekolah & Pembinaan Siswa Anak Asuh YPSIM bersama Tanoto Foundation | 2022-07-01 (2022) | Kemitraan Peningkatan Kapasitas Pendidik & Program Kepemimpinan/Beasiswa Sekolah Mitra YPSIM | Instagram (@anakasuhsultaniskandarmuda): https://www.instagram.com/p/CfdEnmaJ9GQ/ · https://rri.co.id/medan/regional/106800/mengubah-hidup-bersama-tanoto-foundation · https://www.indonesiarichest.net/id/belajar-dari-sukanto-tanoto-membangun-kesuksesan/ | [3 link · 2 file] instagram/@anakasuhsultaniskandarmuda (CfdEnmaJ9GQ) · 2026-12-08_audit_tahun_2022.json (C-06) |
 
 #### MTR-045 — Penerbit Buku Kompas
-- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Jejaring Ekosistem / Arsip` (`JEJARING_EKOSISTEM`)
 - **Alias / Variasi Nama:** Buku Kompas | Penerbit Kompas
 - **Kategori:** Media & Penerbitan
 - **Awal Kerja Sama Tercatat:** `2022-09`
@@ -1037,7 +1047,7 @@
 | CLB-016 | Tier 4A | YPSIM | Penerbitan & Peluncuran Buku Biografi 'Sofyan Tan: Dokter Penakluk Badai' (Konteks Ekosistem YPSIM 2022) | 2022-09 (2022) | Penerbitan Karya Literasi & Dokumentasi Sejarah Pendiri Ekosistem YPSIM | Portal Berita & Katalog Resmi (Kompas.id / Gramedia / Buku Kompas): https://buku.kompas.id · https://www.kompasgramedia.com/about-kg/vision-mission · https://www.youtube.com/watch?v=cpEOmVis7JU · https://www.youtube.com/watch?v=KUzpNq9XOpI · https://perpustakaan.kemendagri.go.id/opac/index.php?p=show_detail&id=8316 · https://siquest.uajy.ac.id/Description/0000061477 · https://ebooks.gramedia.com/id/buku/sofyan-tan-dokter-penakluk-badai | [7 link · 5 file] 2026-12-08_audit_tahun_2022.json (C-09) |
 
 #### MTR-046 — Lions Club Medan Lestari
-- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE`
+- **Tier & Penghubung:** `Tier 4A` • Penghubung: `YPSIM` • Tingkat Bukti: `STRONG_MULTI_SOURCE` • Jejak Identifikasi: `Jejaring Ekosistem / Arsip` (`JEJARING_EKOSISTEM`)
 - **Alias / Variasi Nama:** @lcmlestari | LC Medan Lestari
 - **Kategori:** Organisasi Sosial / Komunitas
 - **Awal Kerja Sama Tercatat:** `2022-09-29`

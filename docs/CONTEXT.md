@@ -29,14 +29,15 @@ Seluruh agen dan skrip WAJIB mematuhi jalur folder berikut:
 
 ## 3. Skema Database Baku (`Informasi/master_data/`)
 
-### Tabel 1: `profil_mitra.csv` (Delimiter: `;`, Encoding: `utf-8-sig`, `22` Kolom)
+### Tabel 1: `profil_mitra.csv` (Delimiter: `;`, Encoding: `utf-8-sig`, `25` Kolom)
 Kolom wajib:
-`partner_id;nama_mitra;alias;kategori;tier_relasi;entitas_penghubung;tingkat_bukti;awal_kerja_sama;kolaborasi_terakhir;tahun_terakhir;tahun_awal;kolaborasi_terakhir_sort_key;rentang_kolaborasi;indikasi_aktivitas;deskripsi_organisasi;tujuan_visi_misi;motto;nilai_utama;website_resmi;akun_sosmed;sumber_temuan;status_verifikasi`
+`partner_id;nama_mitra;alias;kategori;tier_relasi;entitas_penghubung;tingkat_bukti;awal_kerja_sama;kolaborasi_terakhir;tahun_terakhir;tahun_awal;kolaborasi_terakhir_sort_key;rentang_kolaborasi;indikasi_aktivitas;jenis_identifikasi;label_identifikasi;daftar_jalur_identifikasi;deskripsi_organisasi;tujuan_visi_misi;motto;nilai_utama;website_resmi;akun_sosmed;sumber_temuan;status_verifikasi`
 - **`indikasi_aktivitas`**: Klasifikasi keterkinian faktual berbasis `tahun_terakhir`: `Aktif Terkini (2025–2026)`, `Periode Menengah (2023–2024)`, atau `Historis / Awal (2020–2022)`.
+- **`jenis_identifikasi`, `label_identifikasi`, & `daftar_jalur_identifikasi`**: Klasifikasi deterministik jejak keterkaitan langsung YCIST (prioritas `IG_RESMI_COLLAB` > `IG_TAGGED_MENTION` > `MEDIA_WEB_EKSPLISIT` > `JEJARING_EKOSISTEM`) berdasarkan pos/collab `@cahaya.inspirasi.sofyantan`, tab *Tagged*/mention, liputan berita/web eksplisit YCIST, atau jejaring saudara (`YPSIM`/`USTB`) & arsip internal tersanitasi.
 
-### Tabel 2: `log_kerja_sama.csv` (Delimiter: `;`, Encoding: `utf-8-sig`, `17` Kolom)
+### Tabel 2: `log_kerja_sama.csv` (Delimiter: `;`, Encoding: `utf-8-sig`, `19` Kolom)
 Kolom wajib:
-`collab_id;partner_id;nama_mitra;tier_relasi;entitas_penghubung;nama_program;tanggal_pelaksanaan;tahun;media_publikasi;url_sumber;bentuk_kerja_sama;tujuan_kegiatan;bukti_dokumen_atau_poster;sumber_ekstraksi;jumlah_link_bukti;jumlah_file_bukti;daftar_file_bukti`
+`collab_id;partner_id;nama_mitra;tier_relasi;entitas_penghubung;jenis_identifikasi;label_identifikasi;nama_program;tanggal_pelaksanaan;tahun;media_publikasi;url_sumber;bentuk_kerja_sama;tujuan_kegiatan;bukti_dokumen_atau_poster;sumber_ekstraksi;jumlah_link_bukti;jumlah_file_bukti;daftar_file_bukti`
 
 ### Klasifikasi 4 Tier (`tier_relasi` & `entitas_penghubung`) dan Tingkat Bukti (`tingkat_bukti`)
 - **`Tier 1`**: Mitra Operasional & Strategis Langsung YCIST (`entitas_penghubung = YCIST`), termasuk 3 sub-unit otonom USTB (`Centre for RISE USTB`, `Sustainability Living Lab USTB`, `Healing Space USTB`) yang ditandai `parent_entity: "Universitas Satya Terra Bhinneka"` pada `master_ycist.json`.
@@ -45,8 +46,8 @@ Kolom wajib:
 - **`Tier 4A`**: Jejaring Ekosistem Pendidikan & Sosial Saudara Non-YCIST Langsung Tahun 2022 (`entitas_penghubung = YPSIM` atau `YPSIM / USTB`, meliputi `C-01`, `C-02`, `C-04`, `C-05`, `C-06`, `C-09` dengan `BSKAP` digabung ke induk `Kemendikbudristek RI`). Jalur legislatif `PAMAS DPR RI` (`C-03`, `C-08`) hanya dicatat ringkas di `AUDIT_LOG.md`, dan `C-07` dibuang permanen.
 - **`tingkat_bukti`**: `STRONG_MULTI_SOURCE`, `MODERATE_DUAL_SOURCE`, atau `THIN_SINGLE_SOURCE` (menandai secara transparan `7` entitas bertumpu bukti tunggal: `6` Tier 1 + `1` Tier 4A `Komunitas ARMY Medan`; `MTR-005` King's College London ASEAN Society dinaikkan ke `MODERATE_DUAL_SOURCE` pasca-verifikasi pos langsung `@kclseasoc`).
 
-### File Terpadu: `master_ycist.json` & Arsip Visual Portabel `bukti_file/`
-Struktur JSON hierarkis di mana setiap objek mitra di array `partners` memuat profil lengkap (termasuk `tier_relasi`, `entitas_penghubung`, `tingkat_bukti`, dan `parent_entity`) serta array bersarang `collaborations`. Setiap objek kolaborasi di `collaborations` menyimpan `evidence_links` (array objek `{url, platform, title, domain, published_date, evidence_note}`) dan `evidence_files` (array objek `{relative_path, file_name, file_type, caption, source_url}` yang merujuk ke berkas portabel di `Informasi/master_data/laporan_akhir/bukti_file/<collab_id>/`). Root `master_ycist.json` juga menyimpan blok terpisah `single_coverage_media` (`7` kanal), `tier_summary` (Tier 1 vs Tier 1–3 vs Tier 1–4A), `evidence_enrichment_summary`, serta `privacy_sanitization_audit`.
+### File Terpadu: `master_ycist.json` & Arsip Visual Portabel `bukti_file/` + `logo_mitra/`
+Struktur JSON hierarkis di mana setiap objek mitra di array `partners` memuat profil lengkap (termasuk `tier_relasi`, `entitas_penghubung`, `tingkat_bukti`, `jenis_identifikasi`, `label_identifikasi`, `daftar_jalur_identifikasi`, `logo_path`, `logo_source_url`, dan `parent_entity`) serta array bersarang `collaborations`. Setiap objek kolaborasi di `collaborations` menyimpan `jenis_identifikasi`, `label_identifikasi`, `evidence_links` (array objek `{url, platform, title, domain, published_date, evidence_note, interaction_type}`), dan `evidence_files` (array objek `{relative_path, file_name, file_type, caption, source_url}` yang merujuk ke berkas portabel di `Informasi/master_data/laporan_akhir/bukti_file/<collab_id>/`). Root `master_ycist.json` juga menyimpan blok terpisah `single_coverage_media` (`7` kanal), `tier_summary` (Tier 1 vs Tier 1–3 vs Tier 1–4A), `evidence_enrichment_summary`, `logo_enrichment_summary`, `identification_summary`, serta `privacy_sanitization_audit`.
 
 ## 4. Aturan Kualitas, Sanitasi Privasi, & Anti-Halusinasi
 1. **Zero Fabrication**: Dilarang keras mengarang nama mitra, tanggal, motto, atau nilai organisasi. Jika tidak ditemukan di sumber mana pun setelah ditelusuri, isi dengan `"TIDAK_TERCANTUM"`.
