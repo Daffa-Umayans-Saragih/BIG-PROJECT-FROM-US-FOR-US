@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-12-09T08:44:36+07:00",
+  "total_partners": 46,
+  "partners_with_missing_fields_count": 41,
+  "total_collaborations": 82,
+  "collaborations_with_missing_fields_count": 4,
+  "missing_partners": [
+    {
+      "partner_id": "MTR-001",
+      "nama_mitra": "MIMPI Movement",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-002",
+      "nama_mitra": "Aequum Health Ltd",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-003",
+      "nama_mitra": "Komisi X DPR RI",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-004",
+      "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-005",
+      "nama_mitra": "King's College London ASEAN Society",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-006",
+      "nama_mitra": "Nusantara Innovation Forum",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-007",
+      "nama_mitra": "SabangMerauke",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-008",
+      "nama_mitra": "INKI Association",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto",
+        "website_resmi"
+      ]
+    },
+    {
+      "partner_id": "MTR-010",
+      "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-011",
+      "nama_mitra": "Duta Muda Indonesia",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto",
+        "website_resmi"
+      ]
+    },
+    {
+      "partner_id": "MTR-012",
+      "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-013",
+      "nama_mitra": "Indika Foundation",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-014",
+      "nama_mitra": "Campaign.com",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-018",
+      "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-019",
+      "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-020",
+      "nama_mitra": "Climate-U",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-021",
+      "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-022",
+      "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-023",
+      "nama_mitra": "Beneran Indonesia",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-024",
+      "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-025",
+      "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto",
+        "website_resmi"
+      ]
+    },
+    {
+      "partner_id": "MTR-026",
+      "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-027",
+      "nama_mitra": "SMP IT Khairul Imam Medan",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-028",
+      "nama_mitra": "SMA Muhammadiyah 02 Medan",
+      "tier_relasi": "Tier 1",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-029",
+      "nama_mitra": "Universitas Sumatera Utara",
+      "tier_relasi": "Tier 2",
+      "missing_fields": [
+        "motto",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-030",
+      "nama_mitra": "Universitas Negeri Medan",
+      "tier_relasi": "Tier 2",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-031",
+      "nama_mitra": "Universitas Methodist Indonesia",
+      "tier_relasi": "Tier 2",
+      "missing_fields": [
+        "motto",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-032",
+      "nama_mitra": "Analisadaily.com",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "nilai_utama"
+      ]
+    },
+    {
+      "partner_id": "MTR-033",
+      "nama_mitra": "RMOLSUMUT.ID",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "nilai_utama",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-034",
+      "nama_mitra": "iNewsMedan.id",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "nilai_utama"
+      ]
+    },
+    {
+      "partner_id": "MTR-035",
+      "nama_mitra": "LensaMedan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "nilai_utama",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-036",
+      "nama_mitra": "Kitakini News",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "nilai_utama",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-037",
+      "nama_mitra": "Kingston School Medan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-038",
+      "nama_mitra": "PrimeOne School Medan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-039",
+      "nama_mitra": "SMA Negeri 1 Medan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-040",
+      "nama_mitra": "SMA Negeri 13 Medan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-041",
+      "nama_mitra": "SMA Negeri 8 Medan",
+      "tier_relasi": "Tier 3",
+      "missing_fields": [
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-042",
+      "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+      "tier_relasi": "Tier 4A",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-043",
+      "nama_mitra": "Komunitas ARMY Medan",
+      "tier_relasi": "Tier 4A",
+      "missing_fields": [
+        "tujuan_visi_misi",
+        "motto",
+        "website_resmi",
+        "akun_sosmed"
+      ]
+    },
+    {
+      "partner_id": "MTR-044",
+      "nama_mitra": "Tanoto Foundation",
+      "tier_relasi": "Tier 4A",
+      "missing_fields": [
+        "motto"
+      ]
+    },
+    {
+      "partner_id": "MTR-045",
+      "nama_mitra": "Penerbit Buku Kompas",
+      "tier_relasi": "Tier 4A",
+      "missing_fields": [
+        "motto"
+      ]
+    }
+  ],
+  "missing_collaborations": [
+    {
+      "collab_id": "CLB-062",
+      "partner_id": "MTR-018",
+      "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+      "nama_program": "Penanaman Bibit Pohon Hari Bumi & Kampanye Edukasi Karhutla/Pelestarian Alam",
+      "missing_fields": [
+        "bukti_dokumen_atau_poster"
+      ]
+    },
+    {
+      "collab_id": "CLB-071",
+      "partner_id": "MTR-026",
+      "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+      "nama_program": "Turnamen Basketball 3x3 Piala Kemenpora dalam Rangkaian Kampanye GEMAR",
+      "missing_fields": [
+        "bukti_dokumen_atau_poster"
+      ]
+    },
+    {
+      "collab_id": "CLB-081",
+      "partner_id": "MTR-027",
+      "nama_mitra": "SMP IT Khairul Imam Medan",
+      "nama_program": "Aksi Nyata Gerak Dampak Academy: Edukasi Kesiapsiagaan Bencana Berbasis Permainan Kartu & Praktik",
+      "missing_fields": [
+        "bukti_dokumen_atau_poster"
+      ]
+    },
+    {
+      "collab_id": "CLB-082",
+      "partner_id": "MTR-028",
+      "nama_mitra": "SMA Muhammadiyah 02 Medan",
+      "nama_program": "Aksi Nyata Gerak Dampak Academy: Sosialisasi dan Simulasi Pertolongan Pertama (P3K & PMR)",
+      "missing_fields": [
+        "bukti_dokumen_atau_poster"
+      ]
+    }
+  ]
+}

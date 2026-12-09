@@ -1,0 +1,3783 @@
+{
+  "generated_at": "2026-12-08T14:05:29+07:00",
+  "audit_mode": "READ_ONLY_PRE_MIGRATION",
+  "immutability_guarantee": "Tidak ada file di Informasi/master_data/, Informasi/gemini_website/, Informasi/antigravity/, maupun src/ yang diubah pada fase ini.",
+  "project_inventory": {
+    "docs": [
+      {
+        "path": "docs/AUTONOMOUS_PIPELINE.md",
+        "size_bytes": 10636,
+        "lines": 116
+      },
+      {
+        "path": "docs/CONTEXT.md",
+        "size_bytes": 4376,
+        "lines": 47
+      },
+      {
+        "path": "docs/MASTER_PROMPT.md",
+        "size_bytes": 16968,
+        "lines": 158
+      },
+      {
+        "path": "docs/RECHECK_PROTOCOL.md",
+        "size_bytes": 3094,
+        "lines": 31
+      }
+    ],
+    "src": [
+      {
+        "path": "src/analysis/generate_report.py",
+        "size_bytes": 27109,
+        "lines": 454
+      },
+      {
+        "path": "src/processing/alias_map.json",
+        "size_bytes": 9398,
+        "lines": 293
+      },
+      {
+        "path": "src/processing/init_stage1.py",
+        "size_bytes": 2851,
+        "lines": 89
+      },
+      {
+        "path": "src/processing/inspect_all_sources.py",
+        "size_bytes": 6022,
+        "lines": 121
+      },
+      {
+        "path": "src/processing/inspect_stage2.py",
+        "size_bytes": 2125,
+        "lines": 48
+      },
+      {
+        "path": "src/processing/merge_pipeline.py",
+        "size_bytes": 30156,
+        "lines": 709
+      },
+      {
+        "path": "src/processing/state_manager.py",
+        "size_bytes": 4448,
+        "lines": 137
+      },
+      {
+        "path": "src/scraping_internet/external_channels.py",
+        "size_bytes": 19297,
+        "lines": 431
+      },
+      {
+        "path": "src/scraping_internet/partner_profiler.py",
+        "size_bytes": 15214,
+        "lines": 355
+      },
+      {
+        "path": "src/scraping_internet/pdf_extractor.py",
+        "size_bytes": 16595,
+        "lines": 392
+      },
+      {
+        "path": "src/scraping_internet/web_discoverer.py",
+        "size_bytes": 29931,
+        "lines": 709
+      },
+      {
+        "path": "src/scraping_internet/ycist_channels_crawler.py",
+        "size_bytes": 7884,
+        "lines": 173
+      },
+      {
+        "path": "src/scraping_sosmed/curate_poster_assets.py",
+        "size_bytes": 6970,
+        "lines": 195
+      },
+      {
+        "path": "src/scraping_sosmed/fb_explorer.py",
+        "size_bytes": 23114,
+        "lines": 540
+      },
+      {
+        "path": "src/scraping_sosmed/ig_explorer.py",
+        "size_bytes": 38065,
+        "lines": 882
+      },
+      {
+        "path": "src/scraping_sosmed/poster_analyzer.py",
+        "size_bytes": 10903,
+        "lines": 256
+      },
+      {
+        "path": "src/scraping_sosmed/setup_login.py",
+        "size_bytes": 1558,
+        "lines": 47
+      }
+    ],
+    "Informasi/antigravity": {
+      "assets_poster": {
+        "total_files": 251,
+        "total_bytes": 69847420,
+        "image_or_media_archive_count": 249,
+        "other_files": [
+          {
+            "path": "Informasi/antigravity/assets_poster/2026-12-07_poster_extracted.json",
+            "size_bytes": 286875,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "posters"
+            ],
+            "summary": {
+              "unique_posters_analyzed": 245,
+              "total_partner_detections": 501,
+              "posters_with_partners": 227
+            }
+          },
+          {
+            "path": "Informasi/antigravity/assets_poster/poster_manifest.json",
+            "size_bytes": 341373,
+            "top_keys": [
+              "generated_at",
+              "total_unique_posters",
+              "skipped_duplicates_count",
+              "skipped_small_or_invalid_count",
+              "skipped_duplicates",
+              "posters"
+            ]
+          }
+        ]
+      },
+      "facebook": {
+        "total_files": 7,
+        "total_bytes": 719177,
+        "image_or_media_archive_count": 4,
+        "other_files": [
+          {
+            "path": "Informasi/antigravity/facebook/2026-12-07_facebook_full.json",
+            "size_bytes": 4074,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "discovered_pages",
+              "about_pages",
+              "timeline_posts",
+              "events",
+              "photos_albums",
+              "public_search_posts"
+            ],
+            "summary": {
+              "discovered_pages_count": 23,
+              "ycist_pages_about_count": 0,
+              "timeline_posts_count": 0,
+              "events_count": 0,
+              "photos_albums_count": 0,
+              "public_search_posts_count": 0
+            }
+          },
+          {
+            "path": "Informasi/antigravity/facebook/2026-12-07_facebook_recheck.json",
+            "size_bytes": 39109,
+            "top_keys": [
+              "ig_post_dates",
+              "ig_profiles",
+              "fb_partner_pages",
+              "spa_web_renders",
+              "login_or_captcha_warnings"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/facebook/fb_checkpoint.json",
+            "size_bytes": 3811,
+            "top_keys": [
+              "discovered_pages",
+              "about_pages",
+              "timeline_posts",
+              "events",
+              "photos_albums",
+              "public_search_posts"
+            ]
+          }
+        ]
+      },
+      "instagram": {
+        "total_files": 490,
+        "total_bytes": 153355390,
+        "image_or_media_archive_count": 488,
+        "other_files": [
+          {
+            "path": "Informasi/antigravity/instagram/2026-12-07_instagram_full.json",
+            "size_bytes": 2053723,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "profiles",
+              "hashtag_scans",
+              "posts"
+            ],
+            "summary": {
+              "primary_handle": "cahaya.inspirasi.sofyantan",
+              "profiles_inspected": 30,
+              "total_posts_extracted": 11565,
+              "ycist_relevant_posts": 548,
+              "collab_posts_count": 84,
+              "tagged_posts_count": 30,
+              "posters_downloaded_count": 968,
+              "hashtags_scanned": [
+                "ycist",
+                "yayasancahayainspirasisofyantan",
+                "cahayainspirasisofyantan",
+                "shiningandinspiring",
+                "sofyantanscholarship",
+                "beasiswasofyantan",
+                "harmonycards",
+                "harmonytalk",
+                "gerakdampakacademy",
+                "inspiraction",
+                "yayasancahayainspirasi",
+                "cahayainspirasi",
+                "harmonycard",
+                "inspiractionminiseries",
+                "kickoffinspiraction",
+                "sofyantanscholarship2026",
+                "ycistinimpact",
+                "sofyantan",
+                "gerakdampak",
+                "harmonypaths",
+                "yaysaninsprasisofyantan",
+                "yaysaninsipirasisofyantan",
+                "cahayainspirasifoundation",
+                "harmony",
+                "testimoniharmonycard",
+                "drsofyantan",
+                "playgameswithycist",
+                "harmonytalks",
+                "cahayainpirasisofyantan",
+                "levelupwithycist",
+                "knowingmorewithycist",
+                "tipsandtrickycist",
+                "inspiringvideochallengeycist"
+              ],
+              "raw_nodes_captured": 11565,
+              "strict_ycist_relevant_posts": 548,
+              "excluded_passive_noise_posts": 863,
+              "posters_kept_count": 217,
+              "archived_non_poster_media_count": 488
+            }
+          },
+          {
+            "path": "Informasi/antigravity/instagram/ig_checkpoint.json",
+            "size_bytes": 30782770
+          }
+        ]
+      },
+      "pdf_documents": {
+        "total_files": 6,
+        "total_bytes": 119096226,
+        "image_or_media_archive_count": 0,
+        "other_files": [
+          {
+            "path": "Informasi/antigravity/pdf_documents/2026-12-07_pdf_extracted.json",
+            "size_bytes": 12230,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "scanned_pages_manifest",
+              "failed_downloads",
+              "documents"
+            ],
+            "summary": {
+              "candidate_pdf_urls": 2,
+              "downloaded_pdfs": 3,
+              "relevant_pdfs": 3,
+              "total_evidence_hits": 7,
+              "pdfs_with_scanned_pages": 0,
+              "failed_downloads_count": 0
+            }
+          },
+          {
+            "path": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Annual_Report_2023_e377fa79c2.pdf",
+            "size_bytes": 3130593
+          },
+          {
+            "path": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Annual_Report_IF_2022.pdf",
+            "size_bytes": 64258686
+          },
+          {
+            "path": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b_a5b5a73d.pdf",
+            "size_bytes": 13414169
+          },
+          {
+            "path": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Compressed_Laporan_Tahunan_Indika_Foundation_2025_a623485a21_ab47c5f5.pdf",
+            "size_bytes": 24819528
+          },
+          {
+            "path": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Laporan_Tahunan_Indika_Foundation_2024_a59c2986b6.pdf",
+            "size_bytes": 13461020
+          }
+        ]
+      },
+      "web_scrape": {
+        "total_files": 18,
+        "total_bytes": 3341897,
+        "image_or_media_archive_count": 0,
+        "other_files": [
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-07_partner_profiles.json",
+            "size_bytes": 81552,
+            "top_keys": [
+              "generated_at",
+              "ycist_profile",
+              "total_profiles",
+              "profiles"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-07_partner_profiles_recheck.json",
+            "size_bytes": 16072,
+            "top_keys": [
+              "generated_at",
+              "recheck_layer",
+              "total_profiles",
+              "profiles"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-07_recheck_layer4_media.json",
+            "size_bytes": 5997,
+            "top_keys": [
+              "youtube_channels",
+              "wayback_checks",
+              "indika_report_pdfs",
+              "indika_reports_spa",
+              "indika_annual_reports_2022_2024_scan",
+              "indika_annual_reports_2023_2024_scan"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-07_web_discovery.json",
+            "size_bytes": 1404585,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "discovered_pdf_links",
+              "discovered_social_links",
+              "records"
+            ],
+            "summary": {
+              "seed_files_count": 5,
+              "ddgs_supplement_queries_count": 8,
+              "portal_search_domains_count": 16,
+              "total_unique_urls_crawled": 320,
+              "relevant_records_count": 120,
+              "failed_or_blocked_count": 92,
+              "discovered_pdf_links_count": 2,
+              "discovered_social_links_count": 55
+            }
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-07_youtube_linkedin.json",
+            "size_bytes": 12153,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "youtube_videos",
+              "linkedin"
+            ],
+            "summary": {
+              "youtube_videos_count": 4,
+              "linkedin_login_status": "LOGGED_IN",
+              "linkedin_companies_count": 1,
+              "linkedin_posts_count": 0
+            }
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-08_audit_tahun_2022.json",
+            "size_bytes": 86752,
+            "top_keys": [
+              "generated_at",
+              "audit_scope",
+              "root_cause_conclusion",
+              "check_1_instagram_local_and_live_browser",
+              "check_2_posters_and_media_archives",
+              "check_3_other_local_sources_and_indika_2022_pdf",
+              "check_4_external_web_youtube_linkedin_carrd_2022",
+              "check_5_classification"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/2026-12-08_audit_tahun_2022.md",
+            "size_bytes": 13456
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/curated_collaborations.json",
+            "size_bytes": 55902,
+            "top_keys": [
+              "collaborations"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/curated_partner_candidates.json",
+            "size_bytes": 25054,
+            "top_keys": [
+              "ycist_profile",
+              "partners"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/partner_profiler_checkpoint.json",
+            "size_bytes": 18352,
+            "top_keys": [
+              "profiles"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/seed_urls_batch2.json",
+            "size_bytes": 31610,
+            "top_keys": [
+              "generated_at",
+              "source",
+              "entries"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/seed_urls_batch3.json",
+            "size_bytes": 6149,
+            "top_keys": [
+              "generated_at",
+              "source",
+              "entries"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/seed_urls_batch4.json",
+            "size_bytes": 12003,
+            "top_keys": [
+              "generated_at",
+              "source",
+              "entries"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/seed_urls_batch5.json",
+            "size_bytes": 1748,
+            "top_keys": [
+              "generated_at",
+              "source",
+              "entries"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/seed_urls_from_search_web.json",
+            "size_bytes": 39678,
+            "top_keys": [
+              "generated_at",
+              "source",
+              "entries"
+            ]
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/web_discovery_checkpoint.json",
+            "size_bytes": 1364419,
+            "list_len": 320
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/web_discovery_stats.json",
+            "size_bytes": 26513,
+            "top_keys": [
+              "generated_at",
+              "summary",
+              "failed_or_blocked_urls"
+            ],
+            "summary": {
+              "seed_files_count": 5,
+              "ddgs_supplement_queries_count": 8,
+              "portal_search_domains_count": 16,
+              "total_unique_urls_crawled": 320,
+              "relevant_records_count": 120,
+              "failed_or_blocked_count": 92,
+              "discovered_pdf_links_count": 2,
+              "discovered_social_links_count": 55
+            }
+          },
+          {
+            "path": "Informasi/antigravity/web_scrape/ypsim_official_crawl.json",
+            "size_bytes": 139902,
+            "top_keys": [
+              "generated_at",
+              "pages_crawled",
+              "ycist_relevant_pages",
+              "social_links",
+              "pdf_links",
+              "pages"
+            ]
+          }
+        ]
+      }
+    },
+    "Informasi/gemini_website": [
+      {
+        "path": "Informasi/gemini_website/extracted_tables/gemini_log_kerja_sama.csv",
+        "size_bytes": 21611,
+        "rows": 42,
+        "columns": [
+          "nama_mitra",
+          "nama_program",
+          "tanggal_pelaksanaan",
+          "media_publikasi",
+          "url_sumber",
+          "bentuk_kerja_sama",
+          "tujuan_kegiatan"
+        ]
+      },
+      {
+        "path": "Informasi/gemini_website/extracted_tables/gemini_profil_mitra.csv",
+        "size_bytes": 16295,
+        "rows": 20,
+        "columns": [
+          "nama_mitra",
+          "alias",
+          "kategori",
+          "awal_kerja_sama",
+          "deskripsi_organisasi",
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama",
+          "website_resmi",
+          "url_sumber_profil"
+        ]
+      },
+      {
+        "path": "Informasi/gemini_website/raw_reports/infografis_pemetaan_ekosistem_mitra_dan_kolaborasi_ycist_2019_2026.html",
+        "size_bytes": 138304,
+        "lines": 1906
+      },
+      {
+        "path": "Informasi/gemini_website/raw_reports/Pemetaan Mitra dan Kolaborasi YCIST.docx",
+        "size_bytes": 773766
+      },
+      {
+        "path": "Informasi/gemini_website/raw_reports/Pemetaan Mitra dan Kolaborasi YCIST.md",
+        "size_bytes": 592600,
+        "total_lines": 904,
+        "base64_lines_skipped": [
+          902,
+          904
+        ],
+        "clean_lines": 902,
+        "clean_chars": 155090
+      },
+      {
+        "path": "Informasi/gemini_website/raw_reports/Pemetaan Mitra dan Kolaborasi YCIST.pdf",
+        "size_bytes": 1305833,
+        "pages": 84
+      }
+    ],
+    "Informasi/master_data": [
+      {
+        "path": "Informasi/master_data/ambiguous_entity_review.json",
+        "size_bytes": 368,
+        "top_keys": [
+          "ambiguous_pairs"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/laporan_akhir/analisis_statistik_dan_nilai.json",
+        "size_bytes": 31703,
+        "top_keys": [
+          "generated_at",
+          "summary",
+          "partners_by_category",
+          "collaborations_by_year",
+          "collaboration_forms_distribution",
+          "top_partners",
+          "value_alignment_clusters",
+          "co_occurrence_network",
+          "completeness_and_recheck_delta"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/laporan_akhir/AUDIT_LOG.md",
+        "size_bytes": 27612,
+        "lines": 166
+      },
+      {
+        "path": "Informasi/master_data/laporan_akhir/LAPORAN_KOMPREHENSIF_MITRA_YCIST.md",
+        "size_bytes": 120034,
+        "lines": 671
+      },
+      {
+        "path": "Informasi/master_data/log_kerja_sama.csv",
+        "size_bytes": 39148,
+        "rows": 52,
+        "columns": [
+          "collab_id",
+          "partner_id",
+          "nama_mitra",
+          "nama_program",
+          "tanggal_pelaksanaan",
+          "tahun",
+          "media_publikasi",
+          "url_sumber",
+          "bentuk_kerja_sama",
+          "tujuan_kegiatan",
+          "bukti_dokumen_atau_poster",
+          "sumber_ekstraksi"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/master_ycist.json",
+        "size_bytes": 114102,
+        "top_keys": [
+          "generated_at",
+          "gemini_website_integration",
+          "summary",
+          "ycist_profile",
+          "partners"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/missing_fields_audit.json",
+        "size_bytes": 5395,
+        "top_keys": [
+          "generated_at",
+          "total_partners",
+          "partners_with_missing_fields_count",
+          "total_collaborations",
+          "collaborations_with_missing_fields_count",
+          "missing_partners",
+          "missing_collaborations"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/pipeline_state.json",
+        "size_bytes": 7079,
+        "top_keys": [
+          "project",
+          "overall_status",
+          "created_at",
+          "updated_at",
+          "waiting_for_login",
+          "tool_inventory",
+          "gemini_website_status",
+          "stages"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/pre_recheck_metrics.json",
+        "size_bytes": 323,
+        "top_keys": [
+          "captured_at",
+          "total_partners",
+          "total_collaborations",
+          "partners_missing_deskripsi",
+          "partners_missing_visi_misi",
+          "partners_missing_motto",
+          "partners_missing_nilai",
+          "partners_missing_awal_kerja_sama",
+          "partners_verified_complete"
+        ]
+      },
+      {
+        "path": "Informasi/master_data/profil_mitra.csv",
+        "size_bytes": 42479,
+        "rows": 28,
+        "columns": [
+          "partner_id",
+          "nama_mitra",
+          "alias",
+          "kategori",
+          "awal_kerja_sama",
+          "deskripsi_organisasi",
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama",
+          "website_resmi",
+          "akun_sosmed",
+          "sumber_temuan",
+          "status_verifikasi"
+        ]
+      }
+    ]
+  },
+  "projected_tier_counts": {
+    "baseline_current_master_data": {
+      "partners": 28,
+      "logs": 52,
+      "gemini_website_status": "EMPTY_NOT_PROVIDED (0 ingested)"
+    },
+    "gemini_extracted_tables": {
+      "main_entities": 20,
+      "overlaps_with_antigravity": 7,
+      "gemini_only_main_entities": 13,
+      "logs": 42,
+      "single_coverage_media_separate_table": 7
+    },
+    "projected_option_a_ustb_subunits_distinct": {
+      "tier_1_entities": 28,
+      "tier_1_logs": 54,
+      "tier_1_logs_if_gm04_held": 53,
+      "tier_2_entities": 3,
+      "tier_2_logs": 3,
+      "tier_3_main_entities": 10,
+      "tier_3_main_logs": 18,
+      "tier_3_single_media_appendix_entities": 7,
+      "tier_3_single_media_appendix_logs": 7,
+      "subtotal_ycist_scope_tier1_to_tier3_main": {
+        "entities": 41,
+        "logs": 75
+      },
+      "subtotal_ycist_scope_including_single_media_rows": {
+        "entities": 48,
+        "logs": 82
+      },
+      "tier_4a_ypsim_ustb_only": {
+        "new_entities_range": "5-6 (Kemendikbudristek, Lions Club Medan Lestari, ARMY Medan, Tanoto Foundation, Penerbit Buku Kompas, plus opsi BSKAP terpisah; YPSIM/Indika C-01 sudah ada di Tier 1)",
+        "new_logs_range": "6-7"
+      },
+      "tier_4b_pamas_dpr_ri_additional": {
+        "new_entities_range": "4-5 (PAMAS Rumah Aspirasi, Unika Santo Thomas, Universitas Quality, STMIK TIME, Politeknik MBP + opsi BISA Fest)",
+        "new_logs_range": "2-3"
+      },
+      "total_ecosystem_option_a_with_4a_only": {
+        "entities": "46-47 (utama) | 53-54 (jika 7 media tunggal masuk CSV)",
+        "logs": "81-82 (utama) | 88-89 (jika 7 media tunggal masuk CSV)"
+      },
+      "total_ecosystem_option_a_with_4a_and_4b": {
+        "entities": "50-52 (utama) | 57-59 (jika 7 media tunggal masuk CSV)",
+        "logs": "83-85 (utama) | 90-92 (jika 7 media tunggal masuk CSV)"
+      }
+    },
+    "projected_option_b_ustb_subunits_consolidated": {
+      "tier_1_entities": 25,
+      "tier_1_logs_note": "49 log jika seluruh 5 log sub-unit 2026 melebur ke CLB-037 (+2 GM baru = 52 - 5 + 2), atau 52 log jika 3 program spesifik 2026 (Hari Bumi, Seminar Keluarga, World Mental Health Day) tetap dibedakan di bawah USTB.",
+      "tier_2_and_3_main": {
+        "entities": 13,
+        "logs": 21
+      },
+      "total_ecosystem_option_b_with_4a_only": {
+        "entities": "43-44 (utama)",
+        "logs": "76-80"
+      }
+    }
+  },
+  "gemini_unique_claims_verification": [
+    {
+      "claim_id": "GC-01",
+      "claim_topic": "PTP Connect 2024 (Pusdatin Kemendikdasmen & USTB & YCIST)",
+      "verdict": "TERKONFIRMASI_KUAT_SAMA_SALING_MENGUATKAN",
+      "local_antigravity_proofs": [
+        "web_discovery.json: https://jabfungptp.kemendikdasmen.go.id/index.php/2024/11/21/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran",
+        "web_discovery.json: https://cims.satyaterrabhinneka.ac.id/",
+        "instagram_full.json: DCoA4qLyP8E, DCseX43yjs8, DEMsP34veZr, DPXtfAkiP8c",
+        "poster_extracted.json: ig_20241121_DCoA4qLyP8E_s1.jpg (Harmony Cards Showcase at PTP Connect 2024, 18-20 Nov 2024)"
+      ],
+      "gemini_additional_proof": "Artikel https://www.hetanews.com/article/294033/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran & penegasan keikutsertaan bersama akademisi USTB."
+    },
+    {
+      "claim_id": "GC-02",
+      "claim_topic": "Narasumber UNIMED (Dedi Andriansyah, S.Pd., M.Si., SINTA ID 6997950) pada FGD Harmony Talk 25 Mei 2024",
+      "verdict": "TERKONFIRMASI_KUAT_SALING_MELENGKAPI",
+      "local_antigravity_proofs": [
+        "web_discovery.json: 4+ berita (rmolsumut.id, lensamedan.co.id, medan.inews.id) menyebut 'Dedi Andriansyah, S.Pd., M.Si untuk suku & etnis'",
+        "poster_extracted.json: ig_20240525_C7X_Q0nSJMw.jpg mencantumkan Dedi Andriansyah sebagai pembicara FGD Harmony Talk"
+      ],
+      "gemini_additional_proof": "Membawa ID SINTA 6997950 untuk memverifikasi afiliasi institusional resmi ke Universitas Negeri Medan (UNIMED) + profil lengkap & motto 'The Character Building University'."
+    },
+    {
+      "claim_id": "GC-03",
+      "claim_topic": "Keterkaitan peserta Universitas Methodist Indonesia (UMI) pada Buku Impact Collaboration 2025 hlm. 18",
+      "verdict": "TERKONFIRMASI_KUAT_REKONSILIASI_HALAMAN_PDF_VS_CETAK",
+      "local_antigravity_proofs": [
+        "PDF lokal backend_indikafoundation_org_Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b_a5b5a73d.pdf: halaman PDF ke-11 merupakan spread 2 halaman bernomor cetak 18–19 berjudul 'Pintu Itu Tak Pernah Terkunci: Menemukan Makna Damai yang Sejati — Yayasan Cahaya Inspirasi Sofyan Tan, Sumatra Utara — Universitas Methodist Indonesia, Medan'."
+      ],
+      "gemini_additional_proof": "Menjelaskan bahwa 'hlm. 18' di Website Gemini dan 'PDF p. 11' merujuk pada bukti primer yang persis sama. Sebelumnya UMI masuk excluded_non_partners sehingga perlu dipindahkan ke Tier 2."
+    },
+    {
+      "claim_id": "GC-04",
+      "claim_topic": "Seminar #IMPACTFULYOUTH 9–12 Agustus 2023 & narasumber dosen USTB Hendris Syah Putra",
+      "verdict": "TERKONFIRMASI_KUAT_MEMPERBAHARUI_TANGGAL_TERAWAL",
+      "local_antigravity_proofs": [
+        "instagram_full.json: kampanye harian #AgentOfImpactfulYouth dimulai 2023-08-09 (CvtkBuuPQ4_) hingga 2023-08-15 (Cv9AL1Tpr3p)",
+        "poster_extracted.json: ig_20230811_CvzmUayJUK_.jpg mencantumkan 'Hendris Syah Putra, S.P., M.Si (Dosen Agribisnis Universitas ST Bhinneka; Kepala LPPM)' beserta Muhtar Ardansah Munthe, Vista Uli Sihombing, M. Fariz Afif Hasibuan, dan Shelvina Zhang (USU/YCIST)"
+      ],
+      "gemini_additional_proof": "CV Scribd Hendris Syah Putra & E-Certificate mail.google.com menegaskan keterlibatan awal 9-12 Agustus 2023 (menggeser awal_kerja_sama USTB dari 2023-08-12 -> 2023-08-09)."
+    },
+    {
+      "claim_id": "GC-05",
+      "claim_topic": "Konteks historis PAABS 1990 / 6.299 anak asuh / pembiayaan >Rp27 miliar",
+      "verdict": "TERKONFIRMASI_KONTEKS_HISTORIS_YPSIM",
+      "local_antigravity_proofs": [
+        "ypsim_official_crawl.json: 2 hit PAABS (ypsim.com/program-unggulan/beasiswa/sofyan-tan & /anak-asuh) menyebut PAABS sejak 1990, dan 2 hit berita >Rp27 M",
+        "web_discovery.json: greenberita.com menyebut kelanjutan PAABS ke Sofyan Tan Scholarship"
+      ],
+      "gemini_additional_proof": "Merupakan rekam jejak historis ekosistem YPSIM per pemaparan September 2023, tetap dibedakan dari berdirinya entitas YCIST (2019) agar tidak mengklaim histori 1990 sebagai kolaborasi langsung YCIST."
+    },
+    {
+      "claim_id": "GC-06",
+      "claim_topic": "5 SMA Pemenang Turnamen Basketball 3x3 Piala Kemenpora (19–20 September 2026)",
+      "verdict": "TERKONFIRMASI_KUAT_PERLU_RESOLUSI_EKSKLUSI",
+      "local_antigravity_proofs": [
+        "web_discovery.json: 8 artikel berita lokal (analisadaily.com, prosumut.com, dll.) menyebut juara SMA SIM, SMA Kingston, SMA Primeone A, SMAN 8, SMAN 13, SMAN 1",
+        "poster_extracted.json: ig_20260921_Ddirt4NzOO7.jpg (Champions Smandel Spartan 8 Juara 1 Putri)"
+      ],
+      "gemini_additional_proof": "Menambahkan profil, visi/misi, dan motto terverifikasi ke-5 sekolah untuk masuk ke Tier 3 (Penerima Manfaat Kompetisi), setelah sebelumnya diblokir oleh excluded_non_partners di alias_map.json."
+    },
+    {
+      "claim_id": "GC-07",
+      "claim_topic": "5 Portal Media Berulang & 7 Kanal Media/Agregator Tunggal",
+      "verdict": "TERKONFIRMASI_DENGAN_CATATAN_HOMONIM_CIT73",
+      "local_antigravity_proofs": [
+        "web_discovery.json memiliki URL artikel asli dari Analisadaily, RMOLSumut, iNewsMedan, LensaMedan, Armadaberita, Gesuri, Waspada, Prosumut, Hetanews, Kompasiana"
+      ],
+      "gemini_additional_proof": "Catatan kritis pada daftar 128 kutipan Gemini: Kutipan #73 mengarah ke https://khidmat-kesra.online/ (Fraksi PKS DPR RI) akibat kekeliruan homonim singkatan 'PKS' (Perjanjian Kerja Sama vs Partai Keadilan Sejahtera) — WAJIB dibuang saat migrasi."
+    },
+    {
+      "claim_id": "GC-08",
+      "claim_topic": "GM-04: Program Kontribusi Awardee di SMA/SMK SIM (Hands-On Informatics Jan/Apr 2026 & Alumni Back To School Jul 2026)",
+      "verdict": "BUKTI_TERBATAS_WORKSPACE_PRIBADI",
+      "local_antigravity_proofs": [
+        "Tidak ditemukan di hasil scraping publik Antigravity (Instagram/Web/PDF/Poster)."
+      ],
+      "gemini_additional_proof": "Satu-satunya tautan pada gemini_log_kerja_sama.csv baris 5 dan infografis HTML adalah URL Google Drive pribadi (1g_YXOh2oggU3pOsFtnp7FEdP0hSocw2h: JURNAL PERKEMBANGAN AWARDEE.pdf). Jika dimigrasikan, tautan Drive wajib disanitasi menjadi penanda arsip internal tanpa ID/URL."
+    }
+  ],
+  "privacy_and_sanitization_audit": {
+    "unique_private_workspace_urls": [
+      {
+        "id": "PRIV-01",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1SvZUFzOfbYiU7CRKNRV_skBNDTiLG1Hb",
+        "label_in_doc": "Dokumen Perjanjian Kesepakatan Sofyan Tan Scholarship.pdf (Cit #1)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-02",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1KwzM3qL2bITckD7gTaG63NAI--oodYMN",
+        "label_in_doc": "PKS Daffa Umayans Saragih, Awardee 2025.pdf (Cit #16)",
+        "pii_exposed": true,
+        "pii_name": "Daffa Umayans Saragih",
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-03",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1g_YXOh2oggU3pOsFtnp7FEdP0hSocw2h",
+        "label_in_doc": "JURNAL PERKEMBANGAN AWARDEE.pdf (Cit #26, CSV row 5, HTML modal)",
+        "pii_exposed": false,
+        "critical_leak": true,
+        "found_in_files": [
+          "extracted_tables/gemini_log_kerja_sama.csv (baris 5)",
+          "infografis_pemetaan_ekosistem_mitra_dan_kolaborasi_ycist_2019_2026.html",
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-04",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1yFFhfmQrtjBuh2axstnU77j7o6_kbGQ_i9dWmbRziRY",
+        "label_in_doc": "Dokumen tanpa judul (Cit #28)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-05",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1qpUkVp8fWzSxxh6Ofc1zMxMTRtpD5FZYot9a52pQE6o",
+        "label_in_doc": "JPA - Daffa Umayans Saragih - Awardee 2025 (Cit #34)",
+        "pii_exposed": true,
+        "pii_name": "Daffa Umayans Saragih",
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-06",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1xZklRcbBwTPuj1dDB4qj-9Auqmf3_jc5UO4GjYzp0VM",
+        "label_in_doc": "YPSIM-FORMULIR PEREKOMENDASI - Martinus Lase (Cit #39)",
+        "pii_exposed": true,
+        "pii_name": "Martinus Lase",
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-07",
+        "type": "drive.google.com",
+        "url": "https://drive.google.com/open?id=1S3khASC_8TEH2bYKoIUhTN9AfJZO3myjZ77fIHr46PY",
+        "label_in_doc": "JURNAL PERKEMBANGAN AWARDEE (Cit #87)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-08",
+        "type": "mail.google.com",
+        "url": "https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMWypbR3RKruUOa3TfbUSS7Nv7VlDrprsM&mid=189f2e9fb72e82cf",
+        "label_in_doc": "E-CERTIFICATE #IMPACTFULYOUTH Edisi Hari Pemuda Internasional 2023 (Cit #24)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-09",
+        "type": "mail.google.com",
+        "url": "https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DPhFOk_fv64kJ8eC7SZ_vNN8P6k6fsVahs&mid=197b589823cd60c4",
+        "label_in_doc": "Pengumuman Hasil Seleksi Berkas Sofyan Tan Scholarship x YPSIM (Cit #33)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      },
+      {
+        "id": "PRIV-10",
+        "type": "mail.google.com",
+        "url": "https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DPx2dY05zryDHhXJVopW0nKkVft2hVVMkE&mid=1983b9d02cb83799",
+        "label_in_doc": "Pengumuman Hasil Akhir Seleksi Sofyan Tan Scholarship 2025 (Cit #38)",
+        "pii_exposed": false,
+        "found_in_files": [
+          "Pemetaan Mitra dan Kolaborasi YCIST.md",
+          ".docx",
+          ".pdf"
+        ]
+      }
+    ],
+    "pii_individuals_found": [
+      {
+        "name": "Daffa Umayans Saragih",
+        "context": "Nama berkas PKS Awardee 2025 & JPA Awardee 2025 pada Cit #16 dan #34 (MD/DOCX/PDF)",
+        "action": "Redaksi menjadi nama generik 'ARSIP_INTERNAL_TERVERIFIKASI (PKS/JPA Awardee 2025 Disanitasi)'."
+      },
+      {
+        "name": "Martinus Lase",
+        "context": "Nama individu perekomendasi pada berkas Cit #39 (MD/DOCX/PDF)",
+        "action": "Redaksi menjadi 'ARSIP_INTERNAL_TERVERIFIKASI (Formulir Perekomendasi YPSIM Disanitasi)'."
+      },
+      {
+        "name": "Laila Putri",
+        "context": "Tokoh artikel blog publik Kompasiana.com (Cit #7/#128, MD, DOCX, PDF, HTML)",
+        "action": "Bersifat publik di media warga Kompasiana (bukan arsip privat Workspace), tetap tandai konteksnya sebagai artikel publik pihak ketiga."
+      }
+    ],
+    "technical_anomalies": {
+      "md_google_docs_escapes": {
+        "https_colon": 222,
+        "underscore": 99,
+        "www_dot": 79,
+        "escaped_dot": 199,
+        "escaped_dash": 64,
+        "escaped_pipe": 23,
+        "escaped_hash": 6,
+        "csv_gemini_log_kerja_sama.csv_backslash": 0,
+        "csv_gemini_profil_mitra.csv_backslash": 0
+      },
+      "md_base64_images_lines": [
+        902,
+        904
+      ],
+      "csv_and_html_leak": "URL Google Drive 1g_YXOh2oggU3pOsFtnp7FEdP0hSocw2h berada aktif pada extracted_tables/gemini_log_kerja_sama.csv baris 5 (log GM-04) DAN di dalam variabel JS verifiedLogsData pada infografis_...html.",
+      "citation_73_homonym_error": "Cit #73 mengarah ke https://khidmat-kesra.online/ (Platform Fraksi PKS DPR RI) akibat salah tafsir singkatan 'PKS' (Perjanjian Kerja Sama Beasiswa vs Partai Keadilan Sejahtera).",
+      "legacy_ypsim_domain_in_gemini": "Gemini mencantumkan https://webypsim.wixsite.com/my-site-1, padahal situs aktif resmi yang dirangkak Antigravity adalah https://ypsim.com.",
+      "antigravity_web_failed_or_blocked_count": 92,
+      "excluded_non_partners_count": 63,
+      "excluded_poster_files_count": 16
+    }
+  },
+  "code_readiness_plan": [
+    {
+      "file": "src/processing/merge_pipeline.py",
+      "current_status": "read_gemini_website_sources() (baris 218-232) baru menghitung metadata rows_loaded namun belum melebur profil maupun log dari Informasi/gemini_website/ ke profiles dan grouped_collabs.",
+      "required_changes": [
+        "Implementasikan parser penuh untuk extracted_tables/*.csv plus fallback parser Pemetaan Mitra dan Kolaborasi YCIST.md yang membuang baris base64 ([image1]:/[image2]:) serta menormalkan escape Google Docs.",
+        "Tambahkan sanitasi otomatis URL drive.google.com & mail.google.com serta redaksi nama individu arsip Workspace -> placeholder 'ARSIP_INTERNAL_TERVERIFIKASI (Tautan Pribadi Disanitasi)'.",
+        "Tambahkan kolom 'tier_relasi' dan 'entitas_penghubung' pada PROFIL_COLUMNS dan LOG_COLUMNS, serta dukungan ingesti entitas Tier 4 dari Audit 2022.",
+        "Terapkan cross-fill cerdas TIDAK_TERCANTUM (prioritaskan domain ypsim.com, pilih tanggal terawal valid, gabungkan alias/motto/nilai) serta simpan single_coverage_media ke blok terpisah di master_ycist.json (jika tetap dipisah)."
+      ]
+    },
+    {
+      "file": "src/processing/alias_map.json",
+      "current_status": "Memblokir 8 entitas utama Website Gemini (12 string) + 'kompasiana' (dan optionally 'universitas quality' bila Tier 4B diambil) di excluded_non_partners.",
+      "required_changes": [
+        "Pindahkan 8 entitas utama yang bertabrakan (USU, UMI, SMAN 8 Medan, SMAN 13 Medan, SMAN 1 Medan, Kingston School, PrimeOne School, Kitakini News) ke canonical_to_aliases + metadata default tier_relasi & entitas_penghubung.",
+        "Perketat filter banner iklan portal media (mis. gif/banner kitakini) agar tidak masuk assets_poster sementara portal Kitakini News tetap diizinkan sebagai Tier 3.",
+        "Tambahkan pemetaan entitas Tier 4 terpilih (C-01..C-09) dan pertahankan entitas false-positive sejati (PSSI, BRIN, POSI, Partai NasDem, DPRD Sumut, DLH/Satpol PP/Pemko Medan, 19 cohort Indika, dll.) tetap di excluded_non_partners."
+      ]
+    },
+    {
+      "file": "src/scraping_internet/partner_profiler.py",
+      "current_status": "Mengambil profil web untuk kandidat Antigravity saja.",
+      "required_changes": [
+        "Opsional: dukung batch profil entitas Tier 4A baru (Lions Club Medan Lestari, Komunitas ARMY Medan, Tanoto Foundation, Kemendikbudristek/BSKAP, Penerbit Buku Kompas) serta verifikasi motto/visi-misi portal media bila tersedia (tetap mempertahankan TIDAK_TERCANTUM jika tidak dipublikasikan)."
+      ]
+    },
+    {
+      "file": "src/analysis/generate_report.py",
+      "current_status": "Menghasilkan ringkasan agregat datar tanpa pemisahan Tier 1-4 dan hanya melampirkan status gemini_website.",
+      "required_changes": [
+        "Pisahkan metrik pada analisis_statistik_dan_nilai.json dan LAPORAN_KOMPREHENSIF_MITRA_YCIST.md ke dalam 3 lapisan tegas: (1) Khusus YCIST (Tier 1), (2) Jangkauan YCIST (Tier 1–3), dan (3) Total Ekosistem Saudara (Tier 1–4).",
+        "Cantumkan tabel lampiran Portal Media Peliputan Tunggal (7 kanal), tabel audit resolusi tabrakan alias_map, serta log verifikasi 0 kebocoran drive.google.com/mail.google.com di AUDIT_LOG.md."
+      ]
+    },
+    {
+      "file": "docs/CONTEXT.md",
+      "current_status": "Masih mendefinisikan 13 kolom profil & 12 kolom log tanpa kolom tier maupun integrasi Gemini/Audit 2022.",
+      "required_changes": [
+        "Perbarui dokumentasi skema CSV/JSON (kolom tier_relasi & entitas_penghubung), definisi baku Tier 1–4, aturan sanitasi tautan Workspace pribadi, dan alur integrasi Gemini + Audit 2022."
+      ]
+    },
+    {
+      "file": "Dashboard HTML Generator (baru, mis. src/analysis/generate_dashboard.py)",
+      "current_status": "infografis_pemetaan_ekosistem_mitra_dan_kolaborasi_ycist_2019_2026.html bersifat statis untuk 20 entitas Gemini dan masih memuat 1 tautan Google Drive di verifiedLogsData.",
+      "required_changes": [
+        "Jadikan layout/komponen HTML Gemini (Tailwind, Chart.js, Plotly, clusterMeta, partnersData, verifiedLogsData) sebagai template generator otomatis yang menyuntikkan data master tersanitasi (0 drive.google.com/mail.google.com) dengan filter interaktif Tier 1–4 dan toggle 'Khusus YCIST vs Total Ekosistem'."
+      ]
+    }
+  ],
+  "entities_matrix": [
+    {
+      "entity_key": "MTR-001",
+      "canonical_name": "MIMPI Movement",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-001",
+      "gm_partner_name": null,
+      "ag_logs_count": 2,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-001",
+          "CLB-010"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CGs4wTaAsb-/",
+          "https://www.instagram.com/p/CHFPXtfDA1d/",
+          "https://www.instagram.com/p/CHcis7GjONX/",
+          "https://www.instagram.com/p/CHUgPAaB4pI/",
+          "https://www.instagram.com/p/CVm69KdDhEB/",
+          "https://www.instagram.com/p/CVjUGQ5PeNo/",
+          "https://www.instagram.com/p/CVbM1q4MZf-/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20201024_CGs4wTaAsb-.jpg",
+          "ig_20201102_CHFPXtfDA1d.jpg",
+          "ig_20201111_CHcis7GjONX.jpg",
+          "ig_nodate_CHUgPAaB4pI.jpg",
+          "ig_20211025_CVbM1q4MZf-.jpg",
+          "ig_20211028_CVjUGQ5PeNo.jpg",
+          "ig_20211029_CVm69KdDhEB.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-002",
+      "canonical_name": "Aequum Health Ltd",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-002",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "youtube"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-002"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CHwAdWujrPl/",
+          "https://www.instagram.com/p/CH5E2MGDOdQ/",
+          "https://www.instagram.com/p/CH5Eq_TDt_a/",
+          "https://www.instagram.com/p/CH7g0CrjIek/",
+          "https://www.youtube.com/watch?v=_qlWHrkjzcE"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20201119_CHwAdWujrPl.jpg",
+          "ig_20201122_CH5E2MGDOdQ.jpg",
+          "ig_20201122_CH5Eq_TDt_a.jpg",
+          "ig_20201123_CH7g0CrjIek.jpg",
+          "ig_nodate_CH7bWRLgptz.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-003",
+      "canonical_name": "Komisi X DPR RI",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-003",
+      "gm_partner_name": "Komisi X Dewan Perwakilan Rakyat Republik Indonesia",
+      "ag_logs_count": 3,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 3,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal",
+        "youtube"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-003",
+          "CLB-014",
+          "CLB-047"
+        ],
+        "gm_log_ids": [
+          "GM-20"
+        ],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CH5E2MGDOdQ/",
+          "https://www.instagram.com/p/CHwAdWujrPl/",
+          "https://www.youtube.com/watch?v=_qlWHrkjzcE",
+          "https://www.instagram.com/p/CxogiRJSYag/",
+          "https://www.youtube.com/watch?v=9gUu-yBot0o",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia",
+          "https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20201119_CHwAdWujrPl.jpg",
+          "ig_20230926_CxogiRJSYag.jpg",
+          "web_nodate_lensamedan_co_id_04f2f4f9.jpg",
+          "web_nodate_lensamedan_co_id_881f75fe.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2020-11-23",
+          "gemini": "19 September 2026",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "kategori",
+          "antigravity": "Pemerintah / Legislatif",
+          "gemini": "Pemerintah",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Melaksanakan tiga fungsi konstitusional DPR RI (Legislasi, Anggaran, dan Pengawasan) pada bidang pendidikan, kepemudaan, keolahragaan, sains, dan teknologi serta menampung aspirasi masyarakat.",
+          "gemini": "Menjalankan fungsi konstitusional Legislasi, Anggaran, dan Pengawasan pada sektor pendidikan, olahraga, sains, teknologi, dan kebudayaan (rumusan visi dan misi tertulis khusus Komisi X TIDAK_TERCANTUM pada laman resmi).",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [
+          {
+            "field": "nilai_utama",
+            "antigravity_value": "Pendidikan & Beasiswa | Kepemudaan & Kepemimpinan | Kesehatan & Olahraga"
+          }
+        ],
+        "gm_fills_ag": [],
+        "enrichment_notes": [
+          "AG mengisi nilai_utama yang di GM masih TIDAK_TERCANTUM, serta menambah rekam jejak 2020 & 2023 (GM hanya mencatat Sep 2026)."
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-004",
+      "canonical_name": "Yayasan Perguruan Sultan Iskandar Muda",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-004",
+      "gm_partner_name": "Yayasan Perguruan Sultan Iskandar Muda",
+      "ag_logs_count": 8,
+      "gm_logs_count": 5,
+      "projected_dedup_logs_option_a": 9,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "private_workspace",
+        "web_portal",
+        "youtube"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-004",
+          "CLB-008",
+          "CLB-012",
+          "CLB-015",
+          "CLB-019",
+          "CLB-022",
+          "CLB-031",
+          "CLB-036"
+        ],
+        "gm_log_ids": [
+          "GM-01",
+          "GM-02",
+          "GM-03",
+          "GM-04",
+          "GM-05"
+        ],
+        "sample_public_urls": [
+          "https://www.youtube.com/watch?v=_qlWHrkjzcE",
+          "https://www.instagram.com/p/CHwAdWujrPl/",
+          "https://www.instagram.com/p/CObWXTRM1dQ/",
+          "https://www.instagram.com/p/CvzmUayJUK_/",
+          "https://www.instagram.com/p/Cv8-vlhppqM/",
+          "https://www.instagram.com/p/Cv9AL1Tpr3p/",
+          "https://www.instagram.com/p/CxogiRJSYag/",
+          "https://www.instagram.com/p/Cy4wvB2yOF4/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20201119_CHwAdWujrPl.jpg",
+          "ig_nodate_CObWXTRM1dQ_s1.jpg",
+          "ig_nodate_CObWXTRM1dQ_s2.jpg",
+          "ig_20230811_CvzmUayJUK_.jpg",
+          "ig_20230815_Cv8-vlhppqM_s1.jpg",
+          "ig_20230815_Cv9AL1Tpr3p_s1.jpg",
+          "ig_20230926_CxogiRJSYag.jpg",
+          "ig_20230927_CxrZ5YoSru8_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2020-11-23",
+          "gemini": "16 September 2023 (integrasi publik bersama YCIST - cikal bakal Sofyan Tan Scholarship di YPSIM sejak 2013)",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "website_resmi",
+          "antigravity": "https://ypsim.com",
+          "gemini": "https://webypsim.wixsite.com/my-site-1",
+          "resolution_note": "Pakai domain aktif https://ypsim.com (AG); webypsim.wixsite.com milik Gemini adalah situs lama."
+        },
+        {
+          "field": "kategori",
+          "antigravity": "Yayasan Pendidikan",
+          "gemini": "NGO/Yayasan dan Sekolah",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Visi YPSIM (situs resmi ypsim.com): Mewujudkan pembangunan manusia yang beriman, berdaya karya, berbudaya, berbhinneka, dan berkelanjutan (serta mendidik generasi muda Indonesia menjadi manusia yang cerdas, religius, dan humanis dalam bingkai kesetaraan dan keberagaman).",
+          "gemini": "Visi YPSIM: Mendidik generasi muda Indonesia menjadi manusia yang cerdas, religius, humanis dalam bingkai kesetaraan dan keberagaman. Visi SMA SIM: Menjadi sekolah yang unggul dalam IPTEK dan mendukung keberagaman dalam suasana kebersamaan. Misi SMA SIM mencakup suasana belajar harmonis, kompetensi guru, siswa beriman dan produktif, keterampilan seni/olahraga, persatuan tanpa diskriminasi, life skill, kerja sama instansi, kepedulian sosial, dan bimbingan studi lanjut.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Kebhinekaan & Pluralisme | Perdamaian & Toleransi | Pendidikan & Beasiswa | Lingkungan & Keberlanjutan | Kepemudaan & Kepemimpinan | Kesehatan & Olahraga | Pemberdayaan Sosial & Ekonomi | Inovasi & Kewirausahaan | Media & Informasi Publik",
+          "gemini": "Inklusivitas, keberlanjutan (sustainability), moderasi beragama holistik, toleransi, dialog, anti-kekerasan, kesetaraan gender, komitmen kebangsaan, kesalehan sosial",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": [
+          "Gemini menambahkan log unik 2026: Program Kontribusi Awardee di SMA/SMK SIM (Hands-On Informatics Jan/Apr 2026 & Alumni Back To School Jul 2026) — TETAPI sumbernya Google Drive pribadi."
+        ]
+      },
+      "privacy_flags": [
+        "https://drive.google.com/open?id=1SvZUFzOfbYiU7CRKNRV_skBNDTiLG1Hb (Cit #1: Dokumen PKS Sofyan Tan Scholarship.pdf)",
+        "https://drive.google.com/open?id=1g_YXOh2oggU3pOsFtnp7FEdP0hSocw2h (Cit #26, CSV row 5 GM-04, HTML modal: JURNAL PERKEMBANGAN AWARDEE.pdf)",
+        "https://drive.google.com/open?id=1yFFhfmQrtjBuh2axstnU77j7o6_kbGQ_i9dWmbRziRY (Cit #28: Dokumen tanpa judul)",
+        "https://mail.google.com/...&mid=197b589823cd60c4 (Cit #33: Pengumuman Seleksi Berkas STS x YPSIM)",
+        "https://drive.google.com/open?id=1qpUkVp8fWzSxxh6Ofc1zMxMTRtpD5FZYot9a52pQE6o (Cit #34: PII -> JPA - Daffa Umayans Saragih - Awardee 2025)",
+        "https://mail.google.com/...&mid=1983b9d02cb83799 (Cit #38: Hasil Akhir Seleksi STS 2025)",
+        "https://drive.google.com/open?id=1xZklRcbBwTPuj1dDB4qj-9Auqmf3_jc5UO4GjYzp0VM (Cit #39: PII -> YPSIM-FORMULIR PEREKOMENDASI - Martinus Lase)"
+      ],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-005",
+      "canonical_name": "King's College London ASEAN Society",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-005",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Hanya 1 IG Collab/Post (CKsxpj0MhU8, 2021-01-31) + 1 poster; terverifikasi via Playwright Tahap 6 Lapis 2.",
+      "evidence_channels": [
+        "instagram",
+        "live_playwright_verification",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-005"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CKsxpj0MhU8/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_CKsxpj0MhU8_s2.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-006",
+      "canonical_name": "Nusantara Innovation Forum",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-006",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "live_playwright_verification",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-006"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CKsxpj0MhU8/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_CKsxpj0MhU8_s1.jpg",
+          "ig_nodate_CKsxpj0MhU8_s2.jpg",
+          "ig_nodate_CKsxpj0MhU8_s3.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-007",
+      "canonical_name": "SabangMerauke",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-007",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Hanya 1 IG post bersama NIF & KCL (CKsxpj0MhU8, 2021-01-31) + 1 poster; tanpa berita web independen.",
+      "evidence_channels": [
+        "instagram",
+        "live_playwright_verification",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-007"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CKsxpj0MhU8/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_CKsxpj0MhU8_s2.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-008",
+      "canonical_name": "INKI Association",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-008",
+      "gm_partner_name": null,
+      "ag_logs_count": 2,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-009",
+          "CLB-011"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CObWXTRM1dQ/",
+          "https://www.instagram.com/p/CVbM1q4MZf-/",
+          "https://www.instagram.com/p/CVjUGQ5PeNo/",
+          "https://www.instagram.com/p/CVm69KdDhEB/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_CObWXTRM1dQ_s1.jpg",
+          "ig_nodate_CObWXTRM1dQ_s2.jpg",
+          "ig_20211025_CVbM1q4MZf-.jpg",
+          "ig_20211028_CVjUGQ5PeNo.jpg",
+          "ig_20211029_CVm69KdDhEB.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-009",
+      "canonical_name": "Universitas Satya Terra Bhinneka",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-009",
+      "gm_partner_name": "Universitas Satya Terra Bhinneka",
+      "ag_logs_count": 5,
+      "gm_logs_count": 8,
+      "projected_dedup_logs_option_a": 6,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "academic_scribd_or_sinta",
+        "facebook",
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-013",
+          "CLB-021",
+          "CLB-023",
+          "CLB-032",
+          "CLB-037"
+        ],
+        "gm_log_ids": [
+          "GM-09",
+          "GM-10",
+          "GM-11",
+          "GM-12",
+          "GM-13",
+          "GM-14",
+          "GM-15",
+          "GM-16"
+        ],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CvzmUayJUK_/",
+          "https://www.instagram.com/p/Cv8-vlhppqM/",
+          "https://www.instagram.com/p/Cy4wvB2yOF4/",
+          "https://www.instagram.com/p/C5I7m3bSAbY/",
+          "https://www.instagram.com/p/C8CAm1DSjv9/",
+          "https://www.instagram.com/p/DIa7WWpvKCB/",
+          "https://www.instagram.com/p/DWlMXtDjy_i/",
+          "https://ypsim.com/program-unggulan/beasiswa/sofyan-tan"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20230811_CvzmUayJUK_.jpg",
+          "ig_20230815_Cv8-vlhppqM_s1.jpg",
+          "ig_20230815_Cv9AL1Tpr3p_s1.jpg",
+          "ig_20231027_Cy4wvB2yOF4_s1.jpg",
+          "ig_20240401_C5NtgGeSH9V_s1.jpg",
+          "ig_20240630_C80bY7Lytgq.jpg",
+          "ig_20250414_DIa7WWpvKCB_s1.jpg",
+          "ig_20250616_DK8vuX4SqcX_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2023-08-12",
+          "gemini": "9 Agustus 2023 (narasumber dosen di #IMPACTFULYOUTH) / 16 September 2023 (sinergi publik PKKMB)",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "kategori",
+          "antigravity": "Universitas",
+          "gemini": "Perguruan Tinggi",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Visi 2048: Menjadi perguruan tinggi unggul dalam mengembangkan ilmu pengetahuan, teknologi, dan penelitian berbasis prinsip berkelanjutan, berwawasan global, inovatif, dan inklusif untuk pembangunan manusia Indonesia secara holistik. Misi meliputi pendidikan berbasis riset-teknologi inklusif, penelitian interdisipliner, pengabdian partisipatif, serta ekosistem kampus yang berkelanjutan, egaliter, dan demokratis.",
+          "gemini": "Visi: Menjadi perguruan tinggi yang unggul dalam mengembangkan ilmu pengetahuan, teknologi, dan penelitian yang berbasis prinsip berkelanjutan, berwawasan global, inovatif, dan inklusif untuk meningkatkan pembangunan manusia Indonesia secara holistik pada tahun 2048. Misi: Menyelenggarakan pendidikan berbasis teknologi dan penelitian inklusif-berkelanjutan, penelitian kolaboratif interdisipliner, serta pengabdian masyarakat partisipatif tepat sasaran.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "motto",
+          "antigravity": "Berkebhinekaan, Berkelanjutan",
+          "gemini": "Berkebhinekaan, Berkelanjutan.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Kebhinekaan & Pluralisme | Perdamaian & Toleransi | Pendidikan & Beasiswa | Lingkungan & Keberlanjutan | Kepemudaan & Kepemimpinan | Inovasi & Kewirausahaan | Kesehatan & Olahraga | Pemberdayaan Sosial & Ekonomi",
+          "gemini": "Global and Sustainable, Diversity, Grow, Pancasila, inklusivitas, kolaborasi, inovasi, bernalar kritis, problem-solving",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": [
+          "Gemini menambahkan log baru PKKMB ST Bhinneka (16 Sep 2023) & narasumber Hendris Syah Putra (#IMPACTFULYOUTH 9-12 Agu 2023) yang memajukan awal_kerja_sama dari 2023-08-12 -> 2023-08-09."
+        ]
+      },
+      "privacy_flags": [
+        "https://drive.google.com/open?id=1KwzM3qL2bITckD7gTaG63NAI--oodYMN (Cit #16: PII -> PKS Daffa Umayans Saragih, Awardee 2025.pdf)",
+        "https://mail.google.com/...&mid=189f2e9fb72e82cf (Cit #24: E-CERTIFICATE #IMPACTFULYOUTH 2023)"
+      ],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-010",
+      "canonical_name": "Kementerian Pemuda dan Olahraga RI",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-010",
+      "gm_partner_name": "Kementerian Pemuda dan Olahraga Republik Indonesia",
+      "ag_logs_count": 2,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal",
+        "youtube"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-016",
+          "CLB-048"
+        ],
+        "gm_log_ids": [
+          "GM-19"
+        ],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/CxogiRJSYag/",
+          "https://www.instagram.com/p/CxrZ5YoSru8/",
+          "https://www.youtube.com/watch?v=9gUu-yBot0o",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia",
+          "https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua",
+          "https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html",
+          "https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20230926_CxogiRJSYag.jpg",
+          "ig_20230927_CxrZ5YoSru8_s1.jpg",
+          "web_nodate_lensamedan_co_id_04f2f4f9.jpg",
+          "web_nodate_lensamedan_co_id_881f75fe.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2023-09-26",
+          "gemini": "19 September 2026",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Visi: Pemuda berkarakter, masyarakat bugar dan berprestasi olahraga di tingkat dunia, serta industri olahraga yang berkontribusi. Misi: Pelayanan kepemudaan inklusif dan berkarakter patriotik, pembudayaan olahraga (seperti kampanye GEMAR), dan pembinaan prestasi olahraga berjenjang.",
+          "gemini": "Visi: Terwujudnya kedigdayaan bangsa dengan pemuda berkarakter, masyarakat bugar dan berprestasi olahraga di tingkat dunia, serta industri olahraga yang berkontribusi pada pertumbuhan ekonomi nasional, bersama Indonesia Maju menuju Indonesia Emas 2045. Misi mencakup pelayanan kepemudaan inklusif, partisipasi aktif berolahraga, prestasi olahraga dunia, ekosistem industri olahraga, dan transformasi tata kelola.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Perdamaian & Toleransi | Pendidikan & Beasiswa | Lingkungan & Keberlanjutan | Kepemudaan & Kepemimpinan | Kesehatan & Olahraga | Pemberdayaan Sosial & Ekonomi | Inovasi & Kewirausahaan | Media & Informasi Publik",
+          "gemini": "Core values ASN BerAKHLAK, integritas, kedisiplinan, tanggung jawab sosial, patriotisme, toleransi, transparansi, akuntabilitas, profesionalisme",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": [
+          "AG mencatat keterlibatan sejak 2023-09-26 (Workshop Public Speaking + YouTube Kemenpora); GM hanya mencatat GEMAR 19 Sep 2026."
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-011",
+      "canonical_name": "Duta Muda Indonesia",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-011",
+      "gm_partner_name": null,
+      "ag_logs_count": 3,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 3,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-017",
+          "CLB-027",
+          "CLB-034"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/Cy4wvB2yOF4/",
+          "https://www.instagram.com/p/Cy8IuUAyRLq/",
+          "https://www.instagram.com/p/C-Uofxgyb4F/",
+          "https://www.instagram.com/p/C-cLLugy0MU/",
+          "https://www.instagram.com/reel/C-cZMauy2XF/",
+          "https://www.instagram.com/p/DOuxluSD8TL/",
+          "https://www.instagram.com/p/DOsLEUTj9ds/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20231027_Cy4wvB2yOF4_s1.jpg",
+          "ig_20231028_Cy8IuUAyRLq_s1.jpg",
+          "ig_20240806_C-Uofxgyb4F.jpg",
+          "ig_20240809_C-cLLugy0MU_s1.jpg",
+          "ig_20250918_DOuxluSD8TL_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-012",
+      "canonical_name": "Majelis Permusyawaratan Rakyat RI",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-012",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-018"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/C03vfD8S0T7/",
+          "https://www.instagram.com/p/C0_GnqwJsC9/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20231215_C03vfD8S0T7_s1.jpg",
+          "ig_20231215_C03vfD8S0T7_s2.jpg",
+          "ig_20231215_C03vfD8S0T7_s3.jpg",
+          "ig_20231215_C03vfD8S0T7_s4.jpg",
+          "ig_20231215_C03vfD8S0T7_s5.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-013",
+      "canonical_name": "Indika Foundation",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-013",
+      "gm_partner_name": "Indika Foundation",
+      "ag_logs_count": 4,
+      "gm_logs_count": 3,
+      "projected_dedup_logs_option_a": 4,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "pdf_document",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-020",
+          "CLB-029",
+          "CLB-033",
+          "CLB-035"
+        ],
+        "gm_log_ids": [
+          "GM-06",
+          "GM-07",
+          "GM-08"
+        ],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/C7X_Q0nSJMw/",
+          "https://www.instagram.com/p/C-fBfzDS3cs/",
+          "https://www.instagram.com/p/C_2gJ8zSjow/",
+          "https://www.instagram.com/p/DBTAx22yZ1_/",
+          "https://www.instagram.com/p/DB0RZy3ScJP/",
+          "https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman",
+          "https://www.lensamedan.co.id/2024/11/ycist-luncurkan-harmony-cards-journey.html",
+          "https://backend.indikafoundation.org/uploads/Laporan_Tahunan_Indika_Foundation_2024_a59c2986b6.pdf"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20240525_C7X_Q0nSJMw.jpg",
+          "ig_20240527_C7eNyRfOT1J_s1.jpg",
+          "ig_20240604_C7x33yRyRqK_s1.jpg",
+          "ig_20240810_C-fBfzDS3cs_s1.jpg",
+          "ig_20240913_C_2gJ8zSjow_s1.jpg",
+          "ig_20241019_DBSPQSNyiEi.jpg",
+          "ig_20241019_DBTAx22yZ1__s1.jpg",
+          "ig_20241101_DB0RZy3ScJP_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2024-03",
+          "gemini": "25 Mei 2024",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "kategori",
+          "antigravity": "Yayasan / NGO / Donor",
+          "gemini": "NGO/Yayasan",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Visi/Tujuan (indikafoundation.org): Mewujudkan Indonesia yang damai dan inklusif. Misi (Laporan Tahunan 2024): Membangun manusia Indonesia yang tangguh dan mampu merealisasikan potensi-potensinya melalui penguatan penalaran kritis (critical thinking), kecakapan sosio-emosional, dan kontak antarkelompok berlandaskan nilai luhur Indonesia.",
+          "gemini": "Tujuan: Mendukung perwujudan Indonesia damai dan inklusif. Misi: Membangun manusia Indonesia yang tangguh dan mampu merealisasikan potensi-potensinya melalui cara yang mencerminkan nilai luhur Indonesia. 5 Prinsip Utama: Misi Nasional, Good Corporate Citizenship, Kepatuhan, Dapat Dijustifikasi, Pengelolaan Secara Efektif.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Kebhinekaan & Pluralisme | Perdamaian & Toleransi | Kepemudaan & Kepemimpinan | Pemberdayaan Sosial & Ekonomi | Pendidikan & Beasiswa",
+          "gemini": "Integritas, pencapaian, bersatu dalam perbedaan, kerja tim, tanggung jawab sosial",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-014",
+      "canonical_name": "Campaign.com",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-014",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-024"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/C-AAOgLys3D/",
+          "https://www.instagram.com/p/C_fs109ybF9/",
+          "https://www.campaign.com/challenge/id/peacegen-ycist-jul-2024"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20240806_C-Uofxgyb4F.jpg",
+          "ig_20240809_C-cLLugy0MU_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s4.jpg",
+          "ig_20240904_C_fs109ybF9_s5.jpg",
+          "ig_20240904_C_fs109ybF9_s2.jpg",
+          "ig_20240904_C_fs109ybF9_s3.jpg",
+          "ig_20240904_C_fs109ybF9_s6.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-015",
+      "canonical_name": "PeaceGeneration Indonesia",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-015",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-025"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/C-AAOgLys3D/",
+          "https://www.instagram.com/p/C-Uofxgyb4F/",
+          "https://www.instagram.com/p/C-cLLugy0MU/",
+          "https://www.instagram.com/p/C_fs109ybF9/",
+          "https://www.campaign.com/challenge/id/peacegen-ycist-jul-2024"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20240729_C-AAOgLys3D_s1.jpg",
+          "ig_20240806_C-Uofxgyb4F.jpg",
+          "ig_20240809_C-cLLugy0MU_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s2.jpg",
+          "ig_20240904_C_fs109ybF9_s3.jpg",
+          "ig_20240904_C_fs109ybF9_s4.jpg",
+          "ig_20240904_C_fs109ybF9_s5.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-016",
+      "canonical_name": "Yayasan Dunia Lebih Baik",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-016",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-026"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/C_fs109ybF9/",
+          "https://www.instagram.com/p/C-Uofxgyb4F/",
+          "https://www.instagram.com/p/C-cLLugy0MU/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20240806_C-Uofxgyb4F.jpg",
+          "ig_20240809_C-cLLugy0MU_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s1.jpg",
+          "ig_20240904_C_fs109ybF9_s2.jpg",
+          "ig_20240904_C_fs109ybF9_s6.jpg",
+          "ig_20240904_C_fs109ybF9_s7.jpg",
+          "ig_20240904_C_fs109ybF9_s3.jpg",
+          "ig_20240904_C_fs109ybF9_s4.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-017",
+      "canonical_name": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-017",
+      "gm_partner_name": "Pusat Data dan Teknologi Informasi Kementerian Pendidikan Dasar dan Menengah",
+      "ag_logs_count": 2,
+      "gm_logs_count": 2,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-028",
+          "CLB-030"
+        ],
+        "gm_log_ids": [
+          "GM-17",
+          "GM-18"
+        ],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DB0RZy3ScJP/",
+          "https://www.instagram.com/p/DB8d3_3yU8O/",
+          "https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman/2",
+          "https://jabfungptp.kemendikdasmen.go.id/index.php/2024/11/21/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran",
+          "https://www.instagram.com/p/DCoA4qLyP8E/",
+          "https://www.instagram.com/reel/DCseX43yjs8/",
+          "https://www.rmolsumut.id/yayasan-cahaya-inspirasi-sofyan-tan-luncurkan-harmony-cards",
+          "https://jabfungptp.kemendikdasmen.go.id/index.php/2024/11/21/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20241101_DB0RZy3ScJP_s2.jpg",
+          "ig_20241104_DB8d3_3yU8O_s1.jpg",
+          "web_nodate_lensamedan_co_id_3db55267.jpg",
+          "ig_20241121_DCoA4qLyP8E_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2024-11-02",
+          "gemini": "2 November 2024",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Mewujudkan Visi Pendidikan Indonesia (Pendidikan Bermutu untuk Semua Menuju Indonesia Emas 2045) melalui inovasi teknologi pembelajaran dan transformasi digital pendidikan.",
+          "gemini": "Visi Kemendikdasmen: Terwujudnya pendidikan bermutu untuk semua dengan dukungan partisipasi semesta dalam rangka mewujudkan bersama Indonesia Maju menuju Indonesia Emas 2045. Tugas Pusdatin: Pengelolaan data/statistik serta pendayagunaan teknologi informasi dan transformasi digital pendidikan yang inklusif dan berkelanjutan.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Pendidikan & Beasiswa | Inovasi & Kewirausahaan | Media & Informasi Publik",
+          "gemini": "Budaya kerja RAMAH (Responsif, Akuntabel, Melayani, Adaptif, Harmonis) dan insan SANTUN (Setia, Amanah, Negarawan, Teladan, Unggul, Ngemong)",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [
+          {
+            "field": "motto",
+            "antigravity_value": "Mudah, Efektif, Ramah, Disiplin, Efisien, Kolaboratif, dan Akuntabel dalam Melayani"
+          }
+        ],
+        "gm_fills_ag": [],
+        "enrichment_notes": [
+          "AG mengisi motto resmi Pusdatin ('Mudah, Efektif, Ramah, Disiplin, Efisien, Kolaboratif, dan Akuntabel dalam Melayani'); GM menambah nilai kerja RAMAH & SANTUN serta tautan Hetanews.com."
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-018",
+      "canonical_name": "Centre for RISE Universitas Satya Terra Bhinneka",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-018",
+      "gm_partner_name": null,
+      "ag_logs_count": 2,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-038",
+          "CLB-040"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project",
+          "https://www.instagram.com/p/DVlDWWcD1z5/",
+          "https://www.instagram.com/p/DbpznhDjxOH/",
+          "https://www.instagram.com/reel/DcNTUgxPxZR/",
+          "https://www.instagram.com/reel/DXbj55ICMsl/",
+          "https://www.instagram.com/reel/De9SERGvpDR/",
+          "https://www.instagram.com/reel/DgozqeTvFoO/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20260307_DVlDWWcD1z5_s1.jpg",
+          "ig_20260316_DV8CD40jyUy_s1.jpg",
+          "ig_20260331_DWinV08D0H__s1.jpg",
+          "ig_20260411_DW_CZSlD4bc.jpg",
+          "ig_20260423_DXeG_vmD8er.jpg",
+          "ig_20260507_DYBaZeVj8mL.jpg",
+          "ig_20260511_DYLcE5gjxHs.jpg",
+          "ig_20260511_DYM1TJFj0mK.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": "Jika Opsi B dipilih, sub-unit USTB ini digabungkan ke induk Universitas Satya Terra Bhinneka (MTR-009)."
+    },
+    {
+      "entity_key": "MTR-019",
+      "canonical_name": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-019",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-039"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project",
+          "https://www.instagram.com/p/DVlDWWcD1z5/",
+          "https://www.instagram.com/reel/DXbj55ICMsl/",
+          "https://www.instagram.com/reel/DewAFIgP2pa/",
+          "https://www.instagram.com/reel/DgozqeTvFoO/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20260307_DVlDWWcD1z5_s1.jpg",
+          "ig_20260316_DV8CD40jyUy_s1.jpg",
+          "ig_20260331_DWinV08D0H__s1.jpg",
+          "ig_20260411_DW_CZSlD4bc.jpg",
+          "ig_20260423_DXeG_vmD8er.jpg",
+          "ig_20260507_DYBaZeVj8mL.jpg",
+          "ig_20260511_DYLcE5gjxHs.jpg",
+          "ig_20260511_DYM1TJFj0mK.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": "Jika Opsi B dipilih, sub-unit USTB ini digabungkan ke induk Universitas Satya Terra Bhinneka (MTR-009)."
+    },
+    {
+      "entity_key": "MTR-020",
+      "canonical_name": "Climate-U",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-020",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Hanya 1 poster kolaborasi (ig_20250920_DYExZ0TgfRC.jpg) & 1 postingan IG; tidak ada berita web terpisah.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-041"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DYExZ0TgfRC/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20260508_DYExZ0TgfRC.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-021",
+      "canonical_name": "Diktisaintek Berdampak (Kemdiktisaintek)",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-021",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Hanya logo pada 1 poster/postingan IG (ig_20250920_DYExZ0TgfRC.jpg); peran teknis langsung di acara belum dirinci.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-042"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DYExZ0TgfRC/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20260508_DYExZ0TgfRC.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-022",
+      "canonical_name": "Healing Space Universitas Satya Terra Bhinneka",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-022",
+      "gm_partner_name": null,
+      "ag_logs_count": 2,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-043",
+          "CLB-050"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DYExZ0TgfRC/",
+          "https://www.instagram.com/p/DYI1j-7SODQ/",
+          "https://www.instagram.com/p/DeBjuwOvM0-/",
+          "https://www.instagram.com/reel/DeTnbnMvmWe/",
+          "https://www.instagram.com/p/DfUf1c5v1G0/",
+          "https://www.instagram.com/p/DgP0tEoj_PO/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_20260508_DYExZ0TgfRC.jpg",
+          "ig_20261127_DgP0tEoj_PO_s1.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": "Jika Opsi B dipilih, sub-unit USTB ini digabungkan ke induk Universitas Satya Terra Bhinneka (MTR-009)."
+    },
+    {
+      "entity_key": "MTR-023",
+      "canonical_name": "Beneran Indonesia",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-023",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-044"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DdFZ_uJkz6_/",
+          "https://www.instagram.com/p/DdQOW16j1pw/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_DdFZ_uJkz6__s1.jpg",
+          "ig_20260914_DdQOW16j1pw_s1.jpg",
+          "ig_20260914_DdQOW16j1pw_s2.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-024",
+      "canonical_name": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-024",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Hanya 1 postingan IG & 1 poster (ig_20260417_DdFZ_uJkz6_.jpg); tanpa rilis pers web resmi pemprov.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-045"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DdFZ_uJkz6_/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_DdFZ_uJkz6__s1.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-025",
+      "canonical_name": "UPTD Museum Negeri Sumatera Utara",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-025",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal.",
+      "evidence_channels": [
+        "instagram",
+        "poster_vision"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-046"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.instagram.com/p/DdFZ_uJkz6_/",
+          "https://www.instagram.com/p/DdQOW16j1pw/"
+        ],
+        "sample_posters_or_pdfs": [
+          "ig_nodate_DdFZ_uJkz6__s1.jpg",
+          "ig_nodate_DdFZ_uJkz6__s2.jpg",
+          "ig_20260914_DdQOW16j1pw_s1.jpg",
+          "ig_20260914_DdQOW16j1pw_s2.jpg"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-026",
+      "canonical_name": "Pengurus Provinsi Perbasi Sumatera Utara",
+      "source_presence": [
+        "antigravity",
+        "gemini_website"
+      ],
+      "ag_partner_id": "MTR-026",
+      "gm_partner_name": "Pengurus Provinsi Persatuan Bola Basket Seluruh Indonesia Sumatera Utara",
+      "ag_logs_count": 1,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Bukti primer terverifikasi lintas kanal. Tidak ada bukti poster di assets_poster/ untuk Perbasi Sumut (tetapi terkonfirmasi di >5 portal berita resmi).",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-049"
+        ],
+        "gm_log_ids": [
+          "GM-21"
+        ],
+        "sample_public_urls": [
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia",
+          "https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "awal_kerja_sama",
+          "antigravity": "2026-09-19",
+          "gemini": "19 September 2026",
+          "resolution_note": "Pakai tanggal lebih awal (2023-08-09 Hendris #IMPACTFULYOUTH dari GM atau tanggal primer terawal AG) sesuai aturan kronologi."
+        },
+        {
+          "field": "kategori",
+          "antigravity": "Organisasi Olahraga",
+          "gemini": "Komunitas / Organisasi Olahraga",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "tujuan_visi_misi",
+          "antigravity": "Mengemban Visi PP PERBASI (2024–2028): 'Olahraga Basket Mencapai Industri dan Prestasi Menuju Indonesia Emas 2045', serta tujuan AD/ART dalam mengoordinasikan pembinaan atlet bola basket berjenjang, menjunjung asas Pancasila, kekeluargaan, gotong royong, dan sportivitas.",
+          "gemini": "Visi PERBASI: Menjadikan bola basket Indonesia sebagai industri dan prestasi menuju Indonesia Emas 2045. Misi utama: Penguatan koordinasi pemangku kepentingan, pengembangan infrastruktur bola basket, peningkatan kompetensi pelatih bersertifikat FIBA, serta perluasan kompetisi 3x3 dan mini basket.",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        },
+        {
+          "field": "nilai_utama",
+          "antigravity": "Kesehatan & Olahraga | Kepemudaan & Kepemimpinan",
+          "gemini": "Kolaborasi pemangku kepentingan, inklusivitas, keberlanjutan ekosistem bola basket",
+          "resolution_note": "Konsolidasi tanpa menghapus fakta spesifik kedua sumber."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-027",
+      "canonical_name": "SMP IT Khairul Imam Medan",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-027",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Tipis: hanya 1 artikel blog warga Kompasiana (CLB-051) tanpa poster, foto acara di assets_poster, atau postingan IG.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-051"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.kompasiana.com/adindaameliaputri8038/6af428dbed64154e634ec576/aksi-nyata-gerakdampak-academy-dari-sosialisasi-hingga-edukasi"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "MTR-028",
+      "canonical_name": "SMA Muhammadiyah 02 Medan",
+      "source_presence": [
+        "antigravity"
+      ],
+      "ag_partner_id": "MTR-028",
+      "gm_partner_name": null,
+      "ag_logs_count": 1,
+      "gm_logs_count": 0,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Tipis: hanya 1 artikel blog warga Kompasiana (CLB-052) tanpa poster, foto acara di assets_poster, atau postingan IG.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [
+          "CLB-052"
+        ],
+        "gm_log_ids": [],
+        "sample_public_urls": [
+          "https://www.kompasiana.com/adindaameliaputri8038/6af428dbed64154e634ec576/aksi-nyata-gerakdampak-academy-dari-sosialisasi-hingga-edukasi"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "enrichment_notes": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 1",
+      "proposed_entitas_penghubung": "YCIST",
+      "option_b_note": null
+    },
+    {
+      "entity_key": "GM-ONLY-01",
+      "canonical_name": "Universitas Negeri Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Universitas Negeri Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Narasumber FGD Harmony Talk 25 Mei 2024 (Dedi Andriansyah, S.Pd., M.Si., SINTA 6997950) terkonfirmasi di 4+ artikel lokal web_discovery.json (RMOLSumut, LensaMedan, iNewsMedan) & poster ig_20240525_C7X_Q0nSJMw.jpg.",
+      "evidence_channels": [
+        "pdf_document",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-22"
+        ],
+        "sample_public_urls": [
+          "https://unimed.ac.id",
+          "https://ppid.unimed.ac.id/wp-content/uploads/2026/09/Rencana-Strategis-Unimed-2025-2029_rev4.pdf",
+          "https://rmolsumut.id/fgd-ycist-perkaya-pemahaman-keberagaman-kerukunan-dan-kesetaraan"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 2",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-02",
+      "canonical_name": "Universitas Sumatera Utara",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Universitas Sumatera Utara",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Kampus tujuan studi penerima Sofyan Tan Scholarship (terkonfirmasi pada berita, profil MC Shelvina Zhang di poster CvzmUayJUK_, & arsip PKS 2025-2026); bukti PKS internal memakai Drive pribadi sehingga perlu sanitasi.",
+      "evidence_channels": [
+        "web_portal",
+        "youtube"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-23"
+        ],
+        "sample_public_urls": [
+          "https://www.usu.ac.id",
+          "https://www.usu.ac.id/id/tentang",
+          "https://www.youtube.com/c/YPSIMOfficial/videos"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['universitas sumatera utara'])",
+          "gemini": "Terdaftar sebagai entitas Tier 2",
+          "resolution_note": "Pindahkan ['universitas sumatera utara'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 2."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "motto"
+        ]
+      },
+      "privacy_flags": [
+        "https://drive.google.com/open?id=1SvZUFzOfbYiU7CRKNRV_skBNDTiLG1Hb (Cit #1)",
+        "https://drive.google.com/open?id=1qpUkVp8fWzSxxh6Ofc1zMxMTRtpD5FZYot9a52pQE6o (Cit #34: Daffa Umayans Saragih)",
+        "https://drive.google.com/open?id=1S3khASC_8TEH2bYKoIUhTN9AfJZO3myjZ77fIHr46PY (Cit #87: JURNAL PERKEMBANGAN AWARDEE)"
+      ],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "universitas sumatera utara"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 2",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-03",
+      "canonical_name": "Universitas Methodist Indonesia",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Universitas Methodist Indonesia",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Asal kampus narasumber kisah dampak GDA 2025 ('Pintu Itu Tak Pernah Terkunci') — terkonfirmasi verbatim di PDF lokal Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b_a5b5a73d.pdf halaman PDF 11 (bernomor halaman cetak 18–19).",
+      "evidence_channels": [
+        "pdf_document",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-24"
+        ],
+        "sample_public_urls": [
+          "https://www.methodist.ac.id",
+          "https://www.methodist.ac.id/content.do?tid=visimisi&pid=32",
+          "https://backend.indikafoundation.org/uploads/Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b925e2a0.pdf"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['universitas methodist indonesia'])",
+          "gemini": "Terdaftar sebagai entitas Tier 2",
+          "resolution_note": "Pindahkan ['universitas methodist indonesia'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 2."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "motto"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "universitas methodist indonesia"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 2",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-04",
+      "canonical_name": "SMA Negeri 8 Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "SMA Negeri 8 Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Juara 1 Putri Turnamen Basket 3x3 Piala Kemenpora-GEMAR (19–20 Sep 2026) — terkonfirmasi di 8 artikel web_discovery.json + poster ig_20260921_Ddirt4NzOO7.jpg + motto resmi terverifikasi.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-25"
+        ],
+        "sample_public_urls": [
+          "https://www.sman8medan.sch.id",
+          "https://id.wikipedia.org/wiki/SMA_Negeri_8_Medan",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['sma negeri 8 medan (smandel spartan 8)', 'sma negeri 8 medan'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['sma negeri 8 medan (smandel spartan 8)', 'sma negeri 8 medan'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "sma negeri 8 medan (smandel spartan 8)",
+        "sma negeri 8 medan"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-05",
+      "canonical_name": "SMA Negeri 13 Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "SMA Negeri 13 Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Juara 3 Putri Turnamen Basket 3x3 Piala Kemenpora-GEMAR (19–20 Sep 2026) — terkonfirmasi di berita lokal web_discovery.json (Prosumut, Analisadaily) + laporan Adiwiyata Scribd.",
+      "evidence_channels": [
+        "academic_scribd_or_sinta",
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-26"
+        ],
+        "sample_public_urls": [
+          "https://sman13medan.sch.id",
+          "https://id.scribd.com/document/939021602/Laporan-Kemajuan-Sman-13-Medan-1",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['sman 13 medan'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['sman 13 medan'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "sman 13 medan"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-06",
+      "canonical_name": "SMA Negeri 1 Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "SMA Negeri 1 Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Juara 3 Putra Turnamen Basket 3x3 Piala Kemenpora-GEMAR (19–20 Sep 2026) — terkonfirmasi di berita lokal web_discovery.json + laman resmi smanegeri1medan.sch.id.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-27"
+        ],
+        "sample_public_urls": [
+          "https://smanegeri1medan.sch.id",
+          "https://smanegeri1medan.sch.id/profil-sekolah-3/",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['sman 1 medan'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['sman 1 medan'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "sman 1 medan"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-07",
+      "canonical_name": "Kingston School Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Kingston School Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Juara 2 Putra Turnamen Basket 3x3 Piala Kemenpora-GEMAR (19–20 Sep 2026) — terkonfirmasi di 8 artikel web_discovery.json (Analisadaily, Prosumut) + laman resmi kingston-school.com.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-28"
+        ],
+        "sample_public_urls": [
+          "https://kingston-school.com",
+          "https://kingston-school.com/about/mission-and-vision/?lang=id",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['sma kingston'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['sma kingston'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "sma kingston"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-08",
+      "canonical_name": "PrimeOne School Medan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "PrimeOne School Medan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Juara 3 Putra (Primeone A) Turnamen Basket 3x3 Piala Kemenpora-GEMAR (19–20 Sep 2026) — terkonfirmasi di 8 artikel web_discovery.json + laman resmi pos.sch.id.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-29"
+        ],
+        "sample_public_urls": [
+          "https://www.pos.sch.id",
+          "https://www.pos.sch.id/our-vision-mission/",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['sma primeone'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['sma primeone'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": []
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "sma primeone"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-09",
+      "canonical_name": "Analisadaily.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Analisadaily.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 3,
+      "projected_dedup_logs_option_a": 3,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Media pers berulang (3 liputan: Sep 2023, Nov 2024, Sep 2026); profil visi/misi/motto/nilai TIDAK_TERCANTUM di Gemini.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-30",
+          "GM-31",
+          "GM-32"
+        ],
+        "sample_public_urls": [
+          "https://analisadaily.com",
+          "https://analisadaily.com/berita/baca/2024/11/03/1057116/ycist-luncurkan-harmony-cards-a-journey-for-peace/",
+          "https://analisadaily.com/berita/baca/2023/09/16/1046105/lulusan-universitas-satya-terra-bhinneka-diharapkan-jadi-bagian-indonesia-emas-2045/",
+          "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-10",
+      "canonical_name": "RMOLSUMUT.ID",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "RMOLSUMUT.ID",
+      "ag_logs_count": 0,
+      "gm_logs_count": 3,
+      "projected_dedup_logs_option_a": 3,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Media pers berulang (3 liputan: Sep 2023, Mei 2024, Nov 2024); seluruh URL terkonfirmasi di web_discovery.json; visi/misi/motto/nilai TIDAK_TERCANTUM.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-33",
+          "GM-34",
+          "GM-35"
+        ],
+        "sample_public_urls": [
+          "https://www.rmolsumut.id",
+          "https://www.rmolsumut.id/yayasan-cahaya-inspirasi-sofyan-tan-luncurkan-harmony-cards",
+          "https://www.rmolsumut.id/sekjen-kemenristek-apresiasi-universitas-satya-terra-bhinneka",
+          "https://rmolsumut.id/fgd-ycist-perkaya-pemahaman-keberagaman-kerukunan-dan-kesetaraan"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-11",
+      "canonical_name": "iNewsMedan.id",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "iNewsMedan.id",
+      "ag_logs_count": 0,
+      "gm_logs_count": 2,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Media pers berulang (2 liputan: Mei 2024, Nov 2024); URL terkonfirmasi di web_discovery.json; visi/misi/motto/nilai TIDAK_TERCANTUM.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-36",
+          "GM-37"
+        ],
+        "sample_public_urls": [
+          "https://medan.inews.id",
+          "https://medan.inews.id/tag/yayasan-cahaya-inspirasi-sofyan-tan",
+          "https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan",
+          "https://medan.inews.id/read/514581/harmony-cards-inisiatif-ycist-dan-indika-foundation-untuk-memahami-keberagaman"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-12",
+      "canonical_name": "LensaMedan",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "LensaMedan",
+      "ag_logs_count": 0,
+      "gm_logs_count": 3,
+      "projected_dedup_logs_option_a": 3,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_quality_note": "Media pers berulang (3 liputan: Mei 2024, Nov 2024, Sep 2026); URL terkonfirmasi di web_discovery.json; visi/misi/motto/nilai TIDAK_TERCANTUM.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-38",
+          "GM-39",
+          "GM-40"
+        ],
+        "sample_public_urls": [
+          "https://www.lensamedan.co.id",
+          "https://www.lensamedan.co.id/2024/11/ycist-luncurkan-harmony-cards-journey.html",
+          "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+          "https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "GM-ONLY-13",
+      "canonical_name": "Kitakini News",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Kitakini News",
+      "ag_logs_count": 0,
+      "gm_logs_count": 2,
+      "projected_dedup_logs_option_a": 2,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Media pers berulang dengan indeks tag khusus YCIST (Nov 2024 & Sep 2026); bertabrakan dengan excluded_non_partners (karena sebelumnya terdeteksi dari banner iklan gambar situs).",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "ag_program_ids": [],
+        "gm_log_ids": [
+          "GM-41",
+          "GM-42"
+        ],
+        "sample_public_urls": [
+          "https://www.kitakininews.co.id",
+          "https://www.kitakininews.co.id/tag/Yayasan-Cahaya-Inspirasi-Sofyan-Tan/",
+          "https://www.kitakininews.co.id/news/15650/peluncuran-harmony-cards-untuk-promosi-perdamaian-di-indonesia/"
+        ],
+        "sample_posters_or_pdfs": []
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Diblokir di alias_map.json (['kitakini news (kitakininews.co.id)', 'pt. kitakini media perkasa', 'kitakininews.co.id'])",
+          "gemini": "Terdaftar sebagai entitas Tier 3",
+          "resolution_note": "Pindahkan ['kitakini news (kitakininews.co.id)', 'pt. kitakini media perkasa', 'kitakininews.co.id'] dari excluded_non_partners ke canonical_to_aliases dengan Tier 3."
+        }
+      ],
+      "cross_fill_opportunities": {
+        "ag_fills_gm": [],
+        "gm_fills_ag": [],
+        "missing_fields_to_consider": [
+          "tujuan_visi_misi",
+          "motto",
+          "nilai_utama"
+        ]
+      },
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "kitakini news (kitakininews.co.id)",
+        "pt. kitakini media perkasa",
+        "kitakininews.co.id"
+      ],
+      "granularity_decision_point": false,
+      "proposed_tier_relasi": "Tier 3",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-01",
+      "canonical_name": "Armadaberita.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Armadaberita.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Media Daring (memiliki tag khusus YCIST)) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://www.armadaberita.com/tag/yayasan-cahaya-inspirasi-sofyan-tan/"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-02",
+      "canonical_name": "Gesuri.id",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Gesuri.id",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Media Daring Nasional) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-03",
+      "canonical_name": "Waspada.id",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Waspada.id",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Media Daring Regional Sumut) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://www.waspada.id/berita/gebrakan-sofyan-tan-kemenpora-basket-3x3-bertabur-beasiswa-hingga-edukasi-jantung-kedua"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-04",
+      "canonical_name": "Prosumut.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Prosumut.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Media Daring Regional Sumut) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://prosumut.com/sofyan-tan-kampanyekan-gemar-di-medan/"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-05",
+      "canonical_name": "Hetanews.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Hetanews.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Media Daring Regional Sumut) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://www.hetanews.com/article/294033/ptp-connect-2024-ajang-kolaborasi-dan-inovasi-teknologi-pembelajaran"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-06",
+      "canonical_name": "Kuliahan.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Kuliahan.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Portal Agregator Informasi Beasiswa) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://kuliahan.com/beasiswa-sofyan-tan-scholarship/"
+        ]
+      },
+      "conflicts_detected": [],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": false,
+      "alias_map_collision_entries": [],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    },
+    {
+      "entity_key": "SM-07",
+      "canonical_name": "Kompasiana.com",
+      "source_presence": [
+        "gemini_website"
+      ],
+      "ag_partner_id": null,
+      "gm_partner_name": "Kompasiana.com",
+      "ag_logs_count": 0,
+      "gm_logs_count": 1,
+      "projected_dedup_logs_option_a": 1,
+      "evidence_strength": "THIN_SINGLE_SOURCE",
+      "evidence_quality_note": "Portal peliputan tunggal (Platform Blog Warga (User-Generated)) pada tabel terpisah Gemini MD L679-L691.",
+      "evidence_channels": [
+        "web_portal"
+      ],
+      "primary_evidence_chain": {
+        "sample_public_urls": [
+          "https://www.kompasiana.com/renoeka9525/6ab47330ed6415759559b5d2/laila-putri-generasi-muda-yang-aktif-berprestasi-dan-berdampak"
+        ]
+      },
+      "conflicts_detected": [
+        {
+          "field": "excluded_non_partners",
+          "antigravity": "Tereksklusi di alias_map.json ('kompasiana')",
+          "gemini": "Dicatat sebagai portal tunggal terpisah (profil Laila Putri)",
+          "resolution_note": "Tetap pertahankan 'kompasiana' di excluded_non_partners untuk tabel mitra utama, atau catat di lampiran single_coverage_media agar tidak tertukar dengan CLB-051/052."
+        }
+      ],
+      "cross_fill_opportunities": {},
+      "privacy_flags": [],
+      "alias_map_collision": true,
+      "alias_map_collision_entries": [
+        "kompasiana"
+      ],
+      "granularity_decision_point": true,
+      "proposed_tier_relasi": "Tier 3 (Lampiran Media Tunggal Terpisah)",
+      "proposed_entitas_penghubung": "YCIST"
+    }
+  ],
+  "audit_2022_items": [
+    {
+      "audit_id": "C-01",
+      "entitas_pelaksana_tercatat": "Yayasan Perguruan Sultan Iskandar Muda (YPSIM) & Indika Foundation",
+      "kegiatan": "Program Grantee 'Chatbot Bineka 2.0' (Platform Edukasi Keberagaman & Toleransi Sekolah)",
+      "tanggal": "2022 (Periode Laporan Tahunan 2022)",
+      "pencantuman_ycist": false,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_urls": [
+        "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Annual_Report_IF_2022.pdf (PDF hal. 26 & 31)",
+        "https://backend.indikafoundation.org/uploads/MASTER_FILE_Annual_Report_IF_2022_Single_Pages_1_5355a03d0a.pdf"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM",
+      "candidate_entities": [
+        "YPSIM (sudah Tier 1)",
+        "Indika Foundation (sudah Tier 1)"
+      ],
+      "new_entities_count_estimate": 0,
+      "alias_map_collision_entries": [],
+      "assessment_note": "PDF Laporan Tahunan Indika Foundation 2022 hal. 23 & logo hal. 28 (PDF p. 26 & 31): grantee 'Chatbot Bineka 2.0' adalah YPSIM, bukan YCIST."
+    },
+    {
+      "audit_id": "C-02",
+      "entitas_pelaksana_tercatat": "YPSIM / Universitas Satya Terra Bhinneka & Kemendikbudristek RI (Mendikbudristek Nadiem Makarim)",
+      "kegiatan": "Penerbitan SK Pendirian (No. 601/E/O/2022) & Peletakan Batu Pertama (Groundbreaking) Universitas Satya Terra Bhinneka",
+      "tanggal": "2022-08-16 & 2022-08-25",
+      "pencantuman_ycist": false,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_urls": [
+        "https://www.suaratani.com/2022/08/cegah-anak-tidak-mampu-tak-bisa-kuliah.html",
+        "https://www.instagram.com/p/ChriByYgzEV/",
+        "Informasi/antigravity/facebook/2026-12-07_facebook_recheck.json (SK No. 601/E/O/2022 tgl 16 Agustus 2022)"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM / USTB",
+      "candidate_entities": [
+        "Kemendikbudristek RI"
+      ],
+      "new_entities_count_estimate": 1,
+      "alias_map_collision_entries": [],
+      "assessment_note": "SK Mendikbudristek RI No. 601/E/O/2022 (16 Agu 2022) & Groundbreaking USTB bersama Mendikbudristek Nadiem Makarim (25 Agu 2022)."
+    },
+    {
+      "audit_id": "C-03",
+      "entitas_pelaksana_tercatat": "dr. Sofyan Tan (Anggota MPR/DPR RI) & Universitas Katolik Santo Thomas Medan",
+      "kegiatan": "Sosialisasi Empat Pilar Berbangsa dan Bernegara kepada 130 Mahasiswa Penerima KIP Kuliah & Orang Tua di Unika Santo Thomas",
+      "tanggal": "2022-04-11 (publikasi LensaMedan 2022-04-12)",
+      "pencantuman_ycist": false,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_urls": [
+        "https://www.ust.ac.id/dr-sofyan-tan-adakan-sosialisasi-4-pilar-berbangsa-dan-bernegara-di-unika-medan",
+        "https://www.lensamedan.co.id/2022/04/sofyan-tan-kembali-ingatkan-pentingnya.html"
+      ],
+      "proposed_tier_relasi": "Tier 4B",
+      "proposed_entitas_penghubung": "PAMAS DPR RI",
+      "candidate_entities": [
+        "Universitas Katolik Santo Thomas Medan"
+      ],
+      "new_entities_count_estimate": 1,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Sosialisasi 4 Pilar MPR RI & KIP Kuliah Aspirasi oleh dr. Sofyan Tan (MPR/DPR RI) bersama Unika Santo Thomas (ust.ac.id & LensaMedan 11-12 Apr 2022)."
+    },
+    {
+      "audit_id": "C-04",
+      "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Lions Club Medan Lestari (@lcmlestari)",
+      "kegiatan": "Bakti Sosial Pemeriksaan Mata & Pembagian Kacamata Gratis bagi 444 Siswa Anak Asuh SD–SMK YPSIM",
+      "tanggal": "2022-09-29 s.d. 2022-09-30 & 2022-10-13 (diposting 2022-10-01)",
+      "pencantuman_ycist": false,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_urls": [
+        "https://www.instagram.com/p/CjI4fO4p1v1/"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM",
+      "candidate_entities": [
+        "Lions Club Medan Lestari"
+      ],
+      "new_entities_count_estimate": 1,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Bakti sosial pemeriksaan mata & pembagian kacamata gratis bagi 444 siswa Anak Asuh YPSIM (IG @anakasuhsultaniskandarmuda & @lcmlestari CjI4fO4p1v1)."
+    },
+    {
+      "audit_id": "C-05",
+      "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Komunitas ARMY Medan (BTS)",
+      "kegiatan": "Donasi 'J-Hope & Suga Birthday's Charity for Orphans' untuk 25 Siswa Yatim/Piatu Program Anak Asuh YPSIM",
+      "tanggal": "2022-03-12 (diposting 2022-03-14)",
+      "pencantuman_ycist": false,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_urls": [
+        "https://www.instagram.com/p/CbFOKA1JIqx/"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM",
+      "candidate_entities": [
+        "Komunitas ARMY Medan (BTS)"
+      ],
+      "new_entities_count_estimate": 1,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Donasi 'J-Hope & Suga Birthday Charity for Orphans' untuk 25 siswa yatim/piatu Program Anak Asuh YPSIM (IG CbFOKA1JIqx)."
+    },
+    {
+      "audit_id": "C-06",
+      "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Pembicara Individu / Alumni (Arya Sakramen Barus BPK RI, M. Aditya Kurnia, Rudi Slamat) + Mitra Tanoto Foundation",
+      "kegiatan": "Rangkaian Talkshow TALENT, Seminar Beasiswa ('Beasiswa, Karya Anak Muda Secara Nyata'), & Pelatihan Kepala Sekolah/Alumni bersama Tanoto Foundation",
+      "tanggal": "2022-07-01, 2022-08-10, 2022-09-04, 2022-10-04",
+      "pencantuman_ycist": false,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_urls": [
+        "https://www.instagram.com/p/CfdEnmaJ9GQ/",
+        "https://www.instagram.com/p/ChEfm4VO_NW/",
+        "https://www.instagram.com/p/CiEZCtBJPiT/",
+        "https://www.instagram.com/p/CjSuSN3pP2b/"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM",
+      "candidate_entities": [
+        "Tanoto Foundation"
+      ],
+      "new_entities_count_estimate": 1,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Talkshow TALENT, seminar beasiswa alumni individu (Arya Sakramen Barus BPK RI, M. Aditya Kurnia, Rudi Slamat — individu bukan entitas), dan kegiatan guru/kepsek mitra Tanoto Foundation (CfdEnmaJ9GQ)."
+    },
+    {
+      "audit_id": "C-07",
+      "entitas_pelaksana_tercatat": "@goms_7barani89 (menandai @cahaya.inspirasi.sofyantan) — Konten Promosi SMA Swasta Sultan Iskandar Muda (@sma.sim_)",
+      "kegiatan": "Reels Testimoni Alumni & Promosi PPDB SMA Sultan Iskandar Muda (Satu-satunya Postingan Tagged 2022 di IG YCIST)",
+      "tanggal": "2022-03-08",
+      "pencantuman_ycist": true,
+      "evidence_strength": "INFORMAL_EXCLUDED",
+      "evidence_urls": [
+        "https://www.instagram.com/p/Ca1E34kB2KG/"
+      ],
+      "proposed_tier_relasi": "EXCLUDED",
+      "proposed_entitas_penghubung": "BUKAN_MITRA (Akun Pribadi Alumni)",
+      "candidate_entities": [],
+      "new_entities_count_estimate": 0,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Satu-satunya tagged post 2022 (@goms_7barani89 Ca1E34kB2KG): konten pribadi promosi PPDB SMA SIM. Layak tetap dibuang."
+    },
+    {
+      "audit_id": "C-08",
+      "entitas_pelaksana_tercatat": "PAMAS / Rumah Aspirasi dr. Sofyan Tan (Unika, Universitas Quality, STMIK TIME/Multismart, Politeknik MBP) & BISA Fest",
+      "kegiatan": "Pembentukan Pengurus PAMAS, Penyambutan KIP Kuliah Aspirasi 2022, Pameran Foto Milenial 'BISA Fest' di Plaza Medan Fair, & Baksos HUT ke-63 dr. Sofyan Tan",
+      "tanggal": "2022-08 s.d. 2022-12 (BISA Fest 5–8 Nov 2022; Temu Ramah KIP 30 Nov 2022)",
+      "pencantuman_ycist": false,
+      "evidence_strength": "MODERATE_DUAL_SOURCE",
+      "evidence_urls": [
+        "https://www.instagram.com/p/CkDIVL6giif/",
+        "https://www.instagram.com/p/CksHblFhpQV/",
+        "https://www.instagram.com/p/ClkYD3OBKBB/",
+        "https://www.instagram.com/p/CjUKSaiPaW7/"
+      ],
+      "proposed_tier_relasi": "Tier 4B",
+      "proposed_entitas_penghubung": "PAMAS DPR RI",
+      "candidate_entities": [
+        "PAMAS / Rumah Aspirasi dr. Sofyan Tan",
+        "Universitas Quality",
+        "STMIK TIME / Multismart",
+        "Politeknik MBP",
+        "BISA Fest"
+      ],
+      "new_entities_count_estimate": 4,
+      "alias_map_collision_entries": [
+        "universitas quality"
+      ],
+      "assessment_note": "Biro mahasiswa penerima KIP Kuliah Aspirasi DPR RI (33 postingan @pamasdr.sofyantan); catatan Universitas Quality saat ini masuk excluded_non_partners di alias_map.json."
+    },
+    {
+      "audit_id": "C-09",
+      "entitas_pelaksana_tercatat": "BSKAP Kemendikbudristek & Yayasan Perguruan Sultan Iskandar Muda (YPSIM) + Penerbit Buku Kompas",
+      "kegiatan": "Kunjungan Studi Profil Pelajar Pancasila BSKAP ke YPSIM (18 Jan 2022), Peluncuran Buku Biografi 'Sofyan Tan: Dokter Penakluk Badai' (Sep 2022), & Video YouTube YPSIM #GEBYARSICITA2022 (16 Mei 2022)",
+      "tanggal": "2022-01-18, 2022-05-16, Sep 2022",
+      "pencantuman_ycist": false,
+      "evidence_strength": "STRONG_MULTI_SOURCE",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=OqbCZUl6fl4"
+      ],
+      "proposed_tier_relasi": "Tier 4A",
+      "proposed_entitas_penghubung": "YPSIM",
+      "candidate_entities": [
+        "BSKAP Kemendikbudristek",
+        "Penerbit Buku Kompas"
+      ],
+      "new_entities_count_estimate": 2,
+      "alias_map_collision_entries": [],
+      "assessment_note": "Kunjungan Studi Profil Pelajar Pancasila BSKAP ke YPSIM (18 Jan 2022) & peluncuran buku biografi 'Sofyan Tan: Dokter Penakluk Badai' (Sep 2022)."
+    }
+  ]
+}

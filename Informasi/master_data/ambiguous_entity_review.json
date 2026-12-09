@@ -1,0 +1,24 @@
+{
+  "ambiguous_pairs": [
+    {
+      "name_a": "Centre for RISE Universitas Satya Terra Bhinneka",
+      "name_b": "Universitas Satya Terra Bhinneka",
+      "similarity_score": 80.0
+    },
+    {
+      "name_a": "Healing Space Universitas Satya Terra Bhinneka",
+      "name_b": "Universitas Satya Terra Bhinneka",
+      "similarity_score": 82.1
+    },
+    {
+      "name_a": "SMA Negeri 1 Medan",
+      "name_b": "SMA Negeri 8 Medan",
+      "similarity_score": 94.4
+    },
+    {
+      "name_a": "SMA Negeri 13 Medan",
+      "name_b": "SMA Negeri 8 Medan",
+      "similarity_score": 91.9
+    }
+  ]
+}

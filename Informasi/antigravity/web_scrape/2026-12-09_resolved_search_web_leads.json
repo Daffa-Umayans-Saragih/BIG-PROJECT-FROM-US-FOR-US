@@ -1,0 +1,269 @@
+[
+  {
+    "tag": "KH_SITE1",
+    "url": "https://www.sit-khairulimam.sch.id/",
+    "status": 200,
+    "title": "Khairul Imam",
+    "hits": [
+      "khairul imam"
+    ]
+  },
+  {
+    "tag": "KH_IF",
+    "url": "https://indikafoundation.org/join-class/gerak-dampak-academy",
+    "status": 200,
+    "title": "GerakDampak Academy | Indika Foundation",
+    "hits": []
+  },
+  {
+    "tag": "CLIMATEU_1",
+    "url": "https://satyaterrabhinneka.ac.id/partnership/climate-u/",
+    "status": 200,
+    "title": "ST Bhinneka & Climate-U Network | Universitas Satya Terra Bhinneka",
+    "hits": [
+      "satya terra",
+      "bhinneka"
+    ]
+  },
+  {
+    "tag": "CLIMATEU_2",
+    "url": "https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project/",
+    "status": 200,
+    "title": "InspirAction: Interdiciplinary Climate Literacy Mini-Series and Implementation Project – RISE",
+    "hits": [
+      "ycist",
+      "cahaya inspirasi",
+      "sofyan tan",
+      "satya terra",
+      "bhinneka",
+      "inspiraction"
+    ]
+  },
+  {
+    "tag": "CLIMATEU_3",
+    "url": "https://pmb.satyaterrabhinneka.ac.id/mitra/",
+    "status": 200,
+    "title": "Mitra Kerja Sama | Universitas Satya Terra Bhinneka",
+    "hits": [
+      "satya terra",
+      "bhinneka"
+    ]
+  },
+  {
+    "tag": "CLIMATEU_BIS",
+    "url": "https://kabar24.bisnis.com/read/20231022/79/1629821/st-bhinneka-jadi-founding-member-climate-u-kolaborasi-universitas-global",
+    "status": 403,
+    "title": "Just a moment...",
+    "hits": []
+  },
+  {
+    "tag": "CLIMATEU_4",
+    "url": "https://rise.satyaterrabhinneka.ac.id/category/events/",
+    "status": 200,
+    "title": "Events – RISE",
+    "hits": [
+      "ycist",
+      "cahaya inspirasi",
+      "sofyan tan",
+      "satya terra",
+      "bhinneka",
+      "inspiraction"
+    ]
+  },
+  {
+    "tag": "YCIST_INW",
+    "url": "https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan",
+    "status": 200,
+    "title": "Diskusi Interaktif YCIST, Menggali Makna Kerukunan dan Kesetaraan",
+    "hits": [
+      "ycist",
+      "cahaya inspirasi",
+      "sofyan tan",
+      "sultan iskandar",
+      "harmony"
+    ]
+  },
+  {
+    "tag": "BENERAN_INDO1",
+    "url": "https://www.indorelawan.org/activity/dTl4Bd43/beneran-race-malang",
+    "status": 200,
+    "title": "Indorelawan - Beneran Race Medan",
+    "hits": [
+      "beneran"
+    ]
+  },
+  {
+    "tag": "BENERAN_INDO2",
+    "url": "https://www.indorelawan.org/activity/w86-sk0M/beneran-race-malang",
+    "status": 200,
+    "title": "Indorelawan - Beneran Race Muskitnas Jakarta",
+    "hits": [
+      "beneran"
+    ]
+  },
+  {
+    "tag": "KOMPAS_BIO",
+    "url": "https://www.kompas.com/edu/read/2024/02/10/132047771/mengenal-sosok-dr-sofyan-tan-mewujudkan-mimpi-pendidikan-untuk-semua",
+    "status": 200,
+    "title": "Mengenal Sosok dr. Sofyan Tan, Mewujudkan Mimpi Pendidikan untuk Semua",
+    "hits": [
+      "sofyan tan"
+    ]
+  },
+  {
+    "tag": "KEMENDAGRI_BIO",
+    "url": "https://perpustakaan.kemendagri.go.id/opac/index.php?p=show_detail&id=8316",
+    "status": 200,
+    "title": "Sofyan Tan: Dokter Penakluk Badai | Perpustakaan Amir Machmud",
+    "hits": [
+      "sofyan tan",
+      "penakluk badai"
+    ]
+  },
+  {
+    "tag": "GRAMEDIA_BIO",
+    "url": "https://ebooks.gramedia.com/id/buku/sofyan-tan-dokter-penakluk-badai",
+    "status": 200,
+    "title": "Toko Buku Online Terbesar | Gramedia Digital",
+    "hits": []
+  },
+  {
+    "tag": "UAJY_BIO",
+    "url": "https://siquest.uajy.ac.id/Description/0000061477",
+    "status": 200,
+    "title": "Sofyan Tan: dokter penakluk badai / J. Anto",
+    "hits": [
+      "sofyan tan",
+      "penakluk badai"
+    ]
+  },
+  {
+    "tag": "INSPIRACTION_USTB",
+    "url": "https://rise.satyaterrabhinneka.ac.id/inspiraction-interdiciplinary-climate-literacy-mini-series-and-implementation-project/",
+    "status": 200,
+    "title": "InspirAction: Interdiciplinary Climate Literacy Mini-Series and Implementation Project – RISE",
+    "hits": [
+      "ycist",
+      "cahaya inspirasi",
+      "sofyan tan",
+      "satya terra",
+      "bhinneka",
+      "inspiraction"
+    ]
+  },
+  {
+    "tag": "GDA_KOMP",
+    "url": "https://www.kompasiana.com/adindaameliaputri8038/6af428dbed64154e634ec576/aksi-nyata-gerakdampak-academy-dari-sosialisasi-hingga-edukasi",
+    "status": 200,
+    "title": "Aksi Nyata GerakDampak Academy, Dari Sosialisasi hingga Edukasi - Kompasiana.com",
+    "hits": []
+  },
+  {
+    "tag": "GDA_MISTAR",
+    "url": "https://mistar.id/news/edukasi/gerakdampak-academy-latih-anak-muda-medan-hadapi-risiko-bencana",
+    "status": 200,
+    "title": "GerakDampak Academy Latih Anak Muda Medan Hadapi Risiko Bencana",
+    "hits": []
+  },
+  {
+    "tag": "GDA_URBAN",
+    "url": "https://www.urbandiginews.com/belajar-memimpin-diri-hingga-ubah-lingkungan-anak-muda-medan-ikuti-gerakdampak-academy-2026/",
+    "status": 200,
+    "title": "Belajar Memimpin Diri hingga Ubah Lingkungan, Anak Muda Medan Ikuti GerakDampak Academy 2026 - UrbanDigiNews",
+    "hits": []
+  },
+  {
+    "tag": "BASKET_GESURI",
+    "url": "https://www.gesuri.id/serba-serbi/gebrakan-sofyan-kemenpora-di-st-bhinneka-gelar-3x3-basketball-berhadiah-beasiswa-hingga-ungkap-rahasia-jantung-kedua-b2qbqZbieq",
+    "status": 200,
+    "title": "Gebrakan Sofyan &  Kemenpora di ST Bhinneka: Gelar 3x3 Basketball Berhadiah Beasiswa Hingga Ungkap Rahasia \"Jantung Kedua\"",
+    "hits": [
+      "cahaya inspirasi",
+      "sofyan tan",
+      "sultan iskandar",
+      "satya terra",
+      "bhinneka",
+      "kingston",
+      "primeone"
+    ]
+  },
+  {
+    "tag": "BASKET_LENSA",
+    "url": "https://www.lensamedan.co.id/2025/10/gelar-kejuaraan-bola-basket-3x3-upaya.html",
+    "status": 200,
+    "title": "Gelar Kejuaraan Bola Basket 3x3, Upaya Sofyan Tan Cari Bibit Baru   - Lensa Medan",
+    "hits": [
+      "sofyan tan"
+    ]
+  },
+  {
+    "tag": "UNIMED_RMOL",
+    "url": "https://rmolsumut.id/fgd-ycist-perkaya-pemahaman-keberagaman-kerukunan-dan-kesetaraan",
+    "status": 200,
+    "title": "FGD YCIST, Perkaya Pemahaman Keberagaman, Kerukunan dan Kesetaraan - RMOLSUMUT.ID",
+    "hits": [
+      "ycist",
+      "cahaya inspirasi",
+      "sofyan tan",
+      "sultan iskandar",
+      "harmony",
+      "dedi andriansyah"
+    ]
+  },
+  {
+    "tag": "DIKTI_USTB",
+    "url": "https://kemdiktisaintek.go.id/news/article/mendiktisaintek-dorong-penguatan-kampus-tingkatkan-kualitas-riset-sains-dan-teknologi",
+    "status": 200,
+    "title": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "hits": [
+      "sofyan tan",
+      "satya terra",
+      "bhinneka"
+    ]
+  },
+  {
+    "tag": "DIKTI_INEWS",
+    "url": "https://medan.inews.id/read/586814/sekjen-kemdiktisaintek-dorong-universitas-satya-terra-bhinneka-jadi-kampus-bertumbuh-dan-berdampak",
+    "status": 200,
+    "title": "Sekjen Kemdiktisaintek Dorong Universitas Satya Terra Bhinneka Jadi Kampus Bertumbuh dan Berdampak",
+    "hits": [
+      "sofyan tan",
+      "sultan iskandar",
+      "satya terra",
+      "bhinneka"
+    ]
+  },
+  {
+    "tag": "DIKTI_TRIB",
+    "url": "https://medan.tribunnews.com/komunitas/1801280/soroti-gotong-royong-bangun-kampus-mendiktisaintek-resmikan-universitas-satya-terra-bhinneka",
+    "status": 200,
+    "title": "Soroti Gotong-royong Bangun Kampus, Mendiktisaintek Resmikan Universitas Satya Terra Bhinneka",
+    "hits": [
+      "satya terra",
+      "bhinneka"
+    ]
+  },
+  {
+    "tag": "BUKU_IF",
+    "url": "https://backend.indikafoundation.org/uploads/Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b925e2a0.pdf",
+    "status": 200,
+    "title": "",
+    "hits": []
+  },
+  {
+    "tag": "BENERAN_REL3",
+    "url": "https://www.indorelawan.org/activity/dTl4Bd43/beneran-race-malang",
+    "status": 200,
+    "title": "Indorelawan - Beneran Race Medan",
+    "hits": [
+      "beneran"
+    ]
+  },
+  {
+    "tag": "KCLSU",
+    "url": "https://www.kclsu.org/groups/activities/join/group/11645/",
+    "status": 200,
+    "title": "SEA Society (Southeast Asian)",
+    "hits": []
+  }
+]

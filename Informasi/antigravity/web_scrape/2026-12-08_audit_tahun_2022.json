@@ -1,0 +1,1733 @@
+{
+  "generated_at": "2026-12-08T08:39:18+07:00",
+  "audit_scope": "2022-01-01 s.d. 2022-12-31 (dengan jendela kontinuitas 2021-10 s.d. 2023-03)",
+  "root_cause_conclusion": {
+    "verified_external_collaborations_2022": 0,
+    "verified_ycist_own_ig_posts_2022": 0,
+    "verified_ycist_tagged_ig_posts_2022": 1,
+    "is_scraping_pagination_bug": false,
+    "summary": "Hasil 0 kolaborasi eksternal YCIST pada tahun 2022 bukan disebabkan kegagalan pagination atau scraping. Verifikasi langsung browser pada seluruh 520 postingan feed @cahaya.inspirasi.sofyantan (uncaptured_in_feed=0) membuktikan bahwa unggahan indeks 500 (2023-08-09 CvtkBuuPQ4_) langsung diikuti indeks 501 (2021-10-29 CVm69KdDhEB), menandakan hiatus publikasi resmi selama 21 bulan (Nov 2021–Jul 2023). Pada tahun 2022, aktivitas pendidikan, hibah Indika Foundation (Chatbot Bineka 2.0), dan pendirian Universitas Satya Terra Bhinneka dilaksanakan melalui entitas induk YPSIM dan Rumah Aspirasi/PAMAS dr. Sofyan Tan."
+  },
+  "check_1_instagram_local_and_live_browser": {
+    "profile_handle": "@cahaya.inspirasi.sofyantan",
+    "live_profile_header_posts": 520,
+    "live_feed_collected_shortcodes": 520,
+    "live_feed_uncaptured_count": 0,
+    "live_reels_collected_tail": 144,
+    "live_tagged_collected": 92,
+    "boundary_adjacent_feed_posts": [
+      {
+        "index": 500,
+        "date": "2023-08-09",
+        "shortcode": "CvtkBuuPQ4_",
+        "caption_type": "Kebangkitan pasca-hiatus (#AgentOfImpactfulYouth Day-1)"
+      },
+      {
+        "index": 501,
+        "date": "2021-10-29",
+        "shortcode": "CVm69KdDhEB",
+        "caption_type": "Sumpah Pemuda bersama MIMPI Movement & INKI Association"
+      }
+    ],
+    "monthly_continuity_2021_10_to_2023_03": [
+      {
+        "bulan": "2021-10",
+        "ycist_own_dan_collab_feed": 1,
+        "ycist_tagged": 1,
+        "ycist_total_termasuk_tagged": 2,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 6,
+        "catatan_verifikasi": "1 Feed/Collab (CVm69KdDhEB, 2021-10-29) + 1 Tagged (CVjUGQ5PeNo, 2021-10-28)"
+      },
+      {
+        "bulan": "2021-11",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 3,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2021-12",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 4,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-01",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 3,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-02",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 1,
+        "seluruh_akun_ekosistem_ig": 4,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-03",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 1,
+        "ycist_total_termasuk_tagged": 1,
+        "akun_ekosistem_sofyan_ypsim_pamas": 1,
+        "seluruh_akun_ekosistem_ig": 3,
+        "catatan_verifikasi": "Feed=0; +1 Tagged (Ca1E34kB2KG, 2022-03-08, @goms_7barani89 promosi SMA SIM)"
+      },
+      {
+        "bulan": "2022-04",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 4,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-05",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 1,
+        "seluruh_akun_ekosistem_ig": 2,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-06",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 2,
+        "seluruh_akun_ekosistem_ig": 5,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-07",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 4,
+        "seluruh_akun_ekosistem_ig": 10,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-08",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 12,
+        "seluruh_akun_ekosistem_ig": 14,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-09",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 15,
+        "seluruh_akun_ekosistem_ig": 24,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-10",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 11,
+        "seluruh_akun_ekosistem_ig": 17,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-11",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 10,
+        "seluruh_akun_ekosistem_ig": 21,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2022-12",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 1,
+        "seluruh_akun_ekosistem_ig": 10,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2023-01",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 17,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2023-02",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 12,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      },
+      {
+        "bulan": "2023-03",
+        "ycist_own_dan_collab_feed": 0,
+        "ycist_tagged": 0,
+        "ycist_total_termasuk_tagged": 0,
+        "akun_ekosistem_sofyan_ypsim_pamas": 0,
+        "seluruh_akun_ekosistem_ig": 28,
+        "catatan_verifikasi": "Verifikasi grid IG Feed (0 celah pagination)"
+      }
+    ],
+    "post_hiatus_resumption_reference": {
+      "bulan": "2023-08 (Pasca-Hiatus)",
+      "ycist_own_dan_collab_feed": 9,
+      "ycist_tagged": 0,
+      "ycist_total_termasuk_tagged": 9,
+      "akun_ekosistem_sofyan_ypsim_pamas": 0,
+      "seluruh_akun_ekosistem_ig": 33,
+      "catatan_verifikasi": "Aktivitas @cahaya.inspirasi.sofyantan kembali aktif 2023-08-09 (CvtkBuuPQ4_)"
+    },
+    "ycist_2022_tagged_post_found": {
+      "shortcode": "Ca1E34kB2KG",
+      "url": "https://www.instagram.com/p/Ca1E34kB2KG/",
+      "verified_timestamp": "2022-03-08T04:24:55.000Z",
+      "author": "@goms_7barani89",
+      "topic": "Testimoni alumni & promosi PPDB SMA Swasta Sultan Iskandar Muda (@sma.sim_); menandai @cahaya.inspirasi.sofyantan",
+      "classification": "Kategori C"
+    },
+    "ecosystem_2022_posts_mentioning_sofyan_tan_ypsim_pamas": {
+      "total_posts": 58,
+      "strict_ycist_mentions": 0,
+      "counts_by_author": {
+        "pamasdr.sofyantan": 33,
+        "anakasuhsultaniskandarmuda": 15,
+        "ariekurniawan_9": 2,
+        "drsofyantan": 2,
+        "averianabarus": 1,
+        "smksultaniskandarmuda": 1,
+        "perguruansultaniskandarmuda": 1,
+        "smasultaniskandarmuda": 1,
+        "bempoliteknikmbp": 1,
+        "diniemiliani._": 1
+      },
+      "posts": [
+        {
+          "date": "2022-02-08",
+          "shortcode": "CZtG3YEJ0h8",
+          "permalink": "https://www.instagram.com/p/CZtG3YEJ0h8/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@sd.ypsim",
+            "@sma.sim_",
+            "@smk.sim_pusat.keunggulan",
+            "@smp_sim",
+            "@ypsim"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "📢 Info Penting!\nDicatat dong tanggalnya\nBoleh di setting juga alarmnya\nBiar ga ketinggalan\n\n💜💜💜💜\n\"Pendaftaran Program Anak Asuh YP. Sultan Iskandar Muda T.A 2022/2023\"\n\n⌚Tanggal Penting :\nBuka : 1 Maret 2022\nTutup : 30 Maret 2022\nBatas Akhir Pengembalian Berkas (Formulir yang tel"
+        },
+        {
+          "date": "2022-03-14",
+          "shortcode": "CbFOKA1JIqx",
+          "permalink": "https://www.instagram.com/p/CbFOKA1JIqx/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@ayy_thvv",
+            "@bts.bighitofficial",
+            "@christinevalinaginting",
+            "@hmsknj_09",
+            "@riirii.97",
+            "@sahayusurbakti",
+            "@sd.ypsim",
+            "@sma.sim_",
+            "@smk.sim_pusat.keunggulan",
+            "@smp_sim",
+            "@uarmyhope",
+            "@vanez_tiva17",
+            "@wendelle_nyx",
+            "@yara_tasaufi",
+            "@ypsim"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Halooo Sahabat AA\nKali ini kita kedatangan eonni eonni cantik dari ARMY (Fans Club Boyband Korea BTS)\n\nDalam Rangka Merayakan Hari Ulang Tahun dua orang member Boyband Asal Korea @bts.bighitofficial BTS (BangTan Sonyeondan) yaitu J-Hope & Suga, para ARMY Medan melakukan Donasi da"
+        },
+        {
+          "date": "2022-05-30",
+          "shortcode": "CeKvA8yvzQd",
+          "permalink": "https://www.instagram.com/p/CeKvA8yvzQd/",
+          "primary_author": "averianabarus",
+          "handles": [
+            "averianabarus"
+          ],
+          "mentions": [
+            "@arjunaginting_",
+            "@drsofyantan",
+            "@erisestrada",
+            "@lisnagintingsuka",
+            "@tribunmedandaily."
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "@drsofyantan (ginting)\nBelajar ketulusan darinya...\nSaya pertama kali kenal beliau tahun 2012 sewaktu menjadi jurnalis @tribunmedandaily. Tugas peliputan khusus pertama saya waktu itu, Santapan khusus merayakan Imlek di keluarga kecilnya. Kami datang bersama bang @erisestrada mak"
+        },
+        {
+          "date": "2022-06-10",
+          "shortcode": "Cem6UvVJMwz",
+          "permalink": "https://www.instagram.com/p/Cem6UvVJMwz/",
+          "primary_author": "smksultaniskandarmuda",
+          "handles": [
+            "smksultaniskandarmuda",
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@anakasuh.ypsim",
+            "@anakasuhsultaniskandarmuda",
+            "@diktivokasi",
+            "@direktoratsmk",
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@inewssumut",
+            "@kamivokasi",
+            "@kemdikbud.ri",
+            "@marialaurapuja",
+            "@mitrasdudi",
+            "@nadiemmakarim",
+            "@officialinewstv",
+            "@perguruansultaniskandarmuda",
+            "@wikan_sakarinto"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "[NEWS ANCHOR is COMING]\n\nSMK S Sultan Iskandar Muda melahirkan seorang alumni tahun ajaran 2021-2022 jurusan Multimedia yang telah menjadi 'News Anchor' di fresh Graduated nya.\n\nMaria Laura Puja juga merupakan murid  penerima Beasiswa Anak Asuh yang merupakan salah satu program u"
+        },
+        {
+          "date": "2022-06-25",
+          "shortcode": "CfOEUO3utCt",
+          "permalink": "https://www.instagram.com/p/CfOEUO3utCt/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@perguruansultaniskandarmuda",
+            "@sma.sim_",
+            "@smksultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Congratulations\nSebanyak 20 orang Anak Asuh SMA/SMK (19 SMA & 1 SMK) Lulus PTN terbaik di Indonesia Tahun 2022\n\n\"Saya ingin kuliah di UGM\"\n\"Saya ingin jadi dokter, ayah saya sudah meninggal karena sakit. Saya ingin menyembuhkan orang2 supaya mereka tidak yatim di usian sangat mud"
+        },
+        {
+          "date": "2022-07-01",
+          "shortcode": "CfdEnmaJ9GQ",
+          "permalink": "https://www.instagram.com/p/CfdEnmaJ9GQ/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@Sinurat",
+            "@sahayusurbakti",
+            "@sma.sim_",
+            "@syahfitri.surbakti"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Roda Kehidupan itu selalu berputar.  Tidak pernah waktu di kehidupan ini berhenti dan menunggumu. Maka jika kamu dapat peluang untuk merubah kehidupanmu menjadi lebih baik, kenapa harus menunda menunda? \n\nHari ini pemandangan indah dua orang Alumni Anak Asuh penerima Beasiswa Tan"
+        },
+        {
+          "date": "2022-07-02",
+          "shortcode": "CffhwdNpHTF",
+          "permalink": "https://www.instagram.com/p/CffhwdNpHTF/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat Kami Ucapkan Kepada 155 Anak Asuh Baru yang lulus Seleksi Masuk Anak Asuh Sultan Iskandar Muda T.A 2022/2023 tersebar mulai dari unit SD, SMP, SMA dan SMK\n\nAcara dibagi menjadi 3 sesi. Sesi Pertama Pengumuman unit SD & SMK. Dilanjutkan Sesi Kedua Unit SMP dan diakhiri Ses"
+        },
+        {
+          "date": "2022-07-27",
+          "shortcode": "CghZ4xRpBh8",
+          "permalink": "https://www.instagram.com/p/CghZ4xRpBh8/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@perguruansultaniskandarmuda",
+            "@sahayusurbakti",
+            "@sdsultaniskandarmuda",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda",
+            "@smpsultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": "\"Refresh your mind\"\n\nSudah 2 tahun sejak pandemi covid-19 yang tak bersahabat menyerang, kegiatan seminar motivasi anak asuh yang rutin di awal tahun ajaran tidak terselenggara.\n\nMaka, membuka lembaran baru dengan tetap menjaga protokol kesehatan, pada Rabu, 20 Juli 2022, Program"
+        },
+        {
+          "date": "2022-07-28",
+          "shortcode": "Cgiea1sJA6P",
+          "permalink": "https://www.instagram.com/p/Cgiea1sJA6P/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@perguruansultaniskandarmuda",
+            "@sdsultaniskandarmuda",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda",
+            "@smpsultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": "Penandatanganan Surat Pernyataan Anak Asuh T.A 2022/2023"
+        },
+        {
+          "date": "2022-08-10",
+          "shortcode": "ChEfm4VO_NW",
+          "permalink": "https://www.instagram.com/p/ChEfm4VO_NW/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@erisdasinurat",
+            "@perguruansultaniskandarmuda",
+            "@sahayusurbakti",
+            "@sma.sim_",
+            "@smksultaniskandarmuda",
+            "@xxaryabarus"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "TALENT\n\"Talkshow Pendidikan Anak Asuh Sofyan Tan\"\n\nProgram Pertemuan Sharing Motivasi dan Pengalaman Alumni Anak Asuh yang dikemas dalam bentuk Talkshow mendapst sambutan dan antusias yang luar biasa dari para siswa SMA & SMK @sma.sim_ @smksultaniskandarmuda \n\nTalkshow hari ini d"
+        },
+        {
+          "date": "2022-08-10",
+          "shortcode": "ChENUgdpCSa",
+          "permalink": "https://www.instagram.com/p/ChENUgdpCSa/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@xxaryabarus"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": "Thanks for Coming bang @xxaryabarus \n\nSukses dan Sehat Selalu\n#sma #suksesmuda #sekolah #sekolahunggulan"
+        },
+        {
+          "date": "2022-08-10",
+          "shortcode": "ChFXALuALyb",
+          "permalink": "https://www.instagram.com/reel/ChFXALuALyb/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Lokasi Event Banteng Ride & Night Run 2022"
+        },
+        {
+          "date": "2022-08-11",
+          "shortcode": "ChH0ujDgk_b",
+          "permalink": "https://www.instagram.com/reel/ChH0ujDgk_b/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Awalnya kukira Ayah beliau pasti konglomerat dan \nIbu beliau pasti dari keluarga elit di Medan\n\nTernyata oh ternyata....\n\nVoice dari :\n\nBapak Dr Sofyan Tan \nAnggota DPR RI ( Komisi X )\nFraksi PDI PERJUANGAN"
+        },
+        {
+          "date": "2022-08-13",
+          "shortcode": "ChNJH0aAHwt",
+          "permalink": "https://www.instagram.com/reel/ChNJH0aAHwt/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat dan Suksess untuk event Banteng Ride & Night Run 2022"
+        },
+        {
+          "date": "2022-08-17",
+          "shortcode": "ChWQPlFP_Kk",
+          "permalink": "https://www.instagram.com/p/ChWQPlFP_Kk/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": ""
+        },
+        {
+          "date": "2022-08-17",
+          "shortcode": "ChVpqi-ArlM",
+          "permalink": "https://www.instagram.com/reel/ChVpqi-ArlM/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat memperingati HUT RI ke-77 Rabu, 17 Agustus 2022. \n\n\"JAYALAH INDONESIAKU, BANGKITLAH NEGERI-KU\"\n\nIndonesia belum sepenuhnya merdeka, karena banyak anak-anak di Indonesia belum sepenuhnya merasakan pendidikan yang layak oleh sebab itu kita sangat bersyukur memiliki satu tok"
+        },
+        {
+          "date": "2022-08-17",
+          "shortcode": "ChVnB4igRfm",
+          "permalink": "https://www.instagram.com/reel/ChVnB4igRfm/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat memperingati HUT RI ke-77 Rabu, 17 Agustus 2022. \n\n\"Jayalah Indonesia-ku, bangkitlah negeri-ku!\"\n\nIndonesia belum sepenuhnya merdeka, karena banyak anak-anak di Indonesia belum sepenuhnya merasakan pendidikan yang layak oleh sebab itu kita sangat bersyukur memiliki satu t"
+        },
+        {
+          "date": "2022-08-25",
+          "shortcode": "ChriByYgzEV",
+          "permalink": "https://www.instagram.com/reel/ChriByYgzEV/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@pamas_dr.sofyantan",
+            "@perguruansultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat dan sukses kepada Bapak @drsofyantan atas peletakan batu pertama pembangunan  Universitas Satya Terra Bhinneka yang dan selamat ulang tahun untuk YP @perguruansultaniskandarmuda yang ke 35 tahun.Perguruan Sultan Iskandar Muda Semangat berkarya mendidik generasi penerus ba"
+        },
+        {
+          "date": "2022-08-30",
+          "shortcode": "Ch3ozubJPBc",
+          "permalink": "https://www.instagram.com/p/Ch3ozubJPBc/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@perguruansultaniskandarmuda",
+            "@sahayusurbakti",
+            "@sdsultaniskandarmuda",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda",
+            "@smpsultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Halo sobat pejuang \"on the top\" hehehe... Jangan ketinggalan info penting yukss..\n\nMari berkenalan lebih dekat dengan Program Anak Asuh. Yang jauh mendekat, yang sudah dekat makin merapat, agar hubungan silaturahmi kita semua semakin erat. Demi menjadi generasi yang sehat, hebat "
+        },
+        {
+          "date": "2022-08-31",
+          "shortcode": "Ch6D-d2JRjs",
+          "permalink": "https://www.instagram.com/p/Ch6D-d2JRjs/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@dsendra.ofc",
+            "@m.adityakurnia",
+            "@perguruansultaniskandarmuda",
+            "@sahayusurbakti",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Hallo sobat pejuang \"on the top\" hehehe\n\nNah,,,, kita balik lagi nih di Event Keren Program Anak Asuh. Kalau kemarin kita udah disuguhi dengan Program Talkshow bincang bincang keren bareng alumni, kali ini kita Undang Pembicaraan dari Luar nih buat kasi Materi seputar Scholarship"
+        },
+        {
+          "date": "2022-08-31",
+          "shortcode": "Ch54ASVPPQu",
+          "permalink": "https://www.instagram.com/p/Ch54ASVPPQu/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat dan sukses kepada Bapak Dr. Sofyan Tan. Kami mahasiswa/i selalu berdoa kiranya Bapak selalu diberikan Tuhan kesehatan dan Tuhan memberikan kelancaran untuk merealisasikan semua niat baik bapak.\nAmin"
+        },
+        {
+          "date": "2022-09-01",
+          "shortcode": "Ch-IJ42vW8y",
+          "permalink": "https://www.instagram.com/p/Ch-IJ42vW8y/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@ketua_dprri"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Momet Langka😍🤩\nMelihat dua tokoh idola kami \nBerada dalam satu forum🥰\nSelamat dan sukses kepada Bpk @drsofyantan  dan Ibu @ketua_dprri\nkami mahasiswa/i merasa terharu melihat kekompakan dan keharmonisan Ibu @ketua_dprri  dan Bapak @drsofyantan ."
+        },
+        {
+          "date": "2022-09-01",
+          "shortcode": "Ch-G_jRg_kG",
+          "permalink": "https://www.instagram.com/reel/Ch-G_jRg_kG/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": ""
+        },
+        {
+          "date": "2022-09-02",
+          "shortcode": "Ch-xv4AAjai",
+          "permalink": "https://www.instagram.com/reel/Ch-xv4AAjai/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": ""
+        },
+        {
+          "date": "2022-09-04",
+          "shortcode": "CiEZCtBJPiT",
+          "permalink": "https://www.instagram.com/p/CiEZCtBJPiT/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@m.adityakurnia",
+            "@perguruansultaniskandarmuda",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Hallo sobat pejuang \"on the top\"\n\nKita kedatangan tamu istimewa\nSeminar Pendidikan bertajuk \"Beasiswa, Karya Anak Muda Secara Nyata\" ini berlangsung dengan hikmat dan penuh antusias. Walaupun udah masuk waktu sore tapi semua terlihat banyak bertanya dan antusias untuk menggali il"
+        },
+        {
+          "date": "2022-09-05",
+          "shortcode": "CiIWR1YJBdh",
+          "permalink": "https://www.instagram.com/reel/CiIWR1YJBdh/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Terimakasih Ibu @lisnagintingsuka  atas masukan dan arahannya. Kami siap menjadi mediator dan fasilitator untuk setiap event dan program yang diterbitkan oleh Bapak  @drsofyantan .\nKami mahasiswa/i melihat Bapak @drsofyantan \nadalah pemimpin yang 1000% ingin melayani dan ingin me"
+        },
+        {
+          "date": "2022-09-07",
+          "shortcode": "CiMvNWus4-W",
+          "permalink": "https://www.instagram.com/reel/CiMvNWus4-W/",
+          "primary_author": "perguruansultaniskandarmuda",
+          "handles": [
+            "perguruansultaniskandarmuda",
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@anakasuhsultaniskandarmuda",
+            "@drsofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Keterbatasan ekonomi keluarga setelah ditinggal sang ayah menjadi titik awal Erlina diikutsertakan dalam program Anak Asuh yang dijalankan Pak Sofyan Tan, pendiri Yayasan Perguruan Sultan Iskandar Muda. \n\nDari kemudahan yang ia terima itu pula, terbit niatan untuk merubah status "
+        },
+        {
+          "date": "2022-09-09",
+          "shortcode": "CiRm-OkLhim",
+          "permalink": "https://www.instagram.com/p/CiRm-OkLhim/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "\"Salam olahraga untuk atlet bangsa yang mengabdikan jiwa-raga demi nama baik Indonesia di kancah dunia. Mari jadikan momen ini untuk membudayakan olahraga di tengah kehidupan bernegara karena di dalam tubuh yang kuat terdapat jiwa yang sehat.\n\nMari terus perkukuh persatuan bangsa"
+        },
+        {
+          "date": "2022-09-15",
+          "shortcode": "CigqyX0BPDS",
+          "permalink": "https://www.instagram.com/reel/CigqyX0BPDS/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Dokumenter kegiatan Bpk Dr.Sofyan Tan pertanggal 13-14 September 2022\n\nVidio ini menjadi saksi nyata kegigihanmu wahai penakhluk badai.\n\nDemi negri tercinta, engkau rela meneteskan keringat dan melangkahkan kaki mu hanya untuk kami para pemimpi nan kurang beruntung.\n\nKetika engka"
+        },
+        {
+          "date": "2022-09-25",
+          "shortcode": "Ci6tAR2ASZF",
+          "permalink": "https://www.instagram.com/reel/Ci6tAR2ASZF/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Mencari embun di pagi hari, suasana dingin menjadi sepi. Tiada hari tanpa bertemu matahari ☀️, hari ini adalah hari yang di nanti-nanti. \nTak henti mengucapkan syukur kepada Tuhan Yang Maha Esa atas pagi, siang dan malamnya.\n \nKami keluarga Besar Pamas Universitas Quality , mengu"
+        },
+        {
+          "date": "2022-09-25",
+          "shortcode": "Ci7WG4luzWK",
+          "permalink": "https://www.instagram.com/p/Ci7WG4luzWK/",
+          "primary_author": "smasultaniskandarmuda",
+          "handles": [
+            "smasultaniskandarmuda"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "𝐒𝐞𝐥𝐚𝐦𝐚𝐭 𝐮𝐥𝐚𝐧𝐠 𝐭𝐚𝐡𝐮𝐧 𝐁𝐚𝐩𝐚𝐤 𝐝𝐫. 𝐒𝐨𝐟𝐲𝐚𝐧 𝐓𝐚𝐧\n\nSelamat berulang tahun yang ke 63 Bapak Sofyan Tan. Semoga Bapak dan keluarga selalu dalam lindungan Tuhan Yang Maha Esa, selalu berlimpah berkat dan kesehatan. \n\n____________________________________________________________\n#sofyantan #dr"
+        },
+        {
+          "date": "2022-09-26",
+          "shortcode": "Ci9bTsGJ8TV",
+          "permalink": "https://www.instagram.com/p/Ci9bTsGJ8TV/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@perguruansultaniskandarmuda",
+            "@rudiunod",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": "Coming soon.....\nSave the date Semuanya untuk anak asuh SMA/SMK\n\nMengawali Oktober dengan Bincang Bincang Pendidikan bersama salah satu Alumni SMK yang sangat menginspirasi\n\nJangan sampai ketinggalan, Sampai Jumpa di hari Sabtu 🤗\n\n#scholarship #sekolahunggulan #siswateladan"
+        },
+        {
+          "date": "2022-09-26",
+          "shortcode": "Ci9E80OPiX4",
+          "permalink": "https://www.instagram.com/p/Ci9E80OPiX4/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Menjadi kehormatan dan sukacita bagi kami mahasiswa/i Pamas Universitas Quality ketika dilibatkan dalam event atau kegiatan Bapak @drsofyantan"
+        },
+        {
+          "date": "2022-09-26",
+          "shortcode": "Ci9BKHgvTsq",
+          "permalink": "https://www.instagram.com/p/Ci9BKHgvTsq/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Menjadi kehormatan dan sukacita bagi kami mahasiswa/i Pamas Universitas Quality ketika dilibatkan dalam event atau kegiatan bapak @drsofyantan"
+        },
+        {
+          "date": "2022-09-28",
+          "shortcode": "CjCb6uYAotK",
+          "permalink": "https://www.instagram.com/reel/CjCb6uYAotK/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Himbauan untuk Creative time pamas UQ\n\nLanjut Part 2"
+        },
+        {
+          "date": "2022-09-29",
+          "shortcode": "CjFld-6AXsL",
+          "permalink": "https://www.instagram.com/reel/CjFld-6AXsL/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Bapak @drsofyantan adalah pemimpin alami, punya kemampuan interaksi dan memberi inspirasi kepada orang lain. Ini merupakan keahlian yang tak ternilai yang dapat dipelajari."
+        },
+        {
+          "date": "2022-10-01",
+          "shortcode": "CjI4fO4p1v1",
+          "permalink": "https://www.instagram.com/p/CjI4fO4p1v1/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@lcmlestari",
+            "@perguruansultaniskandarmuda",
+            "@sdsultaniskandarmuda",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda",
+            "@smpsultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Pemeriksaan Mata Lions Club Medan Lestari untuk Seluruh Anak Asuh Sultan Iskandar Muda\n\nTerimakasih banyak para Lions yang telah melakukan kegiatan sosial, membantu kami para anak asuh untuk cek kesehatan mata kami, peluk online dulu untuk para lions @lcmlestari 🤗\n\nKegiatan yang "
+        },
+        {
+          "date": "2022-10-02",
+          "shortcode": "CjNy5Ewvcf4",
+          "permalink": "https://www.instagram.com/p/CjNy5Ewvcf4/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Pamas Dr. Sofyan Tan Universitas Quality Medan Turut berdukacita\n\nTidak ada olahraga seharga nyawa\n\nPertandingan olahraga itu harusnya menyenangkan, buat yang bermain maupun yang menonton\n\nKarena itu, adalah satu musibah besar jika pertandingan justru menimbulkan kesedihan dan du"
+        },
+        {
+          "date": "2022-10-04",
+          "shortcode": "CjSuSN3pP2b",
+          "permalink": "https://www.instagram.com/p/CjSuSN3pP2b/",
+          "primary_author": "anakasuhsultaniskandarmuda",
+          "handles": [
+            "anakasuhsultaniskandarmuda"
+          ],
+          "mentions": [
+            "@masitaarsyah",
+            "@perguruansultaniskandarmuda",
+            "@rudiunod",
+            "@sahayusurbakti",
+            "@smasultaniskandarmuda",
+            "@smksultaniskandarmuda"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Talent come back\n\nTalkshow Anak Asuh Sofyan Tan kembali menghadirkan Alumni yang menginspirasi\n\nEvent bertajuk \"Don't Limit Your Challenges, Challenge Your Limit\" ini tepat sekali dengan kisah narasumber yang merupakan salah satu Alumni Anak Asuh SMK @smksultaniskandarmuda\n Bang "
+        },
+        {
+          "date": "2022-10-05",
+          "shortcode": "CjUKSaiPaW7",
+          "permalink": "https://www.instagram.com/p/CjUKSaiPaW7/",
+          "primary_author": "bempoliteknikmbp",
+          "handles": [
+            "bempoliteknikmbp"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Dalam Rangka Ulang Tahun Dr. Sofyan Tan ( Anggota MPR/DPR- RI). \nMahasiswa Politeknik dan Universitas Mandiri Bina Prestasi Medan bersama melakukan Aksi Sosial Berbagi Sembako kepada masyarakat yang kurang mampu secara ekonomi. \n\n#sofyantan\n#mahasiswaindonesia #officialmbp #polit"
+        },
+        {
+          "date": "2022-10-08",
+          "shortcode": "CjcNFCdrVN1",
+          "permalink": "https://www.instagram.com/p/CjcNFCdrVN1/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat merayakan Maulid Nabi 2022. Semoga akhlak dan tingkah laku kita mencerminkan orang yang beriman dan bertakwa."
+        },
+        {
+          "date": "2022-10-11",
+          "shortcode": "Cjk2llaJnnT",
+          "permalink": "https://www.instagram.com/reel/Cjk2llaJnnT/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "ini adalah behind the scene project perdana yang di garap oleh tim kreatif pamas @drsofyantan  universitas Quality Medan. Projek ini selain untuk mensosialisasikan pentingnya menjaga kebersihan lingkungan, projek ini juga sebagai bahan untuk melatih kekompakan dan kerjasama dari "
+        },
+        {
+          "date": "2022-10-15",
+          "shortcode": "CjuRIruL1ll",
+          "permalink": "https://www.instagram.com/p/CjuRIruL1ll/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan",
+            "@pamas_multismart.stmiktime",
+            "@pamas_time.multismart"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selamat dan sukses atas terbentuknya pengurus pamas @drsofyantan @pamas_multismart.stmiktime Semoga bersama, kita dapat menciptakan citra yang baik untuk organisasi kita ini di mata publik.\nKami berharap selama bertugas, kita bisa bekerjasama dengan baik.\n\n@pamas_dr.sofyantan \n@l"
+        },
+        {
+          "date": "2022-10-18",
+          "shortcode": "Cj1-CWYrOMd",
+          "permalink": "https://www.instagram.com/p/Cj1-CWYrOMd/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": false,
+          "caption": ""
+        },
+        {
+          "date": "2022-10-23",
+          "shortcode": "CkDIVL6giif",
+          "permalink": "https://www.instagram.com/reel/CkDIVL6giif/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Penyambutan  mahasiswa/i penerima beasiswa KIP Kuliah Rumah Aspirasi @drsofyantan tahun 2022 di Keluarga Besar Pamas @drsofyantan  Universitas Quality, Serta memberikan pembekalan dasar terhadap Mahasiswa Baru.\n\n@pamas_dr.sofyantan \n@finchekosmanto\n@lisnagintingsuka \n@jusup.ginti"
+        },
+        {
+          "date": "2022-10-23",
+          "shortcode": "CkDGWXkgV44",
+          "permalink": "https://www.instagram.com/reel/CkDGWXkgV44/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Vidio Edukasi dari pamas @drsofyantan  Universitas Quality. Mari dukung kami dengan cara Subscribe dan share Vidio edukasi kami ke semua orang. Terimakasih\n\n@lisnagintingsuka \n@jusup.ginting_ \n@finchekosmanto \n@pamas_dr.sofyantan"
+        },
+        {
+          "date": "2022-10-24",
+          "shortcode": "CkFG-4ApAo6",
+          "permalink": "https://www.instagram.com/p/CkFG-4ApAo6/",
+          "primary_author": "diniemiliani._",
+          "handles": [
+            "diniemiliani._"
+          ],
+          "mentions": [
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamasdr.sofyantan_uqmedan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "@pamasdr.sofyantan_uqmedan @jusup.ginting_ @lisnagintingsuka @finchekosmanto"
+        },
+        {
+          "date": "2022-11-05",
+          "shortcode": "Ckkl17XhACG",
+          "permalink": "https://www.instagram.com/reel/Ckkl17XhACG/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Bapak @drsofyantan\nKerennn bangettt\n\nPembukan acara \nBISA FEST \nPameran Kreasi Foto Milenial Sumatra Indonesia"
+        },
+        {
+          "date": "2022-11-06",
+          "shortcode": "Ckn_e-LAYKj",
+          "permalink": "https://www.instagram.com/reel/Ckn_e-LAYKj/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Terimakasih bapak @drsofyantan , karena kami di undang ke acara pameran foto di Medan Plaza Fair\nKami sangat merasa senang dan terharu.\n\nTerlebih Foto -foto bapak @drsofyantan yang ditampilkan di pameran sangat inspiratif sekali, sehingga memacu kami mahasiswa untuk lebih termoti"
+        },
+        {
+          "date": "2022-11-06",
+          "shortcode": "CknGwTZgQ7z",
+          "permalink": "https://www.instagram.com/reel/CknGwTZgQ7z/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Menjadi suatu kebanggaan bagi kami mahasiswa/i penerima beasiswa KIP Kuliah Rumah Aspirasi @drsofyantan .  Karena kami dipercayakan mengambil bagian di kegiatan-kegiatan yang diadakan oleh Rumah Aspirasi @drsofyantan .\n\nKami berdoa semoga bapak @drsofyantan sehat selalu dan dijau"
+        },
+        {
+          "date": "2022-11-06",
+          "shortcode": "CknFNreAf67",
+          "permalink": "https://www.instagram.com/reel/CknFNreAf67/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan_unika"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Vidio dokumentasi pembentukan pengurus @pamas_dr.sofyantan_unika .\n\nSelamat dan sukses kepada rekan-rekan yang sudah terpilih sebagai pengurus pamas @drsofyantan UNIKA.\n\nSemoga bersama kita bisa menciptakan citra bapak @drsofyantan yang baik di mata Publik."
+        },
+        {
+          "date": "2022-11-07",
+          "shortcode": "CkpoUnBA7ix",
+          "permalink": "https://www.instagram.com/reel/CkpoUnBA7ix/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Dokumentasi kegiatan Pameran Foto Bapak @drsofyantan di Plaza Medan Fair\n\nBapak @drsofyantan keren bangettt🤩🤩"
+        },
+        {
+          "date": "2022-11-08",
+          "shortcode": "CksBNM3pX6w",
+          "permalink": "https://www.instagram.com/p/CksBNM3pX6w/",
+          "primary_author": "ariekurniawan_9",
+          "handles": [
+            "ariekurniawan_9"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Menghadiri Acara Pameran Poto Dr Sofyantan. Plaza medan fair."
+        },
+        {
+          "date": "2022-11-08",
+          "shortcode": "Ckr5_cUJaUz",
+          "permalink": "https://www.instagram.com/p/Ckr5_cUJaUz/",
+          "primary_author": "ariekurniawan_9",
+          "handles": [
+            "ariekurniawan_9"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Syukuran HUT ke 63 Dr Sofyantan, 25 September 2022, dengan Membagikan Nasi Berkah Untuk Semua."
+        },
+        {
+          "date": "2022-11-08",
+          "shortcode": "CksHblFhpQV",
+          "permalink": "https://www.instagram.com/reel/CksHblFhpQV/",
+          "primary_author": "drsofyantan",
+          "handles": [
+            "drsofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Selama dua hari di akhir pekan kemarin, saya menghadiri BISA Fest yang kali ini diisi dengan kegiatan pameran foto milenial\n\nDi samping pameran, ternyata BISA Fest juga diisi dengan sharing session soal fofografi yang menghadirkan salah seorang fotografer andal kota Medan\n\nSemoga"
+        },
+        {
+          "date": "2022-11-09",
+          "shortcode": "Ckugb1zgx4e",
+          "permalink": "https://www.instagram.com/reel/Ckugb1zgx4e/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@finchekosmanto",
+            "@jusup.ginting_",
+            "@lisnagintingsuka",
+            "@pamas_dr.sofyantan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "pertemuan pertama UKM Badminton pamas @drsofyantan  Universitas Quality. \n\nPada pertemuan pertama ini para mahasiswa/i di beri materi tentang dasar-dasar olahraga badminton.\n\nPemberian materi diberikan langsung oleh ketua koordinator Olahraga Pamas @drsofyantan Universitas Qualit"
+        },
+        {
+          "date": "2022-11-30",
+          "shortcode": "ClkYD3OBKBB",
+          "permalink": "https://www.instagram.com/reel/ClkYD3OBKBB/",
+          "primary_author": "drsofyantan",
+          "handles": [
+            "drsofyantan"
+          ],
+          "mentions": [],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Bertemu dengan mahasiswa dan orangtua mahasiswa penerima beasiswa KIP Kuliah \n\nSemoga calon penerus bangsa ini benar-benar memanfaatkan kesempatan yang datang dengan sebaik-baiknya\n\n#sofyantan#kerjapolitik#kerjauntukrakyat#dapilsumut1#kipkuliah"
+        },
+        {
+          "date": "2022-12-25",
+          "shortcode": "CmlDRJKBOiA",
+          "permalink": "https://www.instagram.com/reel/CmlDRJKBOiA/",
+          "primary_author": "pamasdr.sofyantan",
+          "handles": [
+            "pamasdr.sofyantan"
+          ],
+          "mentions": [
+            "@drsofyantan",
+            "@pamasdr.sofyantan_uqmedan"
+          ],
+          "has_ycist_strict": false,
+          "has_sofyan_eco": true,
+          "caption": "Sebuah Kehormatan bagi kami mahasiswa/i penerima beasiswa KIP Kuliah Rumah Aspirasi dr Sofyan Tan, Dipercayakan menjadi Pengurus @pamasdr.sofyantan_uqmedan . Dan menjadi Kebanggaan bagi kami, karena Kami di Lantik langsung oleh Bapak @drsofyantan .\n\nAdapun pengurus Pamas dr. Sofy"
+        }
+      ]
+    }
+  },
+  "check_2_posters_and_media_archives": {
+    "assets_poster_total": 249,
+    "assets_poster_dated_2022": 0,
+    "assets_poster_nodate_count": 40,
+    "assets_poster_web_nodate_verified_non_2022": [
+      {
+        "file": "web_nodate_analisadaily_com_8bfc6dfb.jpg",
+        "size": 489918,
+        "url_asal": "https://analisadaily.com/berita/baca/2026/09/20/1077764/gebrakan-sofyan-tan-dan-kemenpora-di-st-bhinneka-ajang-3x3-basketball-bertabur-beasiswa-hingga-rahasia-jantung-kedua-manusia",
+        "judul_acara": "Basketball 3x3",
+        "tanggal_di_poster": "Minggu, 20 September 2026",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan",
+          "YP [...]AR MUDA, Medan",
+          "LOGO_TIDAK_TERIDENTIFIKASI (emblem perisai/lingkaran berwarna merah, kuning/emas, dan putih pada dada kiri kaus polo merah pembicara)"
+        ]
+      },
+      {
+        "file": "web_nodate_greenberita_com_06fc623b.jpg",
+        "size": 200532,
+        "url_asal": "https://www.greenberita.com/2023/12/program-sofyan-tan-scholarship-ujudkan.html",
+        "judul_acara": "TIDAK_TERCANTUM",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": []
+      },
+      {
+        "file": "web_nodate_greenberita_com_a93c1fbe.jpg",
+        "size": 92721,
+        "url_asal": "https://www.greenberita.com/2023/12/program-sofyan-tan-scholarship-ujudkan.html",
+        "judul_acara": "Dinas Perindag ESDM Sumut Gelar Pasar Murah di Kabupaten Samosir",
+        "tanggal_di_poster": "Kamis, 12 November 2026 (Pukul 09:00 WIB s/d Selesai)",
+        "mitra": [
+          "Dinas Perindag ESDM Sumut",
+          "Pemerintah Provinsi Sumatera Utara"
+        ]
+      },
+      {
+        "file": "web_nodate_greenberita_com_dad2b9d1.jpg",
+        "size": 55027,
+        "url_asal": "https://www.greenberita.com/2023/12/program-sofyan-tan-scholarship-ujudkan.html",
+        "judul_acara": "TIDAK_TERCANTUM",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": []
+      },
+      {
+        "file": "web_nodate_greenberita_com_f478c9e8.jpg",
+        "size": 77778,
+        "url_asal": "https://www.greenberita.com/2023/12/program-sofyan-tan-scholarship-ujudkan.html",
+        "judul_acara": "Peringatan Hari Pahlawan 2026",
+        "tanggal_di_poster": "10 November 2026",
+        "mitra": [
+          "Pemerintah Kabupaten Samosir"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_04f2f4f9.jpg",
+        "size": 402853,
+        "url_asal": "https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html",
+        "judul_acara": "Basketball 3x3",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Kementerian Pemuda dan Olahraga RI",
+          "DPR RI",
+          "GEMAR (Gerakan Masyarakat Aktif dan Bugar)"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_2b0d69d6.jpg",
+        "size": 492484,
+        "url_asal": "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+        "judul_acara": "...GD : HARMONY TAL... (...ploring Diversity and Peace Emp...)",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan",
+          "Indika Foundation"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_3db55267.jpg",
+        "size": 146877,
+        "url_asal": "https://www.lensamedan.co.id/2024/11/ycist-luncurkan-harmony-cards-journey.html",
+        "judul_acara": "Diskusi Panel: ... Indonesia melalui Pendidikan Dialogis",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan (YCIST)",
+          "Indika Foundation",
+          "PUSDATIN",
+          "Universitas Satya Terra Bhinneka"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_3e22af67.jpg",
+        "size": 188081,
+        "url_asal": "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+        "judul_acara": "...GD : HARMONY TAL... (...ploring Diversity and Peace Emp...)",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan",
+          "Indika Foundation"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_5448f54e.jpg",
+        "size": 149516,
+        "url_asal": "https://www.lensamedan.co.id/2024/11/ycist-luncurkan-harmony-cards-journey.html",
+        "judul_acara": "Perjalanan YCIST dalam menjalankan IFIG 2024 (Implementasi Program dan Pengembangan Permainan Harmony Cards)",
+        "tanggal_di_poster": "Mar-24 sampai Nov-24 (lini masa program pada slide)",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan (YCIST)",
+          "Indika Foundation"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_616e565d.jpg",
+        "size": 141716,
+        "url_asal": "https://www.lensamedan.co.id/2024/11/ycist-luncurkan-harmony-cards-journey.html",
+        "judul_acara": "Perjalanan YCIST dalam menjalankan IFIG 2024 (Implementasi Program dan Pengembangan Permainan Harmony Cards)",
+        "tanggal_di_poster": "Mar-24 sampai Nov-24 (lini masa program pada slide)",
+        "mitra": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan (YCIST)",
+          "Indika Foundation",
+          "LOGO_TIDAK_TERIDENTIFIKASI (emblem bulat berbingkai gelap dengan ornamen merah-biru-kuning di bagian depan podium sisi kanan)"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_881f75fe.jpg",
+        "size": 221771,
+        "url_asal": "https://www.lensamedan.co.id/2026/09/gebrakan-sofyan-tan-dan-kemenpora-di-st.html",
+        "judul_acara": "Basketball 3x3",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Kementerian Pemuda dan Olahraga RI",
+          "DPR RI",
+          "GEMAR (Gerakan Masyarakat Aktif dan Bugar)"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_abd47fee.jpg",
+        "size": 1322080,
+        "url_asal": "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+        "judul_acara": "Pengaduan Layanan WA Centre Dinas Lingkungan Hidup Kota Medan",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Dinas Lingkungan Hidup Kota Medan",
+          "Pemerintah Kota Medan"
+        ]
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_bc40dfaa.jpg",
+        "size": 167513,
+        "url_asal": "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+        "judul_acara": "TIDAK_TERCANTUM",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": []
+      },
+      {
+        "file": "web_nodate_lensamedan_co_id_fb847249.jpg",
+        "size": 640514,
+        "url_asal": "https://www.lensamedan.co.id/2024/05/agama-perkuat-kerukunan-untuk-wujudkan.html",
+        "judul_acara": "Layanan Pengaduan Masyarakat Satuan Polisi Pamong Praja Pemerintah Kota Medan",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Satuan Polisi Pamong Praja Kota Medan",
+          "Pemerintah Kota Medan",
+          "LOGO_TIDAK_TERIDENTIFIKASI (perisai biru tua dengan lambang merah-putih dan bintang di posisi kiri dari tiga logo header atas)",
+          "LOGO_TIDAK_TERIDENTIFIKASI (perisai biru berbingkai kuning dengan simbol roda kemudi/kompas di posisi kanan dari tiga logo header atas)"
+        ]
+      },
+      {
+        "file": "web_nodate_luarkampus_id_0e80fa7d.jpg",
+        "size": 518330,
+        "url_asal": "https://luarkampus.id/kelas/208",
+        "judul_acara": "Bimbingan Program Beasiswa Sofyan Tan",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": [
+          "Luarkampus.id"
+        ]
+      },
+      {
+        "file": "web_nodate_luarkampus_id_faad8560.jpg",
+        "size": 2240139,
+        "url_asal": "https://luarkampus.id/kelas/208",
+        "judul_acara": "TIDAK_TERCANTUM",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": []
+      },
+      {
+        "file": "web_nodate_medan_inews_id_274fd92d.jpg",
+        "size": 40065,
+        "url_asal": "https://medan.inews.id/read/449940/diskusi-interaktif-ycist-menggali-makna-kerukunan-dan-kesetaraan",
+        "judul_acara": "TIDAK_TERCANTUM",
+        "tanggal_di_poster": "TIDAK_TERCANTUM",
+        "mitra": []
+      }
+    ],
+    "instagram_media_archive_total": 488,
+    "instagram_media_archive_dated_2022": 0,
+    "facebook_media_archive_total": 4,
+    "facebook_media_archive_vision_audit": [
+      {
+        "file": "fb_post_19f1dbc87e.jpg",
+        "visual_finding": "Iklan donasi bundling Yayasan Siaga Peduli (non-YCIST, non-2022)"
+      },
+      {
+        "file": "fb_post_30b5f93fac.jpg",
+        "visual_finding": "Iklan Edith Cowan University Perth Australia (non-YCIST)"
+      },
+      {
+        "file": "fb_post_717a82e462.jpg",
+        "visual_finding": "Cuplikan video kreator random bertopik Kota Medan (non-YCIST)"
+      },
+      {
+        "file": "fb_post_9e6f1fdac8.jpg",
+        "visual_finding": "Iklan konferensi AYIMUN Kuala Lumpur (non-YCIST)"
+      }
+    ]
+  },
+  "check_3_other_local_sources_and_indika_2022_pdf": {
+    "facebook_json_2022_mentions": "Hanya kutipan metadata footer satyaterrabhinneka.ac.id (SK Mendikbudristek No. 601/E/O/2022 tgl 16 Agu 2022) & blog artikel Indika Foundation Maret/Agustus 2022; 0 acara/kolaborasi YCIST.",
+    "web_discovery_2022_articles": [
+      {
+        "url": "https://prosumut.com/tag/universitas-satya-terra-bhinneka",
+        "pub": "2026-10-15",
+        "title": "Universitas Satya Terra Bhinneka – Prosumut",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "alenta Berjiwa Pancasila Editor honeydew-lobster-961789.hostingersite.com25 Aug 2022 19:28 25 Aug 2022 19:28709 PROSUMUT – Pendiri Yayasan Perguruan Sultan Iskandar"
+        ],
+        "ycist_hits": [],
+        "full_text_head": "Pentingnya Adaptasi dan Kompetensi Unggul Bagi Lulusan Perguruan Tinggi Editor honeydew-lobster-961789.hostingersite.com15 Oct 2026 08:3115 Oct 2026 08:31 15 Oct 2026 08:3115 Oct 2026 08:3128 Transformasi dan adaptasi secara menyeluruh di tengah masifnya perkembangan teknologi dan era kecerdasan buatan atau...\nSofyan Tan Kampanyekan ‘Gemar’ di Medan Editor honeydew-lobster-961789.hostingersite.com20 Sep 2026 20:2921 Sep 2026 17:31 20 Sep 2026 20:2921 Sep 2026 17:3113 Kementerian Pemuda dan Olahr"
+      },
+      {
+        "url": "https://www.armadaberita.com/tag/yayasan-cahaya-inspirasi-sofyan-tan",
+        "pub": "2023-11-15",
+        "title": "Yayasan Cahaya Inspirasi Sofyan Tan Arsip - ArmadaBerita.Com",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "18 Februari 2022 1349 Lihat Judi Togel Merk TK Diduga Dibekingi Aparat, Praktisi Hukum Desak Pec"
+        ],
+        "ycist_hits": [
+          "Yayasan Cahaya Inspirasi Sofyan Tan"
+        ],
+        "full_text_head": "LAINNYA HUKUM KESEHATAN NASIONAL\nYayasan Cahaya Inspirasi Sofyan Tan\nSofyan Tan dan Kemenpora Gebrak ST Bhinneka, Basket 3×3 Bertabur Beasiswa hingga Ungkap Rahasia “Jantung Kedua”\nMEDAN, ARMADABERITA — Kampanye Gerakan Masyarakat Aktif dan Bugar (Gemar) Kementerian Pemuda dan Olahraga (Kemenpora)…\nTidak Ada Postingan Lagi.\nTidak ada lagi halaman untuk dimuat.\n15 November 2023 4171 Lihat Melodi Kasih Ibu, “Dideng-dideng” Sebuah Perjalanan Nostalgia\n2 Desember 2025 2 Desember 2025 2708 Lihat Wasp"
+      },
+      {
+        "url": "https://www.suaratani.com/2022/08/cegah-anak-tidak-mampu-tak-bisa-kuliah.html",
+        "pub": "",
+        "title": "Cegah Anak Tidak Mampu Tak Bisa Kuliah, Sofyan Tan Bangun Universitas ST Bhinneka",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "takan batu pertama Universitas ST Bhinneka di Jalan Sunggal, Medan, Kamis (25/8/2022)."
+        ],
+        "ycist_hits": [],
+        "full_text_head": "SuaraTani.com – Medan| Setelah 35 tahun membangun lembaga pendidikan tingkat sekolah dasar hingga menengah atas, Pendiri Yayasan Perguruan Sultan Iskandar Muda (YPSIM) Sofyan Tan menginisiasi pembangunan kampus yang diberi nama Universitas Satya Terra Bhinneka atau ST Bhinneka.\nHal ini didasarkan ketidakrelaannya menerima kenyataan banyak anak-anak lulusan SMA maupun SMK yang tidak bisa melanjutkan pendidikan ke jenjang yang lebih tinggi yakni dunia perkuliahan karena ketiadaan biaya.\n“Anak tida"
+      },
+      {
+        "url": "https://prosumut.com/tag/sofyan-tan",
+        "pub": "2026-12-04",
+        "title": "Sofyan Tan – Prosumut",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "antuan Bola FIFA Editor honeydew-lobster-961789.hostingersite.com22 Nov 2026 06:2022 Nov 2026 06:21 22 Nov 2026 06:2022 Nov 2026 06:2122 Dalam kegiatan tersebut, ti"
+        ],
+        "ycist_hits": [],
+        "full_text_head": "Sofyan Tan Dorong Insentif Lebih Besar bagi Guru di Daerah Terpencil Editor honeydew-lobster-961789.hostingersite.com4 Dec 2026 18:335 Dec 2026 06:35 4 Dec 2026 18:335 Dec 2026 06:358 Ia mendorong pemerintah memberikan insentif lebih besar bagi guru yang bersedia mengabdi di daerah terpencil...\n121 Siswa Meninggal Akibat Kekerasan, Sofyan Tan: Negara Harus Hadir Sebelum Nyawa Anak Melayang Editor honeydew-lobster-961789.hostingersite.com30 Nov 2026 22:5230 Nov 2026 22:52 30 Nov 2026 22:5230 Nov "
+      },
+      {
+        "url": "https://www.lensamedan.co.id/2022/04/sofyan-tan-kembali-ingatkan-pentingnya.html",
+        "pub": "",
+        "title": "Sofyan Tan Kembali Ingatkan Pentingnya  Empat Pilar dalam Kehidupan Berbangsa  - Lensa Medan",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "an berbangsa dan bernegara dalam kegiatan sosialisasi yang digelar Selasa (12/4/2022)."
+        ],
+        "ycist_hits": [],
+        "full_text_head": "Sofyan Tan Kembali Ingatkan Pentingnya Empat Pilar dalam Kehidupan Berbangsa\nKali ini, giliran Mahasiswa Universitas Katolik Santo Thomas yang mendengarkan pemahaman tentang pentingnya 4 pilar dalam kehidupan berbangsa dan bernegara dalam kegiatan sosialisasi yang digelar Selasa (12/4/2022).\nSofyan menjelaskan, nilai berbangsa dan bernegara terkandung dalam 4 pilar, yaitu Pancasila sebagai dasar atau ideologi berbangsa dan bernegara, UUD 1945 sebagai dasar konstitusi negara, NKRI sebagai bentuk "
+      },
+      {
+        "url": "https://www.ust.ac.id/dr-sofyan-tan-adakan-sosialisasi-4-pilar-berbangsa-dan-bernegara-di-unika-medan",
+        "pub": "2022-04-11",
+        "title": "dr. SOFYAN TAN ADAKAN SOSIALISASI 4 PILAR BERBANGSA DAN BERNEGARA DI UNIKA MEDAN - Universitas Katolik Santo Thomas",
+        "status": "SUCCESS",
+        "2022_hits": [
+          "Senin, 11 April 2022 Bapak dr. Sofyan Tan memberikan pemaparan tentang 4 Pilar Berbangsa dan Bernega",
+          "(Humas, 11/04/2022)"
+        ],
+        "ycist_hits": [],
+        "full_text_head": "Senin, 11 April 2022 Bapak dr. Sofyan Tan memberikan pemaparan tentang 4 Pilar Berbangsa dan Bernegara kepada Mahasiswa Universitas Katolik Santo Thomas di Aula Bina Media. Acara ini dibuka langsung oleh Pastor Erwin Manullang selaku sekretaris pembina Yayasan Unika St. Thomas.\nDalam sambutannya Pastor Erwin mengucapkan terima kasih atas kunjungan beliau datang ke Unika St. Thomas dan atas bantuan beliau dalam membantu mahasiswa untuk dapat Kuliah di Unika. “Namun, kami juga berharap agar Bapak "
+      }
+    ],
+    "existing_pdfs_2023_2025_scan": {
+      "backend_indikafoundation_org_Annual_Report_2023_e377fa79c2.pdf": {
+        "total_pages": 51,
+        "yc_or_2022_hits_count": 2
+      },
+      "backend_indikafoundation_org_Buku_Kumpulan_Cerita_Perubahan_Impact_Collaboration_2025_32b_a5b5a73d.pdf": {
+        "total_pages": 35,
+        "yc_or_2022_hits_count": 6
+      },
+      "backend_indikafoundation_org_Compressed_Laporan_Tahunan_Indika_Foundation_2025_a623485a21_ab47c5f5.pdf": {
+        "total_pages": 21,
+        "yc_or_2022_hits_count": 1
+      },
+      "backend_indikafoundation_org_Laporan_Tahunan_Indika_Foundation_2024_a59c2986b6.pdf": {
+        "total_pages": 23,
+        "yc_or_2022_hits_count": 0
+      }
+    },
+    "indika_foundation_annual_report_2022": {
+      "url": "https://backend.indikafoundation.org/uploads/MASTER_FILE_Annual_Report_IF_2022_Single_Pages_1_5355a03d0a.pdf",
+      "local_file": "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Annual_Report_IF_2022.pdf",
+      "total_pages": 42,
+      "zero_text_pages": [
+        42
+      ],
+      "vision_inspected_pages": [
+        "indika2022_p26.png",
+        "indika2022_p28.png",
+        "indika2022_p29.png",
+        "indika2022_p30.png",
+        "indika2022_p31.png",
+        "indika2022_p42.png"
+      ],
+      "finding": "Halaman PDF 26 (hal. cetak 23) & halaman logo Mitra Kami PDF 31 (hal. cetak 28) mencantumkan resmi Yayasan Perguruan Sultan Iskandar Muda (YPSIM) sebagai penerima hibah melalui proyek 'Chatbot Bineka 2.0'. Tidak terdapat satu pun penyebutan maupun logo Yayasan Cahaya Inspirasi Sofyan Tan (YCIST)."
+    }
+  },
+  "check_4_external_web_youtube_linkedin_carrd_2022": {
+    "carrd_bio_link": {
+      "finalUrl": "https://cahayainspirasisofyantan.carrd.co/",
+      "title": "Cahaya Inspirasi Sofyan Tan",
+      "text": "YAYAYAN CAHAYA INSPIRASI SOFYAN TAN\n\n#ShiningAndInspiring\n\nWebsite\nLinkedln\nInstagram\nTik Tok\nEmail\nMade with Carrd",
+      "links": [
+        {
+          "text": "Website",
+          "href": "https://www.ypsim.com/"
+        },
+        {
+          "text": "Linkedln",
+          "href": "https://www.linkedin.com/in/yayasan-cahaya-inspirasi-sofyan-tan-b22533292"
+        },
+        {
+          "text": "Instagram",
+          "href": "https://instagram.com/cahaya.inspirasi.sofyantan?igshid=MzRlODBiNWFlZA=="
+        },
+        {
+          "text": "Tik Tok",
+          "href": "https://www.tiktok.com/@ycist?_t=8fplaNaXuU6&_r=1"
+        },
+        {
+          "text": "Email",
+          "href": "mailto:user@domain.ext"
+        },
+        {
+          "text": "Made with Carrd",
+          "href": "https://carrd.co/build?ref=auto"
+        }
+      ]
+    },
+    "linkedin_ycist_personal_profile": {
+      "label": "LI_YCIST_PROFILE",
+      "url": "https://www.linkedin.com/in/yayasan-cahaya-inspirasi-sofyan-tan-b22533292/",
+      "finalUrl": "https://www.linkedin.com/in/yayasan-cahaya-inspirasi-sofyan-tan-b22533292/",
+      "title": "Yayasan Cahaya Inspirasi Sofyan Tan | LinkedIn",
+      "times": [],
+      "metaDesc": "",
+      "body": "0 notifikasi\nLangsung ke pencarian\nLangsung ke konten utama\nLangsung ke konten utama\nLangsung ke selain\nLangsung ke footer\nHalaman Utama\nJaringan Saya\nPekerjaan\n1\nPesan\n15\nNotifikasi\nLainnya\n\nSaya\n\nUntuk Bisnis\n\nCoba Premium seharga Rp 0\n\nYayasan Cahaya Inspirasi Sofyan Tan\n\nPerusahaan di Yayasan Cahaya Inspirasi Sofyan Tan\n\nLainnya\nKirim pesan\nHubungkan\nYayasan Cahaya Inspirasi Sofyan Tan\n\nPerusahaan di Yayasan Cahaya Inspirasi Sofyan Tan\n\nMedan, Sumatera Utara, Indonesia\n\n·\n\nInfo kontak\n\nYayasan Cahaya Inspirasi Sofyan Tan\n\n1\n\nkoneksi\n\nHubungkan\nKirim pesan\nLainnya\nAktivitas\n\n1 pengikut\n\nIkuti\n\nTidak ada posting terbaru dari Yayasan Cahaya\n\nPostingan yang baru dibagikan Yayasan Cahaya akan ditampilkan di sini.\n\nTampilkan semua\nPengalaman\n\nPerusahaan\n\nYayasan Cahaya Inspirasi Sofyan Tan · Purnawaktu\n\nPerusahaan\n\nYayasan Cahaya Inspirasi Sofyan Tan · Purnawaktu\n\nLebih banyak profil untuk Anda\n\nNabil Astian\n\n· ke-3\n\nInformatics Student | Bridging Tech & Communication: AI, Data, Python & Master of Ceremony | Seeking Internship Opportunities\n\nHubungkan\n\nAzura Fardhina\n\n· Ke-3+\n\nInformatics Student | Active in Organizations and Competitions | Skilled in Administration and Content Development\n\nIkuti\n\nJimmy Sunjaya\n\n· Ke-3+\n\nBerkuliah di Universitas Satya Terra Bhinneka\n\nHubungkan\n\nSofyan Tan\n\n· Ke-3+\n\nChairman\n\nHubungkan\n\nRamadhan Siregar\n\n· ke-3\n\nTurning Challenges into Opportunities | IT Junior\n\nHubungkan\nTampilkan semua\nJelajahi profil Premium\n\nVina Fatimah Azzahra \n\n· Ke-3+\n\nPelajar di Politeknik ati padang \n\nHubungkan\n\nFajar Aulia \n\n· Ke-3+\n\nMahasiswa di SMK MIGAS CEPU\n\nHubungkan\n\nhafiza harahap \n\n· Ke-3+\n\nMahasiswa di Universitas Islam Negeri Sumatera Utara\n\nHubungkan\n\nGabriel Alexandro Sembiring \n\n· Ke-2\n\nMechanical Engineering\n\nHubungkan\nOrang yang mungkin Anda kenal\n\nDwi Yuniarto\n\n· ke-3\n\nAssociate Professor\n\nHubungkan\n\nEster Paulina Butar-Butar\n\n· Ke-2\n\nBusiness Services at PT Telkom Indonesia | Ex IT Intern at DPTMPTS Prov. Sumatera Utara | Undergraduate Information Technology Student | Data Analytics & Machine Learning\n\nHubungkan\n\nRIZKY NAZAL ARDIANSYAH \n\n· ke-3\n\ntechnical support at PT Helios Informatika Nusantara | Interested in Cloud Computing, DevOps, and AI agent automation\n\nHubungkan\n\nSusi Pujiarti\n\n· Ke-2\n\nResearch Assistant @ RKI USU | AI Engineer @ DBS Foundation x Dicoding 2026 | IT Undergraduate Student\n\nHubungkan\n\nShafda Afryanda\n\n· Ke-2\n\nUndergraduate Computer Science²³ Student at Universitas Sumatera Utara | Vice Chairman of BEM Fasilkom-TI 25/26 Universitas Sumatera Utara | Full-Stack Web Developer\n\nHubungkan\nTampilkan semua\nAnda mu"
+    },
+    "linkedin_ycist_activity": {
+      "label": "LI_YCIST_ACTIVITY",
+      "url": "https://www.linkedin.com/in/yayasan-cahaya-inspirasi-sofyan-tan-b22533292/recent-activity/all/",
+      "finalUrl": "https://www.linkedin.com/in/yayasan-cahaya-inspirasi-sofyan-tan-b22533292/recent-activity/all/",
+      "title": "Aktivitas | Yayasan Cahaya Inspirasi Sofyan Tan | LinkedIn",
+      "times": [],
+      "metaDesc": "",
+      "body": "0 notifikasi\nLangsung ke pencarian\nLangsung ke konten utama\nLangsung ke bilah samping\nLangsung ke konten utama\nLangsung ke selain\nLangsung ke footer\nHalaman Utama\nJaringan Saya\nPekerjaan\n1\nPesan\n15\nNotifikasi\nLainnya\n\nSaya\n\nUntuk Bisnis\n\nCoba Premium seharga Rp 0\n\nYayasan Cahaya Inspirasi Sofyan Tan\n\nPerusahaan di Yayasan Cahaya Inspirasi Sofyan Tan\n\nPengikut\n\n1\n\nHubungkan\nKirim pesan\nSemua aktivitas\nPostingan\nTidak ada yang dapat dilihat untuk saat ini\nOrang yang mungkin Anda kenal\n\nDwi Yuniarto\n\n· ke-3\n\nAssociate Professor\n\nHubungkan\n\nEster Paulina Butar-Butar\n\n· Ke-2\n\nBusiness Services at PT Telkom Indonesia | Ex IT Intern at DPTMPTS Prov. Sumatera Utara | Undergraduate Information Technology Student | Data Analytics & Machine Learning\n\nHubungkan\n\nRIZKY NAZAL ARDIANSYAH \n\n· ke-3\n\ntechnical support at PT Helios Informatika Nusantara | Interested in Cloud Computing, DevOps, and AI agent automation\n\nHubungkan\n\nSusi Pujiarti\n\n· Ke-2\n\nResearch Assistant @ RKI USU | AI Engineer @ DBS Foundation x Dicoding 2026 | IT Undergraduate Student\n\nHubungkan\n\nShafda Afryanda\n\n· Ke-2\n\nUndergraduate Computer Science²³ Student at Universitas Sumatera Utara | Vice Chairman of BEM Fasilkom-TI 25/26 Universitas Sumatera Utara | Full-Stack Web Developer\n\nHubungkan\nLihat selengkapnya\n\nTentang\n\nAksesibilitas\n\nTalent Solutions\n\nPanduan Komunitas\n\nKarier\n\nSolusi Pemasaran \n\nPrivasi & Ketentuan\n\nPilihan Iklan\n\nIklan\n\nSales Solutions\n\nPonsel\n\nUsaha Kecil\n\nPusat Keamanan\n\nLinkedIn Corporation © 2026\n\nAda pertanyaan?\n\nKunjungi Pusat Bantuan LinkedIn.\n\nKelola akun dan privasi Anda\n\nBuka Pengaturan.\n\nTransparansi rekomendasi\n\nPelajari lebih lanjut tentang Konten yang Direkomendasikan.\n\nPilih bahasa\n\nالعربية (Bahasa Arab)\nবাংলা (Bahasa Bengali)\nČeština (Bahasa Ceko)\nDansk (Bahasa Denmark)\nDeutsch (Bahasa Jerman)\nΕλληνικά (Bahasa Yunani)\nEnglish (Bahasa Inggris)\nEspañol (Bahasa Spanyol)\nفارسی (Bahasa Persia)\nSuomi (Bahasa Finlandia)\nFrançais (Bahasa Prancis)\nहिंदी (Bahasa Hindi)\nMagyar (Bahasa Hungaria)\nIndonesia (Bahasa Indonesia)\nItaliano (Bahasa Italia)\nעברית (Bahasa Ibrani)\n日本語 (Bahasa Jepang)\n한국어 (Bahasa Korea)\nमराठी (Bahasa Marathi)\nMelayu (Bahasa Melayu)\nNederlands (Bahasa Belanda)\nNorsk (Bahasa Norwegia)\nਪੰਜਾਬੀ (Bahasa Punjabi)\nPolski (Bahasa Polandia)\nPortuguês (Bahasa Portugis)\nRomână (Bahasa Romania)\nРусский (Bahasa Rusia)\nSvenska (Bahasa Swedia)\nతెలుగు (Bahasa Telugu)\nภาษาไทย (Bahasa Thailand)\nTagalog (Bahasa Tagalog)\nTürkçe (Bahasa Turki)\nУкраїнська (Bahasa Ukraina)\nTiếng Việt (Bahasa Vietnam)\n简体中文 (Bahasa Mandarin Sederhana)\n正體中文 (Bahasa Mandarin Tradisional)"
+    },
+    "linkedin_search_hits_2022": 0,
+    "youtube_ycist_channel_2022_videos": 0,
+    "youtube_ypsim_channel_total_scanned": 26,
+    "youtube_ypsim_2022_videos": [
+      {
+        "id": "OqbCZUl6fl4",
+        "upload_date": "2022-05-16",
+        "title": "YAYASAN PERGURUAN SULTAN ISKANDAR MUDA. KATEGORI PELAJAR #GEBYARSICITA2022 #HUT49PDIPerjuangan."
+      }
+    ],
+    "sumut_and_national_portals_scanned": "26 kueri pada 13 portal (HTTP 200) -> 0 artikel tahun 2022 yang menyebut YCIST",
+    "search_web_and_ddgs_summary": "Hasil terverifikasi hanya merujuk aktivitas YPSIM (BSKAP Kemendikbud Jan 2022), groundbreaking USTB (Agu 2022), Sosialisasi 4 Pilar MPR RI (Apr 2022), buku Dokter Penakluk Badai (Sep 2022), dan KIP Kuliah Rumah Aspirasi dr. Sofyan Tan (Nov 2022)."
+  },
+  "check_5_classification": {
+    "kategori_a_external_collaborations_2022": [],
+    "kategori_b_internal_ycist_2022": [],
+    "kategori_c_borderline_for_user_decision": [
+      {
+        "id": "C-01",
+        "entitas_pelaksana_tercatat": "Yayasan Perguruan Sultan Iskandar Muda (YPSIM) & Indika Foundation",
+        "kegiatan": "Program Grantee 'Chatbot Bineka 2.0' (Platform Edukasi Keberagaman & Toleransi Sekolah)",
+        "tanggal": "2022 (Periode Laporan Tahunan 2022)",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Dalam Laporan Tahunan Indika Foundation 2022 (hal. 23 & daftar logo Grantees hal. 28 / PDF p. 26 & p. 31), penerima hibah asal Medan yang tercantum resmi adalah Yayasan Perguruan Sultan Iskandar Muda (YPSIM), bukan YCIST. YCIST baru tercatat bermitra langsung dengan Indika Foundation pada IFIG 2024 (Harmony Cards).",
+        "bukti": [
+          "Informasi/antigravity/pdf_documents/backend_indikafoundation_org_Annual_Report_IF_2022.pdf (PDF hal. 26 & 31)",
+          "https://backend.indikafoundation.org/uploads/MASTER_FILE_Annual_Report_IF_2022_Single_Pages_1_5355a03d0a.pdf"
+        ]
+      },
+      {
+        "id": "C-02",
+        "entitas_pelaksana_tercatat": "YPSIM / Universitas Satya Terra Bhinneka & Kemendikbudristek RI (Mendikbudristek Nadiem Makarim)",
+        "kegiatan": "Penerbitan SK Pendirian (No. 601/E/O/2022) & Peletakan Batu Pertama (Groundbreaking) Universitas Satya Terra Bhinneka",
+        "tanggal": "2022-08-16 & 2022-08-25",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Peletakan batu pertama oleh dr. Sofyan Tan (Ketua Dewan Pembina YPSIM) dan Mendikbudristek Nadiem Anwar Makarim di Jl. Sunggal, Medan. Pemberitaan media dan postingan IG (@pamasdr.sofyantan ChriByYgzEV) hanya menyebut YPSIM dan ST Bhinneka tanpa menyebut YCIST.",
+        "bukti": [
+          "https://www.suaratani.com/2022/08/cegah-anak-tidak-mampu-tak-bisa-kuliah.html",
+          "https://www.instagram.com/p/ChriByYgzEV/",
+          "Informasi/antigravity/facebook/2026-12-07_facebook_recheck.json (SK No. 601/E/O/2022 tgl 16 Agustus 2022)"
+        ]
+      },
+      {
+        "id": "C-03",
+        "entitas_pelaksana_tercatat": "dr. Sofyan Tan (Anggota MPR/DPR RI) & Universitas Katolik Santo Thomas Medan",
+        "kegiatan": "Sosialisasi Empat Pilar Berbangsa dan Bernegara kepada 130 Mahasiswa Penerima KIP Kuliah & Orang Tua di Unika Santo Thomas",
+        "tanggal": "2022-04-11 (publikasi LensaMedan 2022-04-12)",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Dilaksanakan dalam kapasitas konstitusional Anggota MPR/DPR RI dan Rumah Aspirasi beasiswa KIP Kuliah bersama pimpinan Yayasan/Rektorat Unika Santo Thomas. Tidak menyebut YCIST.",
+        "bukti": [
+          "https://www.ust.ac.id/dr-sofyan-tan-adakan-sosialisasi-4-pilar-berbangsa-dan-bernegara-di-unika-medan",
+          "https://www.lensamedan.co.id/2022/04/sofyan-tan-kembali-ingatkan-pentingnya.html"
+        ]
+      },
+      {
+        "id": "C-04",
+        "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Lions Club Medan Lestari (@lcmlestari)",
+        "kegiatan": "Bakti Sosial Pemeriksaan Mata & Pembagian Kacamata Gratis bagi 444 Siswa Anak Asuh SD–SMK YPSIM",
+        "tanggal": "2022-09-29 s.d. 2022-09-30 & 2022-10-13 (diposting 2022-10-01)",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Kolaborasi sosial murni di bawah unit Program Anak Asuh Yayasan Perguruan Sultan Iskandar Muda (YPSIM) dan Lions Club Medan Lestari; tidak melibatkan atau menandai YCIST.",
+        "bukti": [
+          "https://www.instagram.com/p/CjI4fO4p1v1/"
+        ]
+      },
+      {
+        "id": "C-05",
+        "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Komunitas ARMY Medan (BTS)",
+        "kegiatan": "Donasi 'J-Hope & Suga Birthday's Charity for Orphans' untuk 25 Siswa Yatim/Piatu Program Anak Asuh YPSIM",
+        "tanggal": "2022-03-12 (diposting 2022-03-14)",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Kegiatan filantropi komunitas di Sekolah Sultan Iskandar Muda tanpa penyebutan YCIST.",
+        "bukti": [
+          "https://www.instagram.com/p/CbFOKA1JIqx/"
+        ]
+      },
+      {
+        "id": "C-06",
+        "entitas_pelaksana_tercatat": "Program Anak Asuh YPSIM (@anakasuhsultaniskandarmuda) & Pembicara Individu / Alumni (Arya Sakramen Barus BPK RI, M. Aditya Kurnia, Rudi Slamat) + Mitra Tanoto Foundation",
+        "kegiatan": "Rangkaian Talkshow TALENT, Seminar Beasiswa ('Beasiswa, Karya Anak Muda Secara Nyata'), & Pelatihan Kepala Sekolah/Alumni bersama Tanoto Foundation",
+        "tanggal": "2022-07-01, 2022-08-10, 2022-09-04, 2022-10-04",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Kegiatan internal pembinaan siswa Anak Asuh YPSIM beserta alumni/pembicara tamu individu dan kegiatan guru mitra Tanoto Foundation (CfdEnmaJ9GQ). Tidak mencantumkan YCIST.",
+        "bukti": [
+          "https://www.instagram.com/p/CfdEnmaJ9GQ/",
+          "https://www.instagram.com/p/ChEfm4VO_NW/",
+          "https://www.instagram.com/p/CiEZCtBJPiT/",
+          "https://www.instagram.com/p/CjSuSN3pP2b/"
+        ]
+      },
+      {
+        "id": "C-07",
+        "entitas_pelaksana_tercatat": "@goms_7barani89 (menandai @cahaya.inspirasi.sofyantan) — Konten Promosi SMA Swasta Sultan Iskandar Muda (@sma.sim_)",
+        "kegiatan": "Reels Testimoni Alumni & Promosi PPDB SMA Sultan Iskandar Muda (Satu-satunya Postingan Tagged 2022 di IG YCIST)",
+        "tanggal": "2022-03-08",
+        "pencantuman_ycist": true,
+        "catatan_borderline": "Satu-satunya unggahan tahun 2022 pada tab /tagged/ IG @cahaya.inspirasi.sofyantan yang terverifikasi langsung di browser (2022-03-08T04:24:55Z). Namun kontennya adalah promosi PPDB internal SMA YPSIM yang diunggah akun pribadi dan sekadar menandai akun YCIST, bukan kolaborasi mitra eksternal.",
+        "bukti": [
+          "https://www.instagram.com/p/Ca1E34kB2KG/"
+        ]
+      },
+      {
+        "id": "C-08",
+        "entitas_pelaksana_tercatat": "PAMAS / Rumah Aspirasi dr. Sofyan Tan (Unika, Universitas Quality, STMIK TIME/Multismart, Politeknik MBP) & BISA Fest",
+        "kegiatan": "Pembentukan Pengurus PAMAS, Penyambutan KIP Kuliah Aspirasi 2022, Pameran Foto Milenial 'BISA Fest' di Plaza Medan Fair, & Baksos HUT ke-63 dr. Sofyan Tan",
+        "tanggal": "2022-08 s.d. 2022-12 (BISA Fest 5–8 Nov 2022; Temu Ramah KIP 30 Nov 2022)",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Biro mahasiswa penerima KIP Kuliah Rumah Aspirasi dr. Sofyan Tan (33 postingan @pamasdr.sofyantan, 2 @drsofyantan, 1 @bempoliteknikmbp, 2 @ariekurniawan_9). Entitas PAMAS berbeda dengan YCIST dan dalam aturan proyek tidak disamakan otomatis sebagai mitra eksternal YCIST tanpa bukti kolaborasi program YCIST.",
+        "bukti": [
+          "https://www.instagram.com/p/CkDIVL6giif/",
+          "https://www.instagram.com/p/CksHblFhpQV/",
+          "https://www.instagram.com/p/ClkYD3OBKBB/",
+          "https://www.instagram.com/p/CjUKSaiPaW7/"
+        ]
+      },
+      {
+        "id": "C-09",
+        "entitas_pelaksana_tercatat": "BSKAP Kemendikbudristek & Yayasan Perguruan Sultan Iskandar Muda (YPSIM) + Penerbit Buku Kompas",
+        "kegiatan": "Kunjungan Studi Profil Pelajar Pancasila BSKAP ke YPSIM (18 Jan 2022), Peluncuran Buku Biografi 'Sofyan Tan: Dokter Penakluk Badai' (Sep 2022), & Video YouTube YPSIM #GEBYARSICITA2022 (16 Mei 2022)",
+        "tanggal": "2022-01-18, 2022-05-16, Sep 2022",
+        "pencantuman_ycist": false,
+        "catatan_borderline": "Tercatat dalam pencarian web (kalderanews.com, kompas.id) dan kanal YouTube resmi YPSIM (OqbCZUl6fl4); sepenuhnya menyangkut YPSIM dan profil pribadi dr. Sofyan Tan tanpa menyebut YCIST.",
+        "bukti": [
+          "https://www.youtube.com/watch?v=OqbCZUl6fl4"
+        ]
+      }
+    ]
+  }
+}

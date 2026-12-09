@@ -1,0 +1,216 @@
+{
+  "project": "Yayasan Cahaya Inspirasi Sofyan Tan (YCIST) Partner & Collaboration Intelligence",
+  "overall_status": "COMPLETED",
+  "created_at": "2026-12-07T20:49:04+07:00",
+  "updated_at": "2026-12-09T08:44:37+07:00",
+  "waiting_for_login": null,
+  "tool_inventory": {
+    "python_executable": "D:\\Documents\\YCIST\\BIG PROJECT FROM US FOR US\\.venv\\Scripts\\python.exe",
+    "python_version": "3.11.6",
+    "packages": [
+      "playwright",
+      "beautifulsoup4",
+      "lxml",
+      "httpx",
+      "trafilatura",
+      "pdfplumber",
+      "pypdf",
+      "pymupdf",
+      "pandas",
+      "rapidfuzz",
+      "pillow",
+      "ddgs",
+      "yt-dlp",
+      "openpyxl"
+    ],
+    "node_available": true,
+    "tesseract_available": false,
+    "persistent_browser_profile": "D:\\Documents\\YCIST\\BIG PROJECT FROM US FOR US\\.browser_profile",
+    "vision_capability": "Native Multimodal Vision (read_file) + PyMuPDF page rendering",
+    "web_search_capability": "Agent built-in search_web + programmatic ddgs"
+  },
+  "gemini_website_status": {
+    "status": "INTEGRATED",
+    "tables_files": [
+      "gemini_log_kerja_sama.csv",
+      "gemini_profil_mitra.csv"
+    ],
+    "raw_files": [
+      "Pemetaan Mitra dan Kolaborasi YCIST.md"
+    ],
+    "rows_loaded": 62,
+    "single_coverage_media_extracted": 7
+  },
+  "stages": {
+    "stage_1": {
+      "name": "Persiapan Lingkungan & Audit Awal",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T20:49:04+07:00",
+      "updated_at": "2026-12-07T20:49:04+07:00",
+      "completed_at": "2026-12-07T20:49:04+07:00",
+      "outputs": [
+        "Informasi/master_data/pipeline_state.json"
+      ],
+      "metrics": {
+        "gemini_website_files": 0,
+        "node_available": true,
+        "tesseract_available": false
+      },
+      "notes": "Stage 1 verified. gemini_website status: EMPTY_AT_START."
+    },
+    "stage_2": {
+      "name": "Penjelajahan Internet Mendalam & Ekstraksi Dokumen PDF",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T20:49:49+07:00",
+      "updated_at": "2026-12-07T22:49:43+07:00",
+      "completed_at": "2026-12-07T22:49:43+07:00",
+      "outputs": [
+        "Informasi/antigravity/web_scrape/2026-12-07_web_discovery.json",
+        "Informasi/antigravity/web_scrape/web_discovery_stats.json",
+        "Informasi/antigravity/pdf_documents/2026-12-07_pdf_extracted.json",
+        "Informasi/antigravity/web_scrape/2026-12-07_youtube_linkedin.json"
+      ],
+      "metrics": {
+        "web_urls_crawled": 320,
+        "web_relevant_articles": 120,
+        "web_failed_or_blocked": 92,
+        "discovered_pdf_links": 2,
+        "discovered_social_links": 55,
+        "pdfs_downloaded": 2,
+        "pdfs_relevant": 2,
+        "pdf_evidence_hits": 6,
+        "youtube_videos": 4,
+        "linkedin_companies": 1,
+        "linkedin_posts": 0
+      },
+      "notes": "Stage 2 (Web Discovery + batch5 resume, PDF Extraction, YouTube & LinkedIn) COMPLETED."
+    },
+    "stage_3": {
+      "name": "Penjelajahan Media Sosial Mendalam & Analisis Poster",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T21:17:49+07:00",
+      "updated_at": "2026-12-07T22:50:01+07:00",
+      "completed_at": "2026-12-07T22:50:01+07:00",
+      "outputs": [
+        "Informasi/antigravity/instagram/2026-12-07_instagram_full.json",
+        "Informasi/antigravity/facebook/2026-12-07_facebook_full.json",
+        "Informasi/antigravity/assets_poster/2026-12-07_poster_extracted.json"
+      ],
+      "metrics": {
+        "ig_posts_extracted": 11565,
+        "ig_relevant_posts": 1411,
+        "ig_collab_posts": 94,
+        "ig_tagged_posts": 96,
+        "ig_posters_downloaded": 968,
+        "fb_timeline_posts": 0,
+        "fb_events": 0,
+        "fb_public_search_posts": 0,
+        "unique_posters_analyzed": 245,
+        "poster_partner_detections": 501
+      },
+      "notes": "Stage 3 (Instagram, Facebook, and Multimodal Poster Vision Intelligence) COMPLETED."
+    },
+    "stage_4": {
+      "name": "Penggalian Profil Mendalam Setiap Mitra",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T23:01:42+07:00",
+      "updated_at": "2026-12-07T23:11:18+07:00",
+      "completed_at": "2026-12-07T23:11:18+07:00",
+      "outputs": [
+        "Informasi/antigravity/web_scrape/2026-12-07_partner_profiles.json"
+      ],
+      "metrics": {
+        "partner_profiles_crawled": 28
+      },
+      "notes": "Stage 4 completed: 28 partner profiles gathered."
+    },
+    "stage_5": {
+      "name": "Penggabungan, Deduplikasi, & Normalisasi",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T23:12:12+07:00",
+      "updated_at": "2026-12-07T23:12:12+07:00",
+      "completed_at": "2026-12-07T23:12:12+07:00",
+      "outputs": [
+        "Informasi/master_data/profil_mitra.csv",
+        "Informasi/master_data/log_kerja_sama.csv",
+        "Informasi/master_data/master_ycist.json",
+        "Informasi/master_data/missing_fields_audit.json",
+        "Informasi/master_data/ambiguous_entity_review.json"
+      ],
+      "metrics": {
+        "total_partners": 28,
+        "total_collaborations": 53,
+        "partners_with_missing_fields": 27,
+        "ambiguous_pairs": 2
+      },
+      "notes": "stage_5 merge completed & validated (28 partners, 53 collaborations)."
+    },
+    "stage_6": {
+      "name": "Siklus Audit & Recheck Otonomus 6 Lapis",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T23:23:17+07:00",
+      "updated_at": "2026-12-09T08:44:36+07:00",
+      "completed_at": "2026-12-09T08:44:36+07:00",
+      "outputs": [
+        "Informasi/master_data/profil_mitra.csv",
+        "Informasi/master_data/log_kerja_sama.csv",
+        "Informasi/master_data/master_ycist.json",
+        "Informasi/master_data/missing_fields_audit.json",
+        "Informasi/master_data/ambiguous_entity_review.json"
+      ],
+      "metrics": {
+        "total_partners": 46,
+        "total_collaborations": 82,
+        "partners_with_missing_fields": 24,
+        "ambiguous_pairs": 2,
+        "tier_counts": {
+          "Tier 1": 28,
+          "Tier 2": 3,
+          "Tier 3": 10,
+          "Tier 4A": 5
+        },
+        "tier_log_counts": {
+          "Tier 1": 54,
+          "Tier 4A": 7,
+          "Tier 3": 18,
+          "Tier 2": 3
+        },
+        "single_coverage_media": 7
+      },
+      "notes": "stage_6 integrated merge completed & verified (46 partners across Tiers 1-4A, 82 logs, 0 privacy leaks)."
+    },
+    "stage_7": {
+      "name": "Analisis Akhir & Penyusunan Laporan Komprehensif",
+      "status": "COMPLETED",
+      "started_at": "2026-12-07T23:24:12+07:00",
+      "updated_at": "2026-12-09T08:44:37+07:00",
+      "completed_at": "2026-12-09T08:44:37+07:00",
+      "outputs": [
+        "Informasi/master_data/laporan_akhir/LAPORAN_KOMPREHENSIF_MITRA_YCIST.md",
+        "Informasi/master_data/laporan_akhir/analisis_statistik_dan_nilai.json",
+        "Informasi/master_data/laporan_akhir/AUDIT_LOG.md"
+      ],
+      "metrics": {
+        "total_partners": 46,
+        "total_collaborations": 82,
+        "partners_missing_deskripsi": 0,
+        "partners_missing_visi_misi": 7,
+        "partners_missing_motto": 33,
+        "partners_missing_nilai": 5,
+        "partners_missing_awal_kerja_sama": 0,
+        "partners_verified_complete": 39,
+        "tier_1_partners": 28,
+        "tier_1_collaborations": 54,
+        "tier_1_to_3_partners": 41,
+        "tier_1_to_3_collaborations": 75,
+        "single_coverage_media_count": 7,
+        "total_evidence_link_instances": 628,
+        "unique_evidence_urls": 278,
+        "total_evidence_files": 581,
+        "collabs_with_visual_files": 81,
+        "visual_coverage_pct": 98.8
+      },
+      "notes": "Stage 7 completed with 3-scope Tier 1-4A analytics, privacy sanitization audit, and separate single-media appendix."
+    }
+  }
+}

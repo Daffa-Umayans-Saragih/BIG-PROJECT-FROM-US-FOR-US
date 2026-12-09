@@ -1,0 +1,4535 @@
+{
+  "generated_at": "2026-12-09T08:44:37+07:00",
+  "summary": {
+    "total_unique_partners": 46,
+    "total_collaborations": 82,
+    "single_coverage_media_separate": 7,
+    "verified_time_span": {
+      "earliest": "2020-10-24",
+      "latest": "2026-10-22"
+    },
+    "gemini_website_status": {
+      "status": "INTEGRATED",
+      "tables_files": [
+        "gemini_log_kerja_sama.csv",
+        "gemini_profil_mitra.csv"
+      ],
+      "raw_files": [
+        "Pemetaan Mitra dan Kolaborasi YCIST.md"
+      ],
+      "rows_loaded": 62,
+      "single_coverage_media_extracted": 7
+    },
+    "privacy_sanitization_audit": {
+      "unique_private_urls_sanitized_count": 10,
+      "total_private_url_occurrences_replaced": 29,
+      "homonym_citations_dropped_count": 2,
+      "pii_names_redacted_count": 3,
+      "md_base64_lines_skipped": 2,
+      "md_escapes_cleaned": 632,
+      "sanitization_status": "CLEAN_ZERO_PRIVATE_LINKS"
+    },
+    "total_evidence_link_instances": 628,
+    "unique_evidence_urls": 278,
+    "total_evidence_files": 581,
+    "visual_coverage_pct": 98.8
+  },
+  "evidence_enrichment_summary": {
+    "before_enrichment": {
+      "total_evidence_link_instances": 212,
+      "collabs_with_links": 81,
+      "bundled_visual_files": 0,
+      "collabs_with_visual_files": 0,
+      "visual_coverage_pct": 0.0,
+      "evidence_strength_counts": {
+        "STRONG_MULTI_SOURCE": 31,
+        "MODERATE_DUAL_SOURCE": 7,
+        "THIN_SINGLE_SOURCE": 8
+      }
+    },
+    "total_collabs": 82,
+    "total_evidence_link_instances": 628,
+    "unique_evidence_urls": 278,
+    "links_by_platform": {
+      "Instagram": 401,
+      "Portal Berita": 149,
+      "Website Resmi": 42,
+      "YouTube": 19,
+      "Blog/Komunitas": 9,
+      "Dokumen PDF": 7,
+      "Facebook": 1
+    },
+    "total_evidence_files": 581,
+    "files_by_type": {
+      "Foto Dokumentasi": 304,
+      "Poster/Flyer": 193,
+      "Screenshot Berita": 31,
+      "Screenshot Video/Web": 30,
+      "Halaman PDF": 16,
+      "Screenshot Sosmed": 7
+    },
+    "collabs_with_links": 81,
+    "collabs_with_visual_files": 81,
+    "visual_coverage_pct": 98.8,
+    "collabs_zero_files": [
+      "CLB-056"
+    ],
+    "evidence_strength_counts": {
+      "STRONG_MULTI_SOURCE": 37,
+      "MODERATE_DUAL_SOURCE": 2,
+      "THIN_SINGLE_SOURCE": 7
+    },
+    "upgraded_partners": [
+      {
+        "partner_id": "MTR-005",
+        "nama_mitra": "King's College London ASEAN Society",
+        "tier_relasi": "Tier 1",
+        "from_level": "THIN_SINGLE_SOURCE",
+        "to_level": "MODERATE_DUAL_SOURCE",
+        "rationale": "Pos resmi akun mitra @kclseasoc (CJdtSWPgZyS) mempublikasikan Episode 6 Sea of Change bersama @nusantaraif (CKsxpj0MhU8) & situs nusantaraif.com."
+      },
+      {
+        "partner_id": "MTR-029",
+        "nama_mitra": "Universitas Sumatera Utara",
+        "tier_relasi": "Tier 2",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Divalidasi lintas 3+ sumber independen (GreenBerita, YPSIM.com Sofyan Tan Scholarship, Luarkampus, YouTube, & Instagram resmi)."
+      },
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Divalidasi lintas 5 kanal berita/akademik independen (RMOLSUMUT, iNewsMedan, LensaMedan, Instagram YCIST, & profil SINTA/UNIMED)."
+      },
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Dikonfirmasi serentak oleh 5+ portal berita daring independen (Analisadaily, Gesuri, RMOLSUMUT, ProSumut, SumutCyber, LensaMedan) pada liputan Basket 3x3 GEMAR."
+      },
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Dikonfirmasi serentak oleh 5+ portal berita daring independen (Gesuri, Analisadaily, ProSumut, SumutCyber, LensaMedan) serta situs resmi sekolah."
+      },
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Dikonfirmasi serentak oleh 6 portal berita daring independen (Analisadaily, Gesuri, ProSumut, SumutCyber, LensaMedan, SeputarSumut) pada ajang Basket 3x3."
+      },
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "from_level": "MODERATE_DUAL_SOURCE",
+        "to_level": "STRONG_MULTI_SOURCE",
+        "rationale": "Dikonfirmasi serentak oleh 5+ portal berita daring independen (Analisadaily, Gesuri, ProSumut, SumutCyber, LensaMedan) pada ajang Basket 3x3."
+      }
+    ]
+  },
+  "tiered_scopes": {
+    "scope_a_tier1_ycist_core": {
+      "total_partners": 28,
+      "total_collaborations": 54,
+      "partners_by_tier": {
+        "Tier 1": 28
+      },
+      "collaborations_by_tier": {
+        "Tier 1": 54
+      },
+      "partners_by_category": {
+        "Pemerintah": 3,
+        "Komunitas Pemuda": 2,
+        "Pemerintah / Legislatif": 2,
+        "Sekolah / Mitra Pelaksana Aksi Nyata": 2,
+        "Korporasi / Organisasi Kesehatan": 1,
+        "Yayasan Pendidikan": 1,
+        "Organisasi Mahasiswa Internasional": 1,
+        "Komunitas Riset & Diaspora": 1,
+        "NGO Pendidikan & Toleransi": 1,
+        "Asosiasi Profesional & Pelajar": 1,
+        "Universitas": 1,
+        "Yayasan / NGO / Donor": 1,
+        "Platform Sosial / Teknologi": 1,
+        "NGO Perdamaian": 1,
+        "Yayasan / Sponsor Filantropi": 1,
+        "Pusat Riset Universitas": 1,
+        "Unit / Lab Universitas": 1,
+        "Jaringan Riset Internasional": 1,
+        "Unit Layanan Psikologi Kampus": 1,
+        "NGO Pendidikan Kewarganegaraan": 1,
+        "Pemerintah Daerah": 1,
+        "Pemerintah Daerah / Lembaga Budaya": 1,
+        "Organisasi Olahraga": 1
+      },
+      "partners_by_evidence_strength": {
+        "STRONG_MULTI_SOURCE": 21,
+        "MODERATE_DUAL_SOURCE": 1,
+        "THIN_SINGLE_SOURCE": 6
+      },
+      "partners_by_last_year": {
+        "2026": 16,
+        "2025": 1,
+        "2024": 4,
+        "2023": 1,
+        "2021": 5,
+        "2020": 1
+      },
+      "partners_by_activity_status": {
+        "Historis / Awal (2020–2022)": 6,
+        "Aktif Terkini (2025–2026)": 17,
+        "Periode Menengah (2023–2024)": 5
+      },
+      "collaborations_by_year": {
+        "2020": 4,
+        "2021": 7,
+        "2023": 8,
+        "2024": 12,
+        "2025": 4,
+        "2026": 19
+      },
+      "verified_time_span": {
+        "earliest": "2020-10-24",
+        "latest": "2026-10-22"
+      },
+      "top_partners": [
+        {
+          "partner_id": "MTR-004",
+          "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+          "kategori": "Yayasan Pendidikan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-02-06",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 9
+        },
+        {
+          "partner_id": "MTR-009",
+          "nama_mitra": "Universitas Satya Terra Bhinneka",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-08-09",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 6
+        },
+        {
+          "partner_id": "MTR-013",
+          "nama_mitra": "Indika Foundation",
+          "kategori": "Yayasan / NGO / Donor",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-03",
+          "kolaborasi_terakhir": "2026-02-05",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 4
+        },
+        {
+          "partner_id": "MTR-003",
+          "nama_mitra": "Komisi X DPR RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-011",
+          "nama_mitra": "Duta Muda Indonesia",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-10-28",
+          "kolaborasi_terakhir": "2025-09-13",
+          "tahun_terakhir": 2025,
+          "rentang_kolaborasi": "2023–2025",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-001",
+          "nama_mitra": "MIMPI Movement",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-10-24",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2020–2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-008",
+          "nama_mitra": "INKI Association",
+          "kategori": "Asosiasi Profesional & Pelajar",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-04-10",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-010",
+          "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-26",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-017",
+          "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-11-02",
+          "kolaborasi_terakhir": "2024-11-18",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-018",
+          "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+          "kategori": "Pusat Riset Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-04-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-022",
+          "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+          "kategori": "Unit Layanan Psikologi Kampus",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-10-03",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-002",
+          "nama_mitra": "Aequum Health Ltd",
+          "kategori": "Korporasi / Organisasi Kesehatan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2020-11-23",
+          "tahun_terakhir": 2020,
+          "rentang_kolaborasi": "2020",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-005",
+          "nama_mitra": "King's College London ASEAN Society",
+          "kategori": "Organisasi Mahasiswa Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-006",
+          "nama_mitra": "Nusantara Innovation Forum",
+          "kategori": "Komunitas Riset & Diaspora",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-007",
+          "nama_mitra": "SabangMerauke",
+          "kategori": "NGO Pendidikan & Toleransi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-012",
+          "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-12-15",
+          "kolaborasi_terakhir": "2023-12-15",
+          "tahun_terakhir": 2023,
+          "rentang_kolaborasi": "2023",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-014",
+          "nama_mitra": "Campaign.com",
+          "kategori": "Platform Sosial / Teknologi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-015",
+          "nama_mitra": "PeaceGeneration Indonesia",
+          "kategori": "NGO Perdamaian",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-016",
+          "nama_mitra": "Yayasan Dunia Lebih Baik",
+          "kategori": "Yayasan / Sponsor Filantropi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-019",
+          "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+          "kategori": "Unit / Lab Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-020",
+          "nama_mitra": "Climate-U",
+          "kategori": "Jaringan Riset Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-021",
+          "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-023",
+          "nama_mitra": "Beneran Indonesia",
+          "kategori": "NGO Pendidikan Kewarganegaraan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-024",
+          "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+          "kategori": "Pemerintah Daerah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-025",
+          "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+          "kategori": "Pemerintah Daerah / Lembaga Budaya",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-026",
+          "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+          "kategori": "Organisasi Olahraga",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-027",
+          "nama_mitra": "SMP IT Khairul Imam Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-17",
+          "kolaborasi_terakhir": "2026-10-17",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-028",
+          "nama_mitra": "SMA Muhammadiyah 02 Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-22",
+          "kolaborasi_terakhir": "2026-10-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        }
+      ],
+      "ustb_parent_grouped_partners": 25
+    },
+    "scope_b_tier1_to_3_ycist_reach": {
+      "total_partners": 41,
+      "total_collaborations": 75,
+      "partners_by_tier": {
+        "Tier 1": 28,
+        "Tier 2": 3,
+        "Tier 3": 10
+      },
+      "collaborations_by_tier": {
+        "Tier 1": 54,
+        "Tier 3": 18,
+        "Tier 2": 3
+      },
+      "partners_by_category": {
+        "Media": 5,
+        "Sekolah": 5,
+        "Universitas": 4,
+        "Pemerintah": 3,
+        "Komunitas Pemuda": 2,
+        "Pemerintah / Legislatif": 2,
+        "Sekolah / Mitra Pelaksana Aksi Nyata": 2,
+        "Korporasi / Organisasi Kesehatan": 1,
+        "Yayasan Pendidikan": 1,
+        "Organisasi Mahasiswa Internasional": 1,
+        "Komunitas Riset & Diaspora": 1,
+        "NGO Pendidikan & Toleransi": 1,
+        "Asosiasi Profesional & Pelajar": 1,
+        "Yayasan / NGO / Donor": 1,
+        "Platform Sosial / Teknologi": 1,
+        "NGO Perdamaian": 1,
+        "Yayasan / Sponsor Filantropi": 1,
+        "Pusat Riset Universitas": 1,
+        "Unit / Lab Universitas": 1,
+        "Jaringan Riset Internasional": 1,
+        "Unit Layanan Psikologi Kampus": 1,
+        "NGO Pendidikan Kewarganegaraan": 1,
+        "Pemerintah Daerah": 1,
+        "Pemerintah Daerah / Lembaga Budaya": 1,
+        "Organisasi Olahraga": 1
+      },
+      "partners_by_evidence_strength": {
+        "STRONG_MULTI_SOURCE": 33,
+        "MODERATE_DUAL_SOURCE": 2,
+        "THIN_SINGLE_SOURCE": 6
+      },
+      "partners_by_last_year": {
+        "2026": 24,
+        "2025": 2,
+        "2024": 7,
+        "2023": 2,
+        "2021": 5,
+        "2020": 1
+      },
+      "partners_by_activity_status": {
+        "Historis / Awal (2020–2022)": 6,
+        "Aktif Terkini (2025–2026)": 26,
+        "Periode Menengah (2023–2024)": 9
+      },
+      "collaborations_by_year": {
+        "2020": 4,
+        "2021": 7,
+        "2023": 11,
+        "2024": 21,
+        "2025": 5,
+        "2026": 27
+      },
+      "verified_time_span": {
+        "earliest": "2020-10-24",
+        "latest": "2026-10-22"
+      },
+      "top_partners": [
+        {
+          "partner_id": "MTR-004",
+          "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+          "kategori": "Yayasan Pendidikan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-02-06",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 9
+        },
+        {
+          "partner_id": "MTR-009",
+          "nama_mitra": "Universitas Satya Terra Bhinneka",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-08-09",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 6
+        },
+        {
+          "partner_id": "MTR-013",
+          "nama_mitra": "Indika Foundation",
+          "kategori": "Yayasan / NGO / Donor",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-03",
+          "kolaborasi_terakhir": "2026-02-05",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 4
+        },
+        {
+          "partner_id": "MTR-003",
+          "nama_mitra": "Komisi X DPR RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-032",
+          "nama_mitra": "Analisadaily.com",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-16",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-033",
+          "nama_mitra": "RMOLSUMUT.ID",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-16",
+          "kolaborasi_terakhir": "2024-11-02",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2023–2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-011",
+          "nama_mitra": "Duta Muda Indonesia",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-10-28",
+          "kolaborasi_terakhir": "2025-09-13",
+          "tahun_terakhir": 2025,
+          "rentang_kolaborasi": "2023–2025",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-035",
+          "nama_mitra": "LensaMedan",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-001",
+          "nama_mitra": "MIMPI Movement",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-10-24",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2020–2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-008",
+          "nama_mitra": "INKI Association",
+          "kategori": "Asosiasi Profesional & Pelajar",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-04-10",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-010",
+          "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-26",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-034",
+          "nama_mitra": "iNewsMedan.id",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2024-11-02",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-036",
+          "nama_mitra": "Kitakini News",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-11-02",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-017",
+          "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-11-02",
+          "kolaborasi_terakhir": "2024-11-18",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-018",
+          "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+          "kategori": "Pusat Riset Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-04-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-022",
+          "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+          "kategori": "Unit Layanan Psikologi Kampus",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-10-03",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-002",
+          "nama_mitra": "Aequum Health Ltd",
+          "kategori": "Korporasi / Organisasi Kesehatan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2020-11-23",
+          "tahun_terakhir": 2020,
+          "rentang_kolaborasi": "2020",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-005",
+          "nama_mitra": "King's College London ASEAN Society",
+          "kategori": "Organisasi Mahasiswa Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-006",
+          "nama_mitra": "Nusantara Innovation Forum",
+          "kategori": "Komunitas Riset & Diaspora",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-007",
+          "nama_mitra": "SabangMerauke",
+          "kategori": "NGO Pendidikan & Toleransi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-012",
+          "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-12-15",
+          "kolaborasi_terakhir": "2023-12-15",
+          "tahun_terakhir": 2023,
+          "rentang_kolaborasi": "2023",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-029",
+          "nama_mitra": "Universitas Sumatera Utara",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023",
+          "kolaborasi_terakhir": "2023",
+          "tahun_terakhir": 2023,
+          "rentang_kolaborasi": "2023",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-030",
+          "nama_mitra": "Universitas Negeri Medan",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2024-05-25",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-014",
+          "nama_mitra": "Campaign.com",
+          "kategori": "Platform Sosial / Teknologi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-015",
+          "nama_mitra": "PeaceGeneration Indonesia",
+          "kategori": "NGO Perdamaian",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-016",
+          "nama_mitra": "Yayasan Dunia Lebih Baik",
+          "kategori": "Yayasan / Sponsor Filantropi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-031",
+          "nama_mitra": "Universitas Methodist Indonesia",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2025",
+          "kolaborasi_terakhir": "2025",
+          "tahun_terakhir": 2025,
+          "rentang_kolaborasi": "2025",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-019",
+          "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+          "kategori": "Unit / Lab Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-020",
+          "nama_mitra": "Climate-U",
+          "kategori": "Jaringan Riset Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-021",
+          "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-023",
+          "nama_mitra": "Beneran Indonesia",
+          "kategori": "NGO Pendidikan Kewarganegaraan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-024",
+          "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+          "kategori": "Pemerintah Daerah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-025",
+          "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+          "kategori": "Pemerintah Daerah / Lembaga Budaya",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-037",
+          "nama_mitra": "Kingston School Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-026",
+          "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+          "kategori": "Organisasi Olahraga",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-038",
+          "nama_mitra": "PrimeOne School Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-039",
+          "nama_mitra": "SMA Negeri 1 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-040",
+          "nama_mitra": "SMA Negeri 13 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-041",
+          "nama_mitra": "SMA Negeri 8 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-027",
+          "nama_mitra": "SMP IT Khairul Imam Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-17",
+          "kolaborasi_terakhir": "2026-10-17",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-028",
+          "nama_mitra": "SMA Muhammadiyah 02 Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-22",
+          "kolaborasi_terakhir": "2026-10-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        }
+      ],
+      "single_coverage_media_separate": 7
+    },
+    "scope_c_tier1_to_4a_full_ecosystem": {
+      "total_partners": 46,
+      "total_collaborations": 82,
+      "partners_by_tier": {
+        "Tier 1": 28,
+        "Tier 2": 3,
+        "Tier 3": 10,
+        "Tier 4A": 5
+      },
+      "collaborations_by_tier": {
+        "Tier 1": 54,
+        "Tier 4A": 7,
+        "Tier 3": 18,
+        "Tier 2": 3
+      },
+      "partners_by_category": {
+        "Media": 5,
+        "Sekolah": 5,
+        "Universitas": 4,
+        "Pemerintah": 4,
+        "Komunitas Pemuda": 2,
+        "Pemerintah / Legislatif": 2,
+        "Yayasan / NGO / Donor": 2,
+        "Sekolah / Mitra Pelaksana Aksi Nyata": 2,
+        "Korporasi / Organisasi Kesehatan": 1,
+        "Yayasan Pendidikan": 1,
+        "Organisasi Mahasiswa Internasional": 1,
+        "Komunitas Riset & Diaspora": 1,
+        "NGO Pendidikan & Toleransi": 1,
+        "Asosiasi Profesional & Pelajar": 1,
+        "Platform Sosial / Teknologi": 1,
+        "NGO Perdamaian": 1,
+        "Yayasan / Sponsor Filantropi": 1,
+        "Pusat Riset Universitas": 1,
+        "Unit / Lab Universitas": 1,
+        "Jaringan Riset Internasional": 1,
+        "Unit Layanan Psikologi Kampus": 1,
+        "NGO Pendidikan Kewarganegaraan": 1,
+        "Pemerintah Daerah": 1,
+        "Pemerintah Daerah / Lembaga Budaya": 1,
+        "Organisasi Olahraga": 1,
+        "Komunitas Sosial": 1,
+        "Media & Penerbitan": 1,
+        "Organisasi Sosial / Komunitas": 1
+      },
+      "partners_by_evidence_strength": {
+        "STRONG_MULTI_SOURCE": 37,
+        "MODERATE_DUAL_SOURCE": 2,
+        "THIN_SINGLE_SOURCE": 7
+      },
+      "partners_by_last_year": {
+        "2026": 24,
+        "2025": 2,
+        "2024": 7,
+        "2023": 2,
+        "2022": 5,
+        "2021": 5,
+        "2020": 1
+      },
+      "partners_by_activity_status": {
+        "Historis / Awal (2020–2022)": 11,
+        "Aktif Terkini (2025–2026)": 26,
+        "Periode Menengah (2023–2024)": 9
+      },
+      "collaborations_by_year": {
+        "2020": 4,
+        "2021": 7,
+        "2022": 7,
+        "2023": 11,
+        "2024": 21,
+        "2025": 5,
+        "2026": 27
+      },
+      "verified_time_span": {
+        "earliest": "2020-10-24",
+        "latest": "2026-10-22"
+      },
+      "top_partners": [
+        {
+          "partner_id": "MTR-004",
+          "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+          "kategori": "Yayasan Pendidikan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-02-06",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 9
+        },
+        {
+          "partner_id": "MTR-009",
+          "nama_mitra": "Universitas Satya Terra Bhinneka",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-08-09",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 6
+        },
+        {
+          "partner_id": "MTR-013",
+          "nama_mitra": "Indika Foundation",
+          "kategori": "Yayasan / NGO / Donor",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-03",
+          "kolaborasi_terakhir": "2026-02-05",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 5
+        },
+        {
+          "partner_id": "MTR-003",
+          "nama_mitra": "Komisi X DPR RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2020–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-032",
+          "nama_mitra": "Analisadaily.com",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-16",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-033",
+          "nama_mitra": "RMOLSUMUT.ID",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-16",
+          "kolaborasi_terakhir": "2024-11-02",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2023–2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-011",
+          "nama_mitra": "Duta Muda Indonesia",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-10-28",
+          "kolaborasi_terakhir": "2025-09-13",
+          "tahun_terakhir": 2025,
+          "rentang_kolaborasi": "2023–2025",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-035",
+          "nama_mitra": "LensaMedan",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 3
+        },
+        {
+          "partner_id": "MTR-001",
+          "nama_mitra": "MIMPI Movement",
+          "kategori": "Komunitas Pemuda",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-10-24",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2020–2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-008",
+          "nama_mitra": "INKI Association",
+          "kategori": "Asosiasi Profesional & Pelajar",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-04-10",
+          "kolaborasi_terakhir": "2021-10-30",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-042",
+          "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 4A",
+          "entitas_penghubung": "YPSIM / USTB",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2022-01-18",
+          "kolaborasi_terakhir": "2022-08-16",
+          "tahun_terakhir": 2022,
+          "rentang_kolaborasi": "2022",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-010",
+          "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-09-26",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2023–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-034",
+          "nama_mitra": "iNewsMedan.id",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2024-11-02",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-036",
+          "nama_mitra": "Kitakini News",
+          "kategori": "Media",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-11-02",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2024–2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-017",
+          "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-11-02",
+          "kolaborasi_terakhir": "2024-11-18",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-018",
+          "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+          "kategori": "Pusat Riset Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-04-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-022",
+          "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+          "kategori": "Unit Layanan Psikologi Kampus",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-10-03",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 2
+        },
+        {
+          "partner_id": "MTR-002",
+          "nama_mitra": "Aequum Health Ltd",
+          "kategori": "Korporasi / Organisasi Kesehatan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2020-11-23",
+          "kolaborasi_terakhir": "2020-11-23",
+          "tahun_terakhir": 2020,
+          "rentang_kolaborasi": "2020",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-005",
+          "nama_mitra": "King's College London ASEAN Society",
+          "kategori": "Organisasi Mahasiswa Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-006",
+          "nama_mitra": "Nusantara Innovation Forum",
+          "kategori": "Komunitas Riset & Diaspora",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-007",
+          "nama_mitra": "SabangMerauke",
+          "kategori": "NGO Pendidikan & Toleransi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2021-01-31",
+          "kolaborasi_terakhir": "2021-01-31",
+          "tahun_terakhir": 2021,
+          "rentang_kolaborasi": "2021",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-043",
+          "nama_mitra": "Komunitas ARMY Medan",
+          "kategori": "Komunitas Sosial",
+          "tier_relasi": "Tier 4A",
+          "entitas_penghubung": "YPSIM",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2022-03-12",
+          "kolaborasi_terakhir": "2022-03-12",
+          "tahun_terakhir": 2022,
+          "rentang_kolaborasi": "2022",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-044",
+          "nama_mitra": "Tanoto Foundation",
+          "kategori": "Yayasan / NGO / Donor",
+          "tier_relasi": "Tier 4A",
+          "entitas_penghubung": "YPSIM",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2022-07-01",
+          "kolaborasi_terakhir": "2022-07-01",
+          "tahun_terakhir": 2022,
+          "rentang_kolaborasi": "2022",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-045",
+          "nama_mitra": "Penerbit Buku Kompas",
+          "kategori": "Media & Penerbitan",
+          "tier_relasi": "Tier 4A",
+          "entitas_penghubung": "YPSIM",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2022-09",
+          "kolaborasi_terakhir": "2022-09",
+          "tahun_terakhir": 2022,
+          "rentang_kolaborasi": "2022",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-046",
+          "nama_mitra": "Lions Club Medan Lestari",
+          "kategori": "Organisasi Sosial / Komunitas",
+          "tier_relasi": "Tier 4A",
+          "entitas_penghubung": "YPSIM",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2022-09-29",
+          "kolaborasi_terakhir": "2022-09-29",
+          "tahun_terakhir": 2022,
+          "rentang_kolaborasi": "2022",
+          "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-012",
+          "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+          "kategori": "Pemerintah / Legislatif",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023-12-15",
+          "kolaborasi_terakhir": "2023-12-15",
+          "tahun_terakhir": 2023,
+          "rentang_kolaborasi": "2023",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-029",
+          "nama_mitra": "Universitas Sumatera Utara",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2023",
+          "kolaborasi_terakhir": "2023",
+          "tahun_terakhir": 2023,
+          "rentang_kolaborasi": "2023",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-030",
+          "nama_mitra": "Universitas Negeri Medan",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-05-25",
+          "kolaborasi_terakhir": "2024-05-25",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-014",
+          "nama_mitra": "Campaign.com",
+          "kategori": "Platform Sosial / Teknologi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-015",
+          "nama_mitra": "PeaceGeneration Indonesia",
+          "kategori": "NGO Perdamaian",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-016",
+          "nama_mitra": "Yayasan Dunia Lebih Baik",
+          "kategori": "Yayasan / Sponsor Filantropi",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2024-07-29",
+          "kolaborasi_terakhir": "2024-07-29",
+          "tahun_terakhir": 2024,
+          "rentang_kolaborasi": "2024",
+          "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-031",
+          "nama_mitra": "Universitas Methodist Indonesia",
+          "kategori": "Universitas",
+          "tier_relasi": "Tier 2",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2025",
+          "kolaborasi_terakhir": "2025",
+          "tahun_terakhir": 2025,
+          "rentang_kolaborasi": "2025",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-019",
+          "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+          "kategori": "Unit / Lab Universitas",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": "Universitas Satya Terra Bhinneka",
+          "awal_kerja_sama": "2026-03-07",
+          "kolaborasi_terakhir": "2026-03-07",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-020",
+          "nama_mitra": "Climate-U",
+          "kategori": "Jaringan Riset Internasional",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-021",
+          "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+          "kategori": "Pemerintah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-05-09",
+          "kolaborasi_terakhir": "2026-05-09",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-023",
+          "nama_mitra": "Beneran Indonesia",
+          "kategori": "NGO Pendidikan Kewarganegaraan",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-024",
+          "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+          "kategori": "Pemerintah Daerah",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-025",
+          "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+          "kategori": "Pemerintah Daerah / Lembaga Budaya",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-12",
+          "kolaborasi_terakhir": "2026-09-12",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-037",
+          "nama_mitra": "Kingston School Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-026",
+          "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+          "kategori": "Organisasi Olahraga",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-038",
+          "nama_mitra": "PrimeOne School Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-039",
+          "nama_mitra": "SMA Negeri 1 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-040",
+          "nama_mitra": "SMA Negeri 13 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-041",
+          "nama_mitra": "SMA Negeri 8 Medan",
+          "kategori": "Sekolah",
+          "tier_relasi": "Tier 3",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "STRONG_MULTI_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-09-19",
+          "kolaborasi_terakhir": "2026-09-19",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-027",
+          "nama_mitra": "SMP IT Khairul Imam Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-17",
+          "kolaborasi_terakhir": "2026-10-17",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        },
+        {
+          "partner_id": "MTR-028",
+          "nama_mitra": "SMA Muhammadiyah 02 Medan",
+          "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+          "tier_relasi": "Tier 1",
+          "entitas_penghubung": "YCIST",
+          "tingkat_bukti": "THIN_SINGLE_SOURCE",
+          "parent_entity": null,
+          "awal_kerja_sama": "2026-10-22",
+          "kolaborasi_terakhir": "2026-10-22",
+          "tahun_terakhir": 2026,
+          "rentang_kolaborasi": "2026",
+          "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+          "jumlah_kolaborasi": 1
+        }
+      ]
+    }
+  },
+  "yearly_breakdown_by_tier": {
+    "2020": {
+      "Tier 1": 4,
+      "Tier 2": 0,
+      "Tier 3": 0,
+      "Tier 4A": 0,
+      "ycist_direct_total": 4,
+      "ecosystem_total": 4
+    },
+    "2021": {
+      "Tier 1": 7,
+      "Tier 2": 0,
+      "Tier 3": 0,
+      "Tier 4A": 0,
+      "ycist_direct_total": 7,
+      "ecosystem_total": 7
+    },
+    "2022": {
+      "Tier 1": 0,
+      "Tier 2": 0,
+      "Tier 3": 0,
+      "Tier 4A": 7,
+      "ycist_direct_total": 0,
+      "ecosystem_total": 7
+    },
+    "2023": {
+      "Tier 1": 8,
+      "Tier 2": 1,
+      "Tier 3": 2,
+      "Tier 4A": 0,
+      "ycist_direct_total": 11,
+      "ecosystem_total": 11
+    },
+    "2024": {
+      "Tier 1": 12,
+      "Tier 2": 1,
+      "Tier 3": 8,
+      "Tier 4A": 0,
+      "ycist_direct_total": 21,
+      "ecosystem_total": 21
+    },
+    "2025": {
+      "Tier 1": 4,
+      "Tier 2": 1,
+      "Tier 3": 0,
+      "Tier 4A": 0,
+      "ycist_direct_total": 5,
+      "ecosystem_total": 5
+    },
+    "2026": {
+      "Tier 1": 19,
+      "Tier 2": 0,
+      "Tier 3": 8,
+      "Tier 4A": 0,
+      "ycist_direct_total": 27,
+      "ecosystem_total": 27
+    }
+  },
+  "context_highlights": {
+    "hiatus_21_months": {
+      "period": "November 2021 – Juli 2023",
+      "ycist_direct_logs_in_2022": 0,
+      "tier_4a_ecosystem_logs_in_2022": 7,
+      "explanation": "Verifikasi penuh seluruh 520 unggahan feed @cahaya.inspirasi.sofyantan (uncaptured_in_feed=0) membuktikan jeda 21 bulan antara indeks 501 (2021-10-29 CVm69KdDhEB) dan indeks 500 (2023-08-09 CvtkBuuPQ4_). Sepanjang 2022, inisiatif pendidikan dan hibah dijalankan melalui entitas induk YPSIM & pendirian USTB (7 log Tier 4A)."
+    },
+    "paabs_1990_vs_ycist_2019": {
+      "ycist_founded": "2019-09-25",
+      "ypsim_paabs_founded": "1990",
+      "ypsim_foster_children_reported_sep2023": 6299,
+      "ypsim_cumulative_funding_idr_min": "> Rp27 miliar",
+      "separation_note": "Rekam historis PAABS sejak 1990 (>6.299 anak asuh, >Rp27 miliar per September 2023) merupakan capaian ekosistem yayasan induk YPSIM dan dipisahkan secara tegas dari berdirinya YCIST (25 September 2019)."
+    },
+    "thin_single_source_entities": [
+      {
+        "partner_id": "MTR-007",
+        "nama_mitra": "SabangMerauke",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-020",
+        "nama_mitra": "Climate-U",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-024",
+        "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-027",
+        "nama_mitra": "SMP IT Khairul Imam Medan",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-028",
+        "nama_mitra": "SMA Muhammadiyah 02 Medan",
+        "tier_relasi": "Tier 1",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-043",
+        "nama_mitra": "Komunitas ARMY Medan",
+        "tier_relasi": "Tier 4A",
+        "logs_count": 1
+      }
+    ],
+    "ustb_parent_subunits": [
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "parent_entity": "Universitas Satya Terra Bhinneka",
+        "logs_count": 2
+      },
+      {
+        "partner_id": "MTR-019",
+        "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+        "parent_entity": "Universitas Satya Terra Bhinneka",
+        "logs_count": 1
+      },
+      {
+        "partner_id": "MTR-022",
+        "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+        "parent_entity": "Universitas Satya Terra Bhinneka",
+        "logs_count": 2
+      }
+    ],
+    "single_coverage_media_count": 7
+  },
+  "partners_by_category": {
+    "Media": 5,
+    "Sekolah": 5,
+    "Universitas": 4,
+    "Pemerintah": 4,
+    "Komunitas Pemuda": 2,
+    "Pemerintah / Legislatif": 2,
+    "Yayasan / NGO / Donor": 2,
+    "Sekolah / Mitra Pelaksana Aksi Nyata": 2,
+    "Korporasi / Organisasi Kesehatan": 1,
+    "Yayasan Pendidikan": 1,
+    "Organisasi Mahasiswa Internasional": 1,
+    "Komunitas Riset & Diaspora": 1,
+    "NGO Pendidikan & Toleransi": 1,
+    "Asosiasi Profesional & Pelajar": 1,
+    "Platform Sosial / Teknologi": 1,
+    "NGO Perdamaian": 1,
+    "Yayasan / Sponsor Filantropi": 1,
+    "Pusat Riset Universitas": 1,
+    "Unit / Lab Universitas": 1,
+    "Jaringan Riset Internasional": 1,
+    "Unit Layanan Psikologi Kampus": 1,
+    "NGO Pendidikan Kewarganegaraan": 1,
+    "Pemerintah Daerah": 1,
+    "Pemerintah Daerah / Lembaga Budaya": 1,
+    "Organisasi Olahraga": 1,
+    "Komunitas Sosial": 1,
+    "Media & Penerbitan": 1,
+    "Organisasi Sosial / Komunitas": 1
+  },
+  "collaborations_by_year": {
+    "2020": 4,
+    "2021": 7,
+    "2022": 7,
+    "2023": 11,
+    "2024": 21,
+    "2025": 5,
+    "2026": 27
+  },
+  "collaboration_forms_distribution": {
+    "Peliputan jurnalistik / publikasi pers": 9,
+    "Peliputan jurnalistik / publikasi pers dan pengindeksan tag khusus YCIST": 4,
+    "Co-Organizer (Penyelenggaraan Webinar Kepemudaan Hari Dokter Nasional & Sumpah Pemuda via YouTube Live)": 1,
+    "Co-Organizer Webinar Pendidik & Kampanye Media Sosial Hari Guru": 1,
+    "Pembuka Acara & Keynote Legislatif Bidang Pendidikan (dr. Sofyan Tan, Anggota Komisi X DPR RI)": 1,
+    "Mitra Penyiaran Digital & Ekosistem Pendidikan": 1,
+    "Co-Host & Penyelenggara Podcast ASEAN": 1,
+    "Co-Creator / Penyelenggara Bersama Konten Edukasi": 1,
+    "Panelis Mitra Lintas Organisasi Pendidikan": 1,
+    "Mitra Sekolah & Penjaringan 50 Siswa SMA YPSIM": 1,
+    "Penyelenggara Bersama (Co-Organizer Mentoring Siswa)": 1,
+    "Co-Organizer Tripartit (YCIST x MIMPI Movement x INKI Association)": 1,
+    "Co-Organizer Tripartit & Penyedia Narasumber Praktisi Infrastruktur": 1,
+    "Kunjungan Studi Kebijakan Pendidikan Multikultural (BSKAP Kemendikbudristek digabung ke Kemendikbudristek RI)": 1,
+    "Filantropi Komunitas & Penyaluran Donasi Santunan Yatim/Piatu Siswa Anak Asuh YPSIM": 1,
+    "Kemitraan Peningkatan Kapasitas Pendidik & Program Kepemimpinan/Beasiswa Sekolah Mitra YPSIM": 1,
+    "Penerbitan Izin Pendirian Perguruan Tinggi & Peletakan Batu Pertama oleh Mendikbudristek RI": 1,
+    "Penerbitan Karya Literasi & Dokumentasi Sejarah Pendiri Ekosistem YPSIM": 1,
+    "Kolaborasi Layanan Kesehatan Mata & Pembagian Kacamata Gratis Siswa SD–SMK Anak Asuh YPSIM": 1,
+    "Pemberian Hibah Program Keberagaman & Toleransi Sekolah (YPSIM sebagai Grantee 2022": 1,
+    "bukan atas nama YCIST)": 1,
+    "Pendukung Acara & Penyedia Narasumber Akademik (Dosen FEB/Pertanian & Dekan FEB ST Bhinneka)": 1,
+    "Partisipasi dosen ST Bhinneka (Hendris Syah Putra, S.P., M.Si.) sebagai pembicara seminar": 1,
+    "Pendukung Acara & Penyedia Auditorium Bung Karno": 1,
+    "Penyelarasan ekosistem pendidikan tinggi inklusif dan pemaparan program beasiswa YCIST bersama pendiri": 1,
+    "Co-Organizer / Dukungan Kelembagaan DPR RI bersama Kemenpora RI": 1,
+    "Mitra Tuan Rumah (Auditorium Bung Karno) & Pengikutsertaan Siswa SMA/SMK YPSIM": 1,
+    "Co-Organizer Pemerintah Pusat Bidang Kepemudaan": 1,
+    "Penyedia Narasumber Mitra (Agus Riyaf, Direktur Eksekutif Duta Muda Indonesia)": 1,
+    "Co-Organizer Lembaga Negara & Narasumber Sosialisasi (dr. Sofyan Tan, Anggota MPR RI)": 1,
+    "Perguruan tinggi negeri tujuan studi penerima manfaat beasiswa (pembebasan UKT penuh dan mentoring berkala oleh Ekosistem Yayasan YPSIM-YCIST)": 1,
+    "Mitra Kolaborasi Ekosistem Sekolah, Sosialisasi Beasiswa & Penjaringan Anak Asuh": 1,
+    "Pengelolaan bersama oleh Ekosistem Yayasan (YPSIM dan YCIST), rekomendasi guru, seleksi, PKS, dan penyaluran beasiswa UKT penuh": 1,
+    "Donor / Pemberi Hibah Indika Foundation Impact Grant (IFIG 2024), Pembicara Panel & Pendampingan @kamarbelajar.if": 1,
+    "Pendanaan hibah (grant) dan pendampingan proyek peacebuilding melalui program Impact Grant 2024": 1,
+    "Pendanaan hibah (grant), pendampingan pengembangan produk edukasi, dan pembicara diskusi panel (William Cahyawan)": 1,
+    "Mitra Perguruan Tinggi Penyelenggara Program Beasiswa Penuh": 1,
+    "Kemitraan penyediaan jalur kuliah beasiswa bagi lulusan SMA/SMK serta pencantuman logo institusi pada kop resmi PKS Ekosistem Yayasan": 1,
+    "Mitra Tuan Rumah (Gedung/Auditorium Bung Karno YPSIM) & Partisipasi Siswa/Anak Asuh": 1,
+    "Penyedia lokasi kegiatan di kompleks Perguruan Sultan Iskandar Muda": 1,
+    "Penyedia lokasi peluncuran di Auditorium Bung Karno YP SIM Medan dan sesama entitas penerima pendampingan Indika Foundation": 1,
+    "Mitra Pembicara Panel (Rektor USTB) & Kontributor Mahasiswa Inovator Harmony Cards": 1,
+    "Kontribusi kepakaran narasumber ahli (Wakil Rektor III Dorothy Ferary bidang Gender dan Direktur CIMS Irfan L. Sarhindi bidang Agama)": 1,
+    "Pengutusan Rektor (Dr. Tracey Harjatanaya) sebagai pembicara diskusi panel": 1,
+    "Partisipasi narasumber bersama dari unsur akademisi ST Bhinneka dan praktisi YCIST Sumatera Utara": 1,
+    "Kontribusi kepakaran narasumber ahli bidang Suku dan Etnis (Dedi Andriansyah, S.Pd., M.Si., Dosen Pendidikan Antropologi UNIMED)": 1,
+    "Mitra Platform Aksi Sosial Digital (573 Heroes Berpartisipasi)": 1,
+    "Co-Organizer Kampanye Perdamaian & Workshop Kebebasan Beragama": 1,
+    "Sponsor / Pendukung Penyaluran Donasi Program": 1,
+    "Penyedia Narasumber Mitra (Angel Paskadora, Duta Muda Indonesia / Sumatera Utara 2024)": 1,
+    "Pembicara Kunci Panel & Mitra Institusi Pemerintah (Kepala Pusdatin Yudhistira Nugraha)": 1,
+    "Pengutusan pembicara tamu/narasumber panel (Yudhistira Nugraha, perwakilan Pusdatin)": 1,
+    "Mitra Ekosistem Kamar Belajar & Fasilitator Pertukaran Pembelajaran Mitra": 1,
+    "Penyelenggara Forum Nasional & Narasumber Undangan Resmi (YCIST Sumatera Utara)": 1,
+    "Penyelenggara konferensi dan ekshibisi nasional yang mengundang YCIST Sumatera Utara sebagai narasumber praktisi teknologi pembelajaran": 1,
+    "Mitra Sekolah Unit (SMA & SMK YPSIM), Psikolog Unit Layanan Psikologi, & Tuan Rumah GDA": 1,
+    "Co-Organizer Pentas Prestasi 2025 & Sasaran Diseminasi Media Pembelajaran Dosen": 1,
+    "Mitra Kolaborasi Pelaksana Regional Sumatera Utara (1 dari 20 Mitra Impact Collaboration 2025)": 1,
+    "Kemitraan pelaksana regional (YCIST sebagai 1 dari 20 mitra kolaborasi nasional untuk Sumatra Utara), pelatihan kepemudaan, fasilitator, dan publikasi cerita dampak": 1,
+    "Mitra Partisipan Komunitas (Duta Muda Sumatera Utara)": 1,
+    "Kampus asal peserta/penerima manfaat program kepemudaan perdamaian YCIST Sumatra Utara yang kisahnya dimuat pada hlm. 18": 1,
+    "Fasilitasi ruang belajar dan siswa klub Olimpiade Informatika serta MPLS kelas X SMA SIM untuk kewajiban mentoring awardee YCIST": 1,
+    "Mitra Undangan Forum Refleksi & Apresiasi Dampak Lintas Daerah": 1,
+    "Co-Organizer Kolaborasi Unit Sekolah (TK, SD, SMA, SMK, Layanan Psikologi YPSIM, & Anak Asuh YPSIM)": 1,
+    "Mitra kolaborator yayasan pendidikan dan keikutsertaan tim putra SMA SIM (meraih Juara 1 Putra)": 1,
+    "Co-Organizer Akademik (Konversi 2 SKS), Tuan Rumah Kampus/Auditorium, Biro Karier & Satya Council": 1,
+    "Penyelenggara bersama (co-host) lintas disiplin antara YCIST, Sustainability Living Lab (SLL), dan Centre for RISE ST Bhinneka dengan rekognisi akademik konversi hingga 2 SKS": 1,
+    "Tuan rumah lokasi, co-organizer (bersama Satya Council dan Rektor Bobby Christian Halim), serta penyedia hadiah beasiswa kuliah ST Bhinneka": 1,
+    "Co-Organizer Akademik & Pusat Riset Mitra": 1,
+    "Co-Organizer Laboratorium Keberlanjutan & Penyelenggara Webinar SDGs": 1,
+    "Kolaborator Kampanye Lingkungan & Penanaman Pohon Bersama": 1,
+    "Pendukung / Supported By (Logo Resmi pada Poster Acara)": 1,
+    "Pendukung / Payung Program Kementerian Pendidikan Tinggi, Sains, dan Teknologi RI": 1,
+    "Penyelenggara Utama Bersama (Co-Organizer Seminar & Talkshow Psikologi Keluarga)": 1,
+    "Penyelenggara Utama & Mitra Kolaborasi Komunitas Pemuda": 1,
+    "Pendukung Instansi Pemerintah Daerah": 1,
+    "Pendukung Acara & Penyedia Lokasi Resmi Kegiatan": 1,
+    "Kolaborator Program Pemuda dan Olahraga Nasional": 1,
+    "Inisiator dan kolaborator legislatif (diwakili dr. Sofyan Tan) bersama Kemenpora RI, YCIST, ST Bhinneka, YPSIM, dan PERBASI Sumut": 1,
+    "Penyelenggara Utama Nasional & Mitra Turnamen Basketball 3x3 bersama YCIST": 1,
+    "Penyelenggara bersama (co-host) dan pendukung nasional kampanye GEMAR bersama Komisi X DPR RI, YCIST, ST Bhinneka, YPSIM, dan PERBASI Sumut": 1,
+    "Mitra Organisasi Olahraga Pendukung Teknis, Perwasitan & Penutupan Turnamen (Waketum 1 & Kabid 3x3 Irsan Budiman)": 1,
+    "Dukungan teknis perwasitan, kepelatihan, pengurus pertandingan, serta kehadiran Wakil Ketua Umum I / Kabid 3x3 Irsan Budiman": 1,
+    "Sekolah peserta turnamen dan penerima manfaat institusional (Juara 2 Kategori Putra peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka)": 1,
+    "Sekolah peserta turnamen dan penerima manfaat institusional (Juara 3 Kategori Putra melalui tim SMA Primeone A peraih piala, uang tunai, dan beasiswa kuliah ST Bhinneka)": 1,
+    "Sekolah peserta turnamen dan penerima manfaat institusional (Juara 3 Kategori Putri peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka)": 1,
+    "Sekolah peserta turnamen dan penerima manfaat institusional (Juara 2 Kategori Putri peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka)": 1,
+    "Sekolah peserta turnamen dan penerima manfaat institusional (Juara 1 Kategori Putri peraih piala, uang tunai, dan hadiah beasiswa kuliah ST Bhinneka)": 1,
+    "Mitra Penyedia Layanan Konseling Mahasiswa & Kolaborator Konten Kesehatan Mental": 1,
+    "Sekolah Mitra Lokasi Pelaksanaan Aksi Nyata Peserta GDA (19 Siswi Peserta)": 1,
+    "Sekolah Mitra Lokasi Pelaksanaan Aksi Nyata Peserta GDA (21 Siswa/i Peserta)": 1
+  },
+  "top_partners": [
+    {
+      "partner_id": "MTR-004",
+      "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+      "kategori": "Yayasan Pendidikan",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2020-11-23",
+      "kolaborasi_terakhir": "2026-02-06",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2020–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 9
+    },
+    {
+      "partner_id": "MTR-009",
+      "nama_mitra": "Universitas Satya Terra Bhinneka",
+      "kategori": "Universitas",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-08-09",
+      "kolaborasi_terakhir": "2026-03-07",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2023–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 6
+    },
+    {
+      "partner_id": "MTR-013",
+      "nama_mitra": "Indika Foundation",
+      "kategori": "Yayasan / NGO / Donor",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-03",
+      "kolaborasi_terakhir": "2026-02-05",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2024–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 5
+    },
+    {
+      "partner_id": "MTR-003",
+      "nama_mitra": "Komisi X DPR RI",
+      "kategori": "Pemerintah / Legislatif",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2020-11-23",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2020–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 3
+    },
+    {
+      "partner_id": "MTR-032",
+      "nama_mitra": "Analisadaily.com",
+      "kategori": "Media",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-09-16",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2023–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 3
+    },
+    {
+      "partner_id": "MTR-033",
+      "nama_mitra": "RMOLSUMUT.ID",
+      "kategori": "Media",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-09-16",
+      "kolaborasi_terakhir": "2024-11-02",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2023–2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 3
+    },
+    {
+      "partner_id": "MTR-011",
+      "nama_mitra": "Duta Muda Indonesia",
+      "kategori": "Komunitas Pemuda",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-10-28",
+      "kolaborasi_terakhir": "2025-09-13",
+      "tahun_terakhir": 2025,
+      "rentang_kolaborasi": "2023–2025",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 3
+    },
+    {
+      "partner_id": "MTR-035",
+      "nama_mitra": "LensaMedan",
+      "kategori": "Media",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-05-25",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2024–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 3
+    },
+    {
+      "partner_id": "MTR-001",
+      "nama_mitra": "MIMPI Movement",
+      "kategori": "Komunitas Pemuda",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2020-10-24",
+      "kolaborasi_terakhir": "2021-10-30",
+      "tahun_terakhir": 2021,
+      "rentang_kolaborasi": "2020–2021",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-008",
+      "nama_mitra": "INKI Association",
+      "kategori": "Asosiasi Profesional & Pelajar",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2021-04-10",
+      "kolaborasi_terakhir": "2021-10-30",
+      "tahun_terakhir": 2021,
+      "rentang_kolaborasi": "2021",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-042",
+      "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+      "kategori": "Pemerintah",
+      "tier_relasi": "Tier 4A",
+      "entitas_penghubung": "YPSIM / USTB",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2022-01-18",
+      "kolaborasi_terakhir": "2022-08-16",
+      "tahun_terakhir": 2022,
+      "rentang_kolaborasi": "2022",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-010",
+      "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+      "kategori": "Pemerintah",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-09-26",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2023–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-034",
+      "nama_mitra": "iNewsMedan.id",
+      "kategori": "Media",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-05-25",
+      "kolaborasi_terakhir": "2024-11-02",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-036",
+      "nama_mitra": "Kitakini News",
+      "kategori": "Media",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-11-02",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2024–2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-017",
+      "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+      "kategori": "Pemerintah",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-11-02",
+      "kolaborasi_terakhir": "2024-11-18",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-018",
+      "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+      "kategori": "Pusat Riset Universitas",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": "Universitas Satya Terra Bhinneka",
+      "awal_kerja_sama": "2026-03-07",
+      "kolaborasi_terakhir": "2026-04-22",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-022",
+      "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+      "kategori": "Unit Layanan Psikologi Kampus",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": "Universitas Satya Terra Bhinneka",
+      "awal_kerja_sama": "2026-05-09",
+      "kolaborasi_terakhir": "2026-10-03",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 2
+    },
+    {
+      "partner_id": "MTR-002",
+      "nama_mitra": "Aequum Health Ltd",
+      "kategori": "Korporasi / Organisasi Kesehatan",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2020-11-23",
+      "kolaborasi_terakhir": "2020-11-23",
+      "tahun_terakhir": 2020,
+      "rentang_kolaborasi": "2020",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-005",
+      "nama_mitra": "King's College London ASEAN Society",
+      "kategori": "Organisasi Mahasiswa Internasional",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2021-01-31",
+      "kolaborasi_terakhir": "2021-01-31",
+      "tahun_terakhir": 2021,
+      "rentang_kolaborasi": "2021",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-006",
+      "nama_mitra": "Nusantara Innovation Forum",
+      "kategori": "Komunitas Riset & Diaspora",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2021-01-31",
+      "kolaborasi_terakhir": "2021-01-31",
+      "tahun_terakhir": 2021,
+      "rentang_kolaborasi": "2021",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-007",
+      "nama_mitra": "SabangMerauke",
+      "kategori": "NGO Pendidikan & Toleransi",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2021-01-31",
+      "kolaborasi_terakhir": "2021-01-31",
+      "tahun_terakhir": 2021,
+      "rentang_kolaborasi": "2021",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-043",
+      "nama_mitra": "Komunitas ARMY Medan",
+      "kategori": "Komunitas Sosial",
+      "tier_relasi": "Tier 4A",
+      "entitas_penghubung": "YPSIM",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2022-03-12",
+      "kolaborasi_terakhir": "2022-03-12",
+      "tahun_terakhir": 2022,
+      "rentang_kolaborasi": "2022",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-044",
+      "nama_mitra": "Tanoto Foundation",
+      "kategori": "Yayasan / NGO / Donor",
+      "tier_relasi": "Tier 4A",
+      "entitas_penghubung": "YPSIM",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2022-07-01",
+      "kolaborasi_terakhir": "2022-07-01",
+      "tahun_terakhir": 2022,
+      "rentang_kolaborasi": "2022",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-045",
+      "nama_mitra": "Penerbit Buku Kompas",
+      "kategori": "Media & Penerbitan",
+      "tier_relasi": "Tier 4A",
+      "entitas_penghubung": "YPSIM",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2022-09",
+      "kolaborasi_terakhir": "2022-09",
+      "tahun_terakhir": 2022,
+      "rentang_kolaborasi": "2022",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-046",
+      "nama_mitra": "Lions Club Medan Lestari",
+      "kategori": "Organisasi Sosial / Komunitas",
+      "tier_relasi": "Tier 4A",
+      "entitas_penghubung": "YPSIM",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2022-09-29",
+      "kolaborasi_terakhir": "2022-09-29",
+      "tahun_terakhir": 2022,
+      "rentang_kolaborasi": "2022",
+      "indikasi_aktivitas": "Historis / Awal (2020–2022)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-012",
+      "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+      "kategori": "Pemerintah / Legislatif",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023-12-15",
+      "kolaborasi_terakhir": "2023-12-15",
+      "tahun_terakhir": 2023,
+      "rentang_kolaborasi": "2023",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-029",
+      "nama_mitra": "Universitas Sumatera Utara",
+      "kategori": "Universitas",
+      "tier_relasi": "Tier 2",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2023",
+      "kolaborasi_terakhir": "2023",
+      "tahun_terakhir": 2023,
+      "rentang_kolaborasi": "2023",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-030",
+      "nama_mitra": "Universitas Negeri Medan",
+      "kategori": "Universitas",
+      "tier_relasi": "Tier 2",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-05-25",
+      "kolaborasi_terakhir": "2024-05-25",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-014",
+      "nama_mitra": "Campaign.com",
+      "kategori": "Platform Sosial / Teknologi",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-07-29",
+      "kolaborasi_terakhir": "2024-07-29",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-015",
+      "nama_mitra": "PeaceGeneration Indonesia",
+      "kategori": "NGO Perdamaian",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-07-29",
+      "kolaborasi_terakhir": "2024-07-29",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-016",
+      "nama_mitra": "Yayasan Dunia Lebih Baik",
+      "kategori": "Yayasan / Sponsor Filantropi",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2024-07-29",
+      "kolaborasi_terakhir": "2024-07-29",
+      "tahun_terakhir": 2024,
+      "rentang_kolaborasi": "2024",
+      "indikasi_aktivitas": "Periode Menengah (2023–2024)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-031",
+      "nama_mitra": "Universitas Methodist Indonesia",
+      "kategori": "Universitas",
+      "tier_relasi": "Tier 2",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "MODERATE_DUAL_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2025",
+      "kolaborasi_terakhir": "2025",
+      "tahun_terakhir": 2025,
+      "rentang_kolaborasi": "2025",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-019",
+      "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+      "kategori": "Unit / Lab Universitas",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": "Universitas Satya Terra Bhinneka",
+      "awal_kerja_sama": "2026-03-07",
+      "kolaborasi_terakhir": "2026-03-07",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-020",
+      "nama_mitra": "Climate-U",
+      "kategori": "Jaringan Riset Internasional",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-05-09",
+      "kolaborasi_terakhir": "2026-05-09",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-021",
+      "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+      "kategori": "Pemerintah",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-05-09",
+      "kolaborasi_terakhir": "2026-05-09",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-023",
+      "nama_mitra": "Beneran Indonesia",
+      "kategori": "NGO Pendidikan Kewarganegaraan",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-12",
+      "kolaborasi_terakhir": "2026-09-12",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-024",
+      "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+      "kategori": "Pemerintah Daerah",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-12",
+      "kolaborasi_terakhir": "2026-09-12",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-025",
+      "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+      "kategori": "Pemerintah Daerah / Lembaga Budaya",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-12",
+      "kolaborasi_terakhir": "2026-09-12",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-037",
+      "nama_mitra": "Kingston School Medan",
+      "kategori": "Sekolah",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-026",
+      "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+      "kategori": "Organisasi Olahraga",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-038",
+      "nama_mitra": "PrimeOne School Medan",
+      "kategori": "Sekolah",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-039",
+      "nama_mitra": "SMA Negeri 1 Medan",
+      "kategori": "Sekolah",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-040",
+      "nama_mitra": "SMA Negeri 13 Medan",
+      "kategori": "Sekolah",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-041",
+      "nama_mitra": "SMA Negeri 8 Medan",
+      "kategori": "Sekolah",
+      "tier_relasi": "Tier 3",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "STRONG_MULTI_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-09-19",
+      "kolaborasi_terakhir": "2026-09-19",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-027",
+      "nama_mitra": "SMP IT Khairul Imam Medan",
+      "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-10-17",
+      "kolaborasi_terakhir": "2026-10-17",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    },
+    {
+      "partner_id": "MTR-028",
+      "nama_mitra": "SMA Muhammadiyah 02 Medan",
+      "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata",
+      "tier_relasi": "Tier 1",
+      "entitas_penghubung": "YCIST",
+      "tingkat_bukti": "THIN_SINGLE_SOURCE",
+      "parent_entity": null,
+      "awal_kerja_sama": "2026-10-22",
+      "kolaborasi_terakhir": "2026-10-22",
+      "tahun_terakhir": 2026,
+      "rentang_kolaborasi": "2026",
+      "indikasi_aktivitas": "Aktif Terkini (2025–2026)",
+      "jumlah_kolaborasi": 1
+    }
+  ],
+  "value_alignment_clusters": {
+    "Pendidikan & Beasiswa": [
+      {
+        "partner_id": "MTR-001",
+        "nama_mitra": "MIMPI Movement",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-002",
+        "nama_mitra": "Aequum Health Ltd",
+        "tier_relasi": "Tier 1",
+        "kategori": "Korporasi / Organisasi Kesehatan"
+      },
+      {
+        "partner_id": "MTR-003",
+        "nama_mitra": "Komisi X DPR RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-007",
+        "nama_mitra": "SabangMerauke",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan & Toleransi"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-011",
+        "nama_mitra": "Duta Muda Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-013",
+        "nama_mitra": "Indika Foundation",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-014",
+        "nama_mitra": "Campaign.com",
+        "tier_relasi": "Tier 1",
+        "kategori": "Platform Sosial / Teknologi"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-017",
+        "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-019",
+        "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit / Lab Universitas"
+      },
+      {
+        "partner_id": "MTR-020",
+        "nama_mitra": "Climate-U",
+        "tier_relasi": "Tier 1",
+        "kategori": "Jaringan Riset Internasional"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-025",
+        "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah Daerah / Lembaga Budaya"
+      },
+      {
+        "partner_id": "MTR-027",
+        "nama_mitra": "SMP IT Khairul Imam Medan",
+        "tier_relasi": "Tier 1",
+        "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata"
+      },
+      {
+        "partner_id": "MTR-028",
+        "nama_mitra": "SMA Muhammadiyah 02 Medan",
+        "tier_relasi": "Tier 1",
+        "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata"
+      },
+      {
+        "partner_id": "MTR-042",
+        "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-044",
+        "nama_mitra": "Tanoto Foundation",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-045",
+        "nama_mitra": "Penerbit Buku Kompas",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Media & Penerbitan"
+      }
+    ],
+    "Pemberdayaan Sosial & Ekonomi": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-006",
+        "nama_mitra": "Nusantara Innovation Forum",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Riset & Diaspora"
+      },
+      {
+        "partner_id": "MTR-007",
+        "nama_mitra": "SabangMerauke",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan & Toleransi"
+      },
+      {
+        "partner_id": "MTR-008",
+        "nama_mitra": "INKI Association",
+        "tier_relasi": "Tier 1",
+        "kategori": "Asosiasi Profesional & Pelajar"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-011",
+        "nama_mitra": "Duta Muda Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-013",
+        "nama_mitra": "Indika Foundation",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-016",
+        "nama_mitra": "Yayasan Dunia Lebih Baik",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / Sponsor Filantropi"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-022",
+        "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit Layanan Psikologi Kampus"
+      },
+      {
+        "partner_id": "MTR-024",
+        "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah Daerah"
+      },
+      {
+        "partner_id": "MTR-043",
+        "nama_mitra": "Komunitas ARMY Medan",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Komunitas Sosial"
+      },
+      {
+        "partner_id": "MTR-044",
+        "nama_mitra": "Tanoto Foundation",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-046",
+        "nama_mitra": "Lions Club Medan Lestari",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Organisasi Sosial / Komunitas"
+      }
+    ],
+    "Kepemudaan & Kepemimpinan": [
+      {
+        "partner_id": "MTR-001",
+        "nama_mitra": "MIMPI Movement",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-003",
+        "nama_mitra": "Komisi X DPR RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-005",
+        "nama_mitra": "King's College London ASEAN Society",
+        "tier_relasi": "Tier 1",
+        "kategori": "Organisasi Mahasiswa Internasional"
+      },
+      {
+        "partner_id": "MTR-006",
+        "nama_mitra": "Nusantara Innovation Forum",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Riset & Diaspora"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-011",
+        "nama_mitra": "Duta Muda Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-013",
+        "nama_mitra": "Indika Foundation",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-014",
+        "nama_mitra": "Campaign.com",
+        "tier_relasi": "Tier 1",
+        "kategori": "Platform Sosial / Teknologi"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-023",
+        "nama_mitra": "Beneran Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan Kewarganegaraan"
+      },
+      {
+        "partner_id": "MTR-026",
+        "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Organisasi Olahraga"
+      },
+      {
+        "partner_id": "MTR-028",
+        "nama_mitra": "SMA Muhammadiyah 02 Medan",
+        "tier_relasi": "Tier 1",
+        "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata"
+      },
+      {
+        "partner_id": "MTR-042",
+        "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-043",
+        "nama_mitra": "Komunitas ARMY Medan",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Komunitas Sosial"
+      },
+      {
+        "partner_id": "MTR-044",
+        "nama_mitra": "Tanoto Foundation",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Yayasan / NGO / Donor"
+      }
+    ],
+    "Kebhinekaan & Pluralisme": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-005",
+        "nama_mitra": "King's College London ASEAN Society",
+        "tier_relasi": "Tier 1",
+        "kategori": "Organisasi Mahasiswa Internasional"
+      },
+      {
+        "partner_id": "MTR-007",
+        "nama_mitra": "SabangMerauke",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan & Toleransi"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-013",
+        "nama_mitra": "Indika Foundation",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-020",
+        "nama_mitra": "Climate-U",
+        "tier_relasi": "Tier 1",
+        "kategori": "Jaringan Riset Internasional"
+      },
+      {
+        "partner_id": "MTR-023",
+        "nama_mitra": "Beneran Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan Kewarganegaraan"
+      },
+      {
+        "partner_id": "MTR-024",
+        "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah Daerah"
+      },
+      {
+        "partner_id": "MTR-025",
+        "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah Daerah / Lembaga Budaya"
+      },
+      {
+        "partner_id": "MTR-042",
+        "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-045",
+        "nama_mitra": "Penerbit Buku Kompas",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Media & Penerbitan"
+      }
+    ],
+    "Perdamaian & Toleransi": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-007",
+        "nama_mitra": "SabangMerauke",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan & Toleransi"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-013",
+        "nama_mitra": "Indika Foundation",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-022",
+        "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit Layanan Psikologi Kampus"
+      },
+      {
+        "partner_id": "MTR-023",
+        "nama_mitra": "Beneran Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Pendidikan Kewarganegaraan"
+      },
+      {
+        "partner_id": "MTR-024",
+        "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah Daerah"
+      },
+      {
+        "partner_id": "MTR-046",
+        "nama_mitra": "Lions Club Medan Lestari",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Organisasi Sosial / Komunitas"
+      }
+    ],
+    "Lingkungan & Keberlanjutan": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-008",
+        "nama_mitra": "INKI Association",
+        "tier_relasi": "Tier 1",
+        "kategori": "Asosiasi Profesional & Pelajar"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-011",
+        "nama_mitra": "Duta Muda Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Pemuda"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-019",
+        "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit / Lab Universitas"
+      },
+      {
+        "partner_id": "MTR-020",
+        "nama_mitra": "Climate-U",
+        "tier_relasi": "Tier 1",
+        "kategori": "Jaringan Riset Internasional"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-027",
+        "nama_mitra": "SMP IT Khairul Imam Medan",
+        "tier_relasi": "Tier 1",
+        "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata"
+      }
+    ],
+    "Kesehatan & Olahraga": [
+      {
+        "partner_id": "MTR-002",
+        "nama_mitra": "Aequum Health Ltd",
+        "tier_relasi": "Tier 1",
+        "kategori": "Korporasi / Organisasi Kesehatan"
+      },
+      {
+        "partner_id": "MTR-003",
+        "nama_mitra": "Komisi X DPR RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-022",
+        "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit Layanan Psikologi Kampus"
+      },
+      {
+        "partner_id": "MTR-026",
+        "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+        "tier_relasi": "Tier 1",
+        "kategori": "Organisasi Olahraga"
+      },
+      {
+        "partner_id": "MTR-027",
+        "nama_mitra": "SMP IT Khairul Imam Medan",
+        "tier_relasi": "Tier 1",
+        "kategori": "Sekolah / Mitra Pelaksana Aksi Nyata"
+      },
+      {
+        "partner_id": "MTR-044",
+        "nama_mitra": "Tanoto Foundation",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Yayasan / NGO / Donor"
+      },
+      {
+        "partner_id": "MTR-046",
+        "nama_mitra": "Lions Club Medan Lestari",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Organisasi Sosial / Komunitas"
+      }
+    ],
+    "Inovasi & Kewirausahaan": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-006",
+        "nama_mitra": "Nusantara Innovation Forum",
+        "tier_relasi": "Tier 1",
+        "kategori": "Komunitas Riset & Diaspora"
+      },
+      {
+        "partner_id": "MTR-009",
+        "nama_mitra": "Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-017",
+        "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-019",
+        "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Unit / Lab Universitas"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-042",
+        "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Pemerintah"
+      }
+    ],
+    "Media & Informasi Publik": [
+      {
+        "partner_id": "MTR-004",
+        "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+        "tier_relasi": "Tier 1",
+        "kategori": "Yayasan Pendidikan"
+      },
+      {
+        "partner_id": "MTR-005",
+        "nama_mitra": "King's College London ASEAN Society",
+        "tier_relasi": "Tier 1",
+        "kategori": "Organisasi Mahasiswa Internasional"
+      },
+      {
+        "partner_id": "MTR-010",
+        "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-012",
+        "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah / Legislatif"
+      },
+      {
+        "partner_id": "MTR-015",
+        "nama_mitra": "PeaceGeneration Indonesia",
+        "tier_relasi": "Tier 1",
+        "kategori": "NGO Perdamaian"
+      },
+      {
+        "partner_id": "MTR-017",
+        "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-018",
+        "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pusat Riset Universitas"
+      },
+      {
+        "partner_id": "MTR-021",
+        "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      },
+      {
+        "partner_id": "MTR-045",
+        "nama_mitra": "Penerbit Buku Kompas",
+        "tier_relasi": "Tier 4A",
+        "kategori": "Media & Penerbitan"
+      }
+    ],
+    "TIDAK_TERCANTUM": [
+      {
+        "partner_id": "MTR-032",
+        "nama_mitra": "Analisadaily.com",
+        "tier_relasi": "Tier 3",
+        "kategori": "Media"
+      },
+      {
+        "partner_id": "MTR-033",
+        "nama_mitra": "RMOLSUMUT.ID",
+        "tier_relasi": "Tier 3",
+        "kategori": "Media"
+      },
+      {
+        "partner_id": "MTR-034",
+        "nama_mitra": "iNewsMedan.id",
+        "tier_relasi": "Tier 3",
+        "kategori": "Media"
+      },
+      {
+        "partner_id": "MTR-035",
+        "nama_mitra": "LensaMedan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Media"
+      },
+      {
+        "partner_id": "MTR-036",
+        "nama_mitra": "Kitakini News",
+        "tier_relasi": "Tier 3",
+        "kategori": "Media"
+      }
+    ],
+    "integritas": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "etika": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      },
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "keunggulan prestasi": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      },
+      {
+        "partner_id": "MTR-041",
+        "nama_mitra": "SMA Negeri 8 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Budaya Kerja RAMAH & SANTUN": [
+      {
+        "partner_id": "MTR-017",
+        "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+        "tier_relasi": "Tier 1",
+        "kategori": "Pemerintah"
+      }
+    ],
+    "Tata Nilai Utama BINTANG: Bertakwa kepada Tuhan Yang Maha Esa dalam bingkai kebhinekaan dan toleransi": [
+      {
+        "partner_id": "MTR-029",
+        "nama_mitra": "Universitas Sumatera Utara",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "Inovatif yang berintegritas": [
+      {
+        "partner_id": "MTR-029",
+        "nama_mitra": "Universitas Sumatera Utara",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "Tangguh dan arif": [
+      {
+        "partner_id": "MTR-029",
+        "nama_mitra": "Universitas Sumatera Utara",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "Enam pilar karakter (citizenship/kewarganegaraan": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "fairness/keadilan": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "respectful/kehormatan dan toleransi": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "responsible/tanggung jawab": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "caring/kepedulian": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "trustworthy/dapat dipercaya)": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "budaya mutu": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "kewirausahaan": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "budaya ilmiah": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "kearifan lokal": [
+      {
+        "partner_id": "MTR-030",
+        "nama_mitra": "Universitas Negeri Medan",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "Iman": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "nilai-nilai kasih": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "persaudaraan": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "pelayanan": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "pengabdian": [
+      {
+        "partner_id": "MTR-031",
+        "nama_mitra": "Universitas Methodist Indonesia",
+        "tier_relasi": "Tier 2",
+        "kategori": "Universitas"
+      }
+    ],
+    "Pembelajaran sepanjang hayat": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kreativitas": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "rasa ingin tahu": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "berpikir kritis": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kemandirian": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "harga diri": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "tanggung jawab": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kepedulian sosial": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "keanekaragaman budaya dan pemahaman antarbudaya": [
+      {
+        "partner_id": "MTR-037",
+        "nama_mitra": "Kingston School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Discipline": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Honesty": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Loyalty": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Perseverance": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Compassion/Empathy": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Tolerance": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Being Helpful": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Positivity": [
+      {
+        "partner_id": "MTR-038",
+        "nama_mitra": "PrimeOne School Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Kreativitas": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "edukatif": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "rasionalitas": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "disiplin": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "keimanan": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kebangsaan": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "wawasan lingkungan": [
+      {
+        "partner_id": "MTR-039",
+        "nama_mitra": "SMA Negeri 1 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Iman dan takwa": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "karakter": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kecerdasan dan keterampilan": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kesehatan": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kolaborasi": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "kepedulian lingkungan (Adiwiyata)": [
+      {
+        "partner_id": "MTR-040",
+        "nama_mitra": "SMA Negeri 13 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "Religiusitas": [
+      {
+        "partner_id": "MTR-041",
+        "nama_mitra": "SMA Negeri 8 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "nasionalisme": [
+      {
+        "partner_id": "MTR-041",
+        "nama_mitra": "SMA Negeri 8 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "visioner": [
+      {
+        "partner_id": "MTR-041",
+        "nama_mitra": "SMA Negeri 8 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ],
+    "martabat": [
+      {
+        "partner_id": "MTR-041",
+        "nama_mitra": "SMA Negeri 8 Medan",
+        "tier_relasi": "Tier 3",
+        "kategori": "Sekolah"
+      }
+    ]
+  },
+  "co_occurrence_network": [
+    {
+      "partner_a": "Kementerian Pemuda dan Olahraga RI",
+      "partner_b": "Komisi X DPR RI",
+      "shared_programs_count": 2,
+      "shared_program_keys": [
+        "kampanye gerakan masyarakat aktif dan bugar gemar turnamen basketball 3x3 piala kemenpora",
+        "workshop peningkatan kapasitas pemuda dalam pengembangan keahlian public speaking"
+      ]
+    },
+    {
+      "partner_a": "LensaMedan",
+      "partner_b": "RMOLSUMUT.ID",
+      "shared_programs_count": 2,
+      "shared_program_keys": [
+        "liputan fgd harmony talk exploring diversity and peace empowerment",
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "LensaMedan",
+      "partner_b": "iNewsMedan.id",
+      "shared_programs_count": 2,
+      "shared_program_keys": [
+        "liputan fgd harmony talk exploring diversity and peace empowerment",
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "RMOLSUMUT.ID",
+      "partner_b": "iNewsMedan.id",
+      "shared_programs_count": 2,
+      "shared_program_keys": [
+        "liputan fgd harmony talk exploring diversity and peace empowerment",
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "Analisadaily.com",
+      "partner_b": "LensaMedan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "Analisadaily.com",
+      "partner_b": "RMOLSUMUT.ID",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "Analisadaily.com",
+      "partner_b": "iNewsMedan.id",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "liputan peluncuran harmony cards a journey for peace"
+      ]
+    },
+    {
+      "partner_a": "Beneran Indonesia",
+      "partner_b": "UPTD Museum Negeri Sumatera Utara",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "beneran race medan di museum negeri sumatera utara"
+      ]
+    },
+    {
+      "partner_a": "INKI Association",
+      "partner_b": "MIMPI Movement",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "navigating the infrastructure sector sumpah pemuda talk career outreach"
+      ]
+    },
+    {
+      "partner_a": "King's College London ASEAN Society",
+      "partner_b": "Nusantara Innovation Forum",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "podcast sea of change episode 6 education inequality"
+      ]
+    },
+    {
+      "partner_a": "King's College London ASEAN Society",
+      "partner_b": "SabangMerauke",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "podcast sea of change episode 6 education inequality"
+      ]
+    },
+    {
+      "partner_a": "Kingston School Medan",
+      "partner_b": "PrimeOne School Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "Kingston School Medan",
+      "partner_b": "SMA Negeri 1 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "Kingston School Medan",
+      "partner_b": "SMA Negeri 13 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "Kingston School Medan",
+      "partner_b": "SMA Negeri 8 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "Nusantara Innovation Forum",
+      "partner_b": "SabangMerauke",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "podcast sea of change episode 6 education inequality"
+      ]
+    },
+    {
+      "partner_a": "PrimeOne School Medan",
+      "partner_b": "SMA Negeri 1 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "PrimeOne School Medan",
+      "partner_b": "SMA Negeri 13 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "PrimeOne School Medan",
+      "partner_b": "SMA Negeri 8 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "SMA Negeri 1 Medan",
+      "partner_b": "SMA Negeri 13 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "SMA Negeri 1 Medan",
+      "partner_b": "SMA Negeri 8 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    },
+    {
+      "partner_a": "SMA Negeri 13 Medan",
+      "partner_b": "SMA Negeri 8 Medan",
+      "shared_programs_count": 1,
+      "shared_program_keys": [
+        "turnamen basketball 3x3 kampanye gemar bertabur beasiswa"
+      ]
+    }
+  ],
+  "completeness_and_recheck_delta": {
+    "before_recheck_stage5": {
+      "captured_at": "2026-12-07T23:12:12+07:00",
+      "total_partners": 28,
+      "total_collaborations": 53,
+      "partners_missing_deskripsi": 0,
+      "partners_missing_visi_misi": 14,
+      "partners_missing_motto": 27,
+      "partners_missing_nilai": 0,
+      "partners_missing_awal_kerja_sama": 3,
+      "partners_verified_complete": 13
+    },
+    "after_integrated_migration_stage7": {
+      "total_partners": 46,
+      "total_collaborations": 82,
+      "tier_1_partners": 28,
+      "tier_1_collaborations": 54,
+      "tier_1_to_3_partners": 41,
+      "tier_1_to_3_collaborations": 75,
+      "single_coverage_media_count": 7,
+      "partners_missing_deskripsi": 0,
+      "partners_missing_visi_misi": 7,
+      "partners_missing_motto": 33,
+      "partners_missing_nilai": 5,
+      "partners_missing_awal_kerja_sama": 0,
+      "partners_verified_complete": 39,
+      "total_evidence_link_instances": 628,
+      "unique_evidence_urls": 278,
+      "total_evidence_files": 581,
+      "collabs_with_visual_files": 81,
+      "visual_coverage_pct": 98.8
+    }
+  }
+}

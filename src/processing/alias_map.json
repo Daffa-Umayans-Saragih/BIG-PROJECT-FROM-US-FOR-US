@@ -1,0 +1,418 @@
+{
+  "canonical_to_aliases": {
+    "MIMPI Movement": [
+      "Mimpi Movement",
+      "@mimpimovement"
+    ],
+    "Yayasan Perguruan Sultan Iskandar Muda": [
+      "YP SIM",
+      "YPSIM",
+      "YP [...]AR MUDA, Medan",
+      "Perguruan Sultan Iskandar Muda",
+      "Sekolah Sultan Iskandar Muda",
+      "SMA Sultan Iskandar Muda",
+      "SMK Sultan Iskandar Muda",
+      "SD Sultan Iskandar Muda",
+      "TK Sultan Iskandar Muda",
+      "SMA YPSIM",
+      "SMA YPSIM (Yayasan Perguruan Sultan Iskandar Muda)",
+      "YPSIM / YP SIM (termasuk unit SMA dan SMK Sultan Iskandar Muda)",
+      "Auditorium Bung Karno",
+      "Auditorium Bung Karno YP SIM",
+      "Layanan Psikologi Sultan Iskandar Muda",
+      "Unit Layanan Psikologi YPSIM",
+      "Anak Asuh YPSIM",
+      "@ypsim_medan",
+      "@perguruansultaniskandarmuda",
+      "@smksultaniskandarmuda",
+      "@smasultaniskandarmuda",
+      "@sdsultaniskandarmuda",
+      "@layananpsikologiypsim",
+      "@anakasuhsultaniskandarmuda",
+      "Yayasan Perguruan Sultan Iskandar Muda (YPSIM)"
+    ],
+    "Aequum Health Ltd": [
+      "Aequum Health",
+      "Aequum Health Ltd (@aequum.health.ltd)",
+      "@aequum.health.ltd"
+    ],
+    "Komisi X DPR RI": [
+      "Komisi X",
+      "Komisi X DPR-RI",
+      "Komisi X Dewan Perwakilan Rakyat Republik Indonesia",
+      "DPR RI",
+      "DPR RI Komisi X",
+      "DPR RI (Dewan Perwakilan Rakyat Republik Indonesia)"
+    ],
+    "Nusantara Innovation Forum": [
+      "NIF",
+      "Nusantara Innovation Forum (NIF)",
+      "@nusantaraif"
+    ],
+    "King's College London ASEAN Society": [
+      "KCL ASEAN Society",
+      "@kclaseansociety",
+      "@kclseasoc"
+    ],
+    "SabangMerauke": [
+      "Seribu Anak Bangsa Merantau Untuk Kembali",
+      "@sabangmerauke"
+    ],
+    "INKI Association": [
+      "INKI",
+      "@inki.association"
+    ],
+    "Universitas Satya Terra Bhinneka": [
+      "USTB",
+      "ST Bhinneka",
+      "Universitas ST Bhinneka",
+      "UNIV. ST BHINNEKA",
+      "Satya Terra Bhinneka",
+      "Universitas Satya Terra Bhinneka (ST Bhinneka)",
+      "Universitas ST Bhinneka / ST Bhinneka (termasuk Centre for RISE, Sustainability Living Lab/SLL, dan Satya Council)",
+      "Auditorium Bung Karno, Universitas Satya Terra Bhinneka",
+      "Satya Council",
+      "@satyaterrabhinneka",
+      "@univ.satyaterrabhinneka",
+      "@stbhinneka_uni",
+      "@stbhinneka.career",
+      "@pamas.stbhinneka"
+    ],
+    "Kementerian Pemuda dan Olahraga RI": [
+      "Kemenpora",
+      "Kemenpora RI",
+      "Kemenpora RI / Kemenpora",
+      "Kementerian Pemuda dan Olahraga",
+      "Kementerian Pemuda dan Olahraga Republik Indonesia",
+      "GEMAR",
+      "GEMAR (Gerakan Masyarakat Aktif dan Bugar)",
+      "@kemenpora"
+    ],
+    "Duta Muda Indonesia": [
+      "Yayasan Duta Muda Indonesia",
+      "Duta Muda Sumatera Utara",
+      "@dutamudaindonesia",
+      "@officialdutamudasumut"
+    ],
+    "Majelis Permusyawaratan Rakyat RI": [
+      "MPR RI",
+      "MPR"
+    ],
+    "Indika Foundation": [
+      "IF",
+      "Indika",
+      "Yayasan Indika Untuk Indonesia",
+      "Indika Foundation Indonesia",
+      "Indika Foundation Impact Grant",
+      "Kamar Belajar Indika Foundation",
+      "Gerak Dampak Academy",
+      "GerakDampak Academy",
+      "@indikafoundation",
+      "@kamarbelajar.if"
+    ],
+    "PeaceGeneration Indonesia": [
+      "Peace Generation",
+      "PeaceGeneration",
+      "PeaceGen",
+      "@peacegenid"
+    ],
+    "Campaign.com": [
+      "Campaign",
+      "Campaign for Good",
+      "@campaign.id"
+    ],
+    "Yayasan Dunia Lebih Baik": [
+      "A Better World Foundation",
+      "@yayasandunialebihbaik"
+    ],
+    "Pusat Data dan Teknologi Informasi Kemendikdasmen": [
+      "Pusdatin",
+      "PUSDATIN",
+      "Pusdatin Kemendikdasmen",
+      "Pusdatin Kemendikbudristek",
+      "Pusdatin Kemendikdasmen (sebelumnya Pusdatin Kemendikbudristek)",
+      "Pusat Data dan Teknologi Informasi Kementerian Pendidikan Dasar dan Menengah"
+    ],
+    "Centre for RISE Universitas Satya Terra Bhinneka": [
+      "RISE",
+      "RISE USTB",
+      "RISE Universitas Satya Terra Bhinneka",
+      "Centre for RISE - Universitas Satya Terra Bhinneka",
+      "Centre for RISE Universitas Satya Terra Bhinneka",
+      "Research, Innovation, Sustainability, Entrepreneurship (RISE)",
+      "@rise.stbhinneka"
+    ],
+    "Sustainability Living Lab Universitas Satya Terra Bhinneka": [
+      "SLL",
+      "SLL USTB",
+      "Sustainability Living Lab",
+      "Sustainability Living Lab (SLL)",
+      "Sustainability Living Lab USTB",
+      "Sustainability Living Lab - Universitas Satya Terra Bhinneka",
+      "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+      "@sll.ustb",
+      "@sll.stbhinneka"
+    ],
+    "Healing Space Universitas Satya Terra Bhinneka": [
+      "Healing Space ST Bhinneka",
+      "Healing Space USTB",
+      "@stbhinneka.healingspace"
+    ],
+    "Climate-U": [
+      "Climate-U (Transforming Universities for a Changing Climate)",
+      "Transforming Universities for a Changing Climate"
+    ],
+    "Diktisaintek Berdampak (Kemdiktisaintek)": [
+      "Diktisaintek Berdampak",
+      "Kementerian Pendidikan Tinggi, Sains, dan Teknologi RI",
+      "Kemdiktisaintek"
+    ],
+    "Beneran Indonesia": [
+      "Beneran Race",
+      "Beneran Race Indonesia",
+      "Beneran Race (ikon huruf 'B' merah)",
+      "@beneran.indonesia"
+    ],
+    "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara": [
+      "Disbudparekraf Sumut",
+      "Dinas Budparekraf Sumatera Utara",
+      "@disbudparekrafsumut"
+    ],
+    "UPTD Museum Negeri Sumatera Utara": [
+      "Museum Negeri Sumatera Utara",
+      "Museum Negeri Sumut",
+      "@museumsumut.official"
+    ],
+    "Pengurus Provinsi Perbasi Sumatera Utara": [
+      "Pemprov Perbasi Sumut",
+      "Pengprov PERBASI Sumut",
+      "Pengprov PERBASI Sumut / Pemprov Perbasi Sumut",
+      "Perbasi Sumut",
+      "PERBASI Sumut",
+      "Pengurus Provinsi Persatuan Bola Basket Seluruh Indonesia Sumatera Utara"
+    ],
+    "SMP IT Khairul Imam Medan": [
+      "SMP Sekolah Islam Terpadu Khairul Imam",
+      "SMP IT Khairul Imam"
+    ],
+    "SMA Muhammadiyah 02 Medan": [
+      "SMAMDA Medan"
+    ],
+    "Universitas Negeri Medan": [
+      "UNIMED",
+      "@unimedofficial"
+    ],
+    "Universitas Sumatera Utara": [
+      "USU",
+      "@official.usu"
+    ],
+    "Universitas Methodist Indonesia": [
+      "UMI",
+      "UMI Medan",
+      "@umi_medan"
+    ],
+    "SMA Negeri 8 Medan": [
+      "SMAN 8 Medan",
+      "SMANDEL",
+      "SMAN 8 Medan / SMANDEL",
+      "SMA Negeri 8 Medan (SMANDEL SPARTAN 8)"
+    ],
+    "SMA Negeri 13 Medan": [
+      "SMAN 13 Medan"
+    ],
+    "SMA Negeri 1 Medan": [
+      "SMAN 1 Medan",
+      "Smansa Medan",
+      "SMAN 1 Medan / Smansa Medan"
+    ],
+    "Kingston School Medan": [
+      "SMA Kingston",
+      "Kingston School",
+      "SMA Kingston / Kingston School"
+    ],
+    "PrimeOne School Medan": [
+      "POS",
+      "SMA PrimeOne",
+      "SMA PrimeOne School",
+      "SMA Primeone A",
+      "POS / SMA PrimeOne School / SMA Primeone A"
+    ],
+    "Analisadaily.com": [
+      "Analisa Daily",
+      "Analisadaily",
+      "Harian Analisa",
+      "Harian Analisa / Analisadaily.com",
+      "@hariananalisa"
+    ],
+    "RMOLSUMUT.ID": [
+      "RMOL Sumut",
+      "RMOLSUMUT",
+      "RMOL Sumut / Kantor Berita Politik RMOLSUMUT.ID",
+      "rmolsumut.id"
+    ],
+    "iNewsMedan.id": [
+      "iNews Medan",
+      "medan.inews.id",
+      "iNews Medan / MNC Media Network",
+      "@inewsdotid"
+    ],
+    "LensaMedan": [
+      "Lensa Medan",
+      "LensaMedan.co.id",
+      "lensamedan.co.id",
+      "LensaMedan / PT Warta Cerdas Utama"
+    ],
+    "Kitakini News": [
+      "Kitakini.news",
+      "kitakininews.co.id",
+      "PT. Kitakini Media Perkasa",
+      "Kitakini News (kitakininews.co.id)",
+      "Kitakini News / PT. Kitakini Media Perkasa"
+    ],
+    "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI": [
+      "Kemendikbudristek",
+      "Kemendikbudristek RI",
+      "BSKAP Kemendikbudristek",
+      "Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP) Kemendikbudristek"
+    ],
+    "Lions Club Medan Lestari": [
+      "LC Medan Lestari",
+      "@lcmlestari"
+    ],
+    "Komunitas ARMY Medan": [
+      "Komunitas ARMY Medan (BTS)",
+      "ARMY Medan"
+    ],
+    "Tanoto Foundation": [
+      "Yayasan Tanoto",
+      "@tanotofoundation"
+    ],
+    "Penerbit Buku Kompas": [
+      "Buku Kompas",
+      "Penerbit Kompas"
+    ]
+  },
+  "entity_tier_metadata": {
+    "Universitas Negeri Medan": {"tier_relasi": "Tier 2", "entitas_penghubung": "YCIST"},
+    "Universitas Sumatera Utara": {"tier_relasi": "Tier 2", "entitas_penghubung": "YCIST"},
+    "Universitas Methodist Indonesia": {"tier_relasi": "Tier 2", "entitas_penghubung": "YCIST"},
+    "SMA Negeri 8 Medan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "SMA Negeri 13 Medan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "SMA Negeri 1 Medan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "Kingston School Medan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "PrimeOne School Medan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "Analisadaily.com": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "RMOLSUMUT.ID": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "iNewsMedan.id": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "LensaMedan": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "Kitakini News": {"tier_relasi": "Tier 3", "entitas_penghubung": "YCIST"},
+    "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI": {"tier_relasi": "Tier 4A", "entitas_penghubung": "YPSIM / USTB"},
+    "Lions Club Medan Lestari": {"tier_relasi": "Tier 4A", "entitas_penghubung": "YPSIM"},
+    "Komunitas ARMY Medan": {"tier_relasi": "Tier 4A", "entitas_penghubung": "YPSIM"},
+    "Tanoto Foundation": {"tier_relasi": "Tier 4A", "entitas_penghubung": "YPSIM"},
+    "Penerbit Buku Kompas": {"tier_relasi": "Tier 4A", "entitas_penghubung": "YPSIM"}
+  },
+  "parent_entity_map": {
+    "Centre for RISE Universitas Satya Terra Bhinneka": "Universitas Satya Terra Bhinneka",
+    "Sustainability Living Lab Universitas Satya Terra Bhinneka": "Universitas Satya Terra Bhinneka",
+    "Healing Space Universitas Satya Terra Bhinneka": "Universitas Satya Terra Bhinneka"
+  },
+  "thin_single_source_entities": [
+    "SabangMerauke",
+    "Climate-U",
+    "Diktisaintek Berdampak (Kemdiktisaintek)",
+    "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+    "SMP IT Khairul Imam Medan",
+    "SMA Muhammadiyah 02 Medan"
+  ],
+  "excluded_non_partners": [
+    "pssi",
+    "pssi sumut",
+    "persatuan sepakbola seluruh indonesia",
+    "brin",
+    "brin ri",
+    "badan riset dan inovasi nasional",
+    "yayasan pendidikan posi",
+    "kwartir ranting gerakan pramuka medan area",
+    "disdik provinsi sumatera utara",
+    "pemerintah provinsi sumatera utara",
+    "kementerian pendidikan (logo tut wuri handayani)",
+    "kolaborasi sumut berkah",
+    "luarkampus.id",
+    "brida kota medan",
+    "universitas quality",
+    "pdi perjuangan",
+    "yayasan wisma remaja indonesia",
+    "plaza medan fair",
+    "ringroad city walks",
+    "partai nasdem",
+    "dprd provinsi sumatera utara",
+    "dinas perindag esdm sumut",
+    "pemerintah kabupaten samosir",
+    "dinas lingkungan hidup kota medan",
+    "pemerintah kota medan",
+    "satuan polisi pamong praja kota medan",
+    "kompasiana",
+    "aceh youth action",
+    "bahasa bisnis",
+    "bahasabisnis.id",
+    "genau indonesia",
+    "yayasan genau indonesia hijau",
+    "generasi anti kekerasan indonesia",
+    "global peace youth indonesia-surabaya",
+    "growth psychological center",
+    "hmks ui",
+    "karya pelajar mengabdi bangsa",
+    "kosama pijar indonesia",
+    "lalang papua",
+    "lembaga kajian lintas kultural",
+    "pemuda bakti banua",
+    "pundi sumatra",
+    "ruber innovation lab",
+    "sebaya",
+    "sebaya pkbi jawa timur",
+    "weus youth community",
+    "yayasan jinoe",
+    "yayasan rumah bahari gemilang",
+    "yayasan solidaritas aksi peduli",
+    "yayasan swadaya dian khatulistiwa (ysdk)",
+    "yayasan teman saling berbagi",
+    "youth ecco foundation"
+  ],
+  "excluded_poster_files": [
+    "web_20061024_kompasiana_com_f94667a7.jpg",
+    "web_20261207_kitakininews_co_id_2fab27bd.jpg",
+    "web_20261207_kitakininews_co_id_cb8fd2a7.jpg",
+    "web_nodate_greenberita_com_a93c1fbe.jpg",
+    "web_nodate_greenberita_com_f478c9e8.jpg",
+    "web_nodate_lensamedan_co_id_abd47fee.jpg",
+    "web_nodate_lensamedan_co_id_fb847249.jpg",
+    "web_nodate_luarkampus_id_0e80fa7d.jpg",
+    "ig_20251217_DSXSrZ_Enft_s1.jpg",
+    "ig_nodate_DOYMmgBEkf6_s2.jpg",
+    "ig_nodate_DOYMmgBEkf6_s3.jpg",
+    "ig_nodate_DOYMmgBEkf6_s4.jpg",
+    "ig_nodate_CzKkPJIPfeA.jpg",
+    "ig_20261115_DfwtgYmk3mV_s1.jpg",
+    "ig_nodate_CP-MCakBycG.jpg",
+    "ig_20260921_Ddirt4NzOO7.jpg"
+  ],
+  "reviewed_ambiguous_distinct_entities": [
+    {
+      "pair": [
+        "Centre for RISE Universitas Satya Terra Bhinneka",
+        "Universitas Satya Terra Bhinneka"
+      ],
+      "decision": "KEEP_DISTINCT",
+      "rationale": "Centre for RISE adalah pusat riset khusus di bawah USTB dengan domain resmi terpisah (rise.satyaterrabhinneka.ac.id), akun Instagram independen (@rise.stbhinneka), dan peran co-organizer spesifik bersama YCIST. Pada skema baru diberi parent_entity='Universitas Satya Terra Bhinneka'."
+    },
+    {
+      "pair": [
+        "Healing Space Universitas Satya Terra Bhinneka",
+        "Universitas Satya Terra Bhinneka"
+      ],
+      "decision": "KEEP_DISTINCT",
+      "rationale": "Healing Space USTB adalah unit layanan psikologi dan konseling kampus dengan akun Instagram independen (@stbhinneka.healingspace) yang menjadi penyelenggara utama bersama Seminar Keluarga dan layanan konseling mahasiswa bersama YCIST. Pada skema baru diberi parent_entity='Universitas Satya Terra Bhinneka'."
+    }
+  ]
+}
