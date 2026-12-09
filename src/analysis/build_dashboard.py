@@ -19,6 +19,7 @@ STATS_JSON = ROOT / "Informasi" / "master_data" / "laporan_akhir" / "analisis_st
 OUT_HTML = ROOT / "Informasi" / "master_data" / "laporan_akhir" / "dashboard_mitra_ycist_final.html"
 ROOT_INDEX_HTML = ROOT / "index.html"
 ROOT_BUKTI_PREFIX = "./Informasi/master_data/laporan_akhir/bukti_file/"
+ROOT_LOGO_PREFIX = "./Informasi/master_data/laporan_akhir/logo_mitra/"
 
 BANNED_HTML_TOKENS = [
     "drive.google.com",
@@ -182,6 +183,8 @@ def build_dashboard_payload() -> Dict[str, Any]:
             "website": p["website_resmi"],
             "social": p["akun_sosmed"],
             "status": p["status_verifikasi"],
+            "logoPath": p.get("logo_path") or None,
+            "logoSourceUrl": p.get("logo_source_url") or None,
             "programs": programs,
             "collaborations": collab_cards,
         })
@@ -192,6 +195,7 @@ def build_dashboard_payload() -> Dict[str, Any]:
         "tierSummary": ts,
         "privacyAudit": master.get("privacy_sanitization_audit", {}),
         "evidenceSummary": master.get("evidence_enrichment_summary", {}),
+        "logoSummary": master.get("logo_enrichment_summary", {}),
         "yearly": yearly,
         "partners": partners_js,
         "logs": logs_js,
@@ -652,9 +656,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                                 <tr>
                                     <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-24">ID / Tgl</th>
                                     <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-28">Tier / Hub</th>
-                                    <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-52">Mitra</th>
+                                    <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-60">Mitra</th>
                                     <th class="px-4 py-3.5 font-bold uppercase tracking-wider">Program &amp; Bentuk Kerja Sama</th>
-                                    <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-56">Bukti Verifikasi</th>
+                                    <th class="px-4 py-3.5 font-bold uppercase tracking-wider w-64">Bukti Verifikasi</th>
                                 </tr>
                             </thead>
                             <tbody id="logsTableBody" class="divide-y divide-[#E6EEF8] bg-white"></tbody>
@@ -782,6 +786,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         const singleMediaData = DASHBOARD_DATA.singleMedia;
         const evSummary = DASHBOARD_DATA.evidenceSummary || {};
         const logsById = Object.fromEntries(verifiedLogsData.map(l => [l.collabId, l]));
+        const partnersById = Object.fromEntries(partnersData.map(p => [p.id, p]));
 
         document.getElementById('footerTimestamp').textContent = DASHBOARD_DATA.generatedAt;
         const eduTotal = partnersData.filter(p => p.isEducation).length;
@@ -816,6 +821,113 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 .replace(/</g, '&lt;')
                 .replace(/>/g, '&gt;')
                 .replace(/"/g, '&quot;');
+        }
+
+        const FILE_TYPE_PRIORITY = {
+            'Foto Dokumentasi': 0,
+            'Poster/Flyer': 1,
+            'Halaman PDF': 2,
+            'Screenshot Berita': 3,
+            'Screenshot Sosmed': 4,
+            'Screenshot Video/Web': 5
+        };
+
+        const tierMonogramGradient = {
+            'Tier 1': 'from-[#0A2463] to-[#1E56A0]',
+            'Tier 2': 'from-[#0369A1] to-[#0096C7]',
+            'Tier 3': 'from-[#C2410C] to-[#EA580C]',
+            'Tier 4A': 'from-[#5B21B6] to-[#7C3AED]'
+        };
+
+        function getPartnerInitials(name) {
+            const cleaned = String(name || 'MT').replace(/[^A-Za-z0-9\s]/g, ' ').trim();
+            const rawWords = cleaned.split(/\s+/).filter(Boolean);
+            const stop = new Set(['yayasan', 'pengurus', 'provinsi', 'kementerian', 'pusat', 'dinas', 'uptd', 'komunitas', 'penerbit', 'majelis', 'dan', 'di']);
+            const meaningful = rawWords.filter(w => !stop.has(w.toLowerCase()));
+            const pool = meaningful.length >= 2 ? meaningful : rawWords;
+            if (pool.length >= 2) {
+                return (pool[0][0] + pool[1][0]).toUpperCase();
+            }
+            const single = pool[0] || 'MT';
+            const caps = single.replace(/[^A-Z]/g, '');
+            if (caps.length >= 2) return caps.slice(0, 2);
+            return single.slice(0, 2).toUpperCase();
+        }
+
+        function renderPartnerLogo(partner, sizeMode = 'card') {
+            const p = partner || { name: 'Mitra YCIST', tier: 'Tier 1', logoPath: null };
+            const grad = tierMonogramGradient[p.tier] || tierMonogramGradient['Tier 1'];
+            const initials = escHtml(getPartnerInitials(p.name));
+            const sizeCls = sizeMode === 'modal'
+                ? 'w-14 h-14 sm:w-16 sm:h-16 rounded-2xl'
+                : (sizeMode === 'mini' ? 'w-8 h-8 rounded-lg' : 'w-12 h-12 rounded-xl');
+            const padCls = sizeMode === 'modal' ? 'p-2 shadow-md ring-2 ring-white/25' : (sizeMode === 'mini' ? 'p-1 border border-slate-200' : 'p-1.5 border border-slate-200/80 shadow-sm');
+            const monoText = sizeMode === 'modal' ? 'text-lg sm:text-xl ring-2 ring-white/30 shadow-md' : (sizeMode === 'mini' ? 'text-[10px]' : 'text-sm shadow-sm ring-1 ring-black/5');
+
+            if (p.logoPath) {
+                return `<div class="${sizeCls} bg-white ${padCls} flex items-center justify-center shrink-0 overflow-hidden"><img src="${escHtml(p.logoPath)}" alt="Logo ${escHtml(p.name)}" loading="lazy" decoding="async" class="w-full h-full object-contain"></div>`;
+            }
+            return `<div class="${sizeCls} bg-gradient-to-br ${grad} text-white font-extrabold tracking-wide ${monoText} flex items-center justify-center shrink-0" aria-label="Monogram ${escHtml(p.name)}">${initials}</div>`;
+        }
+
+        function getBestCollabThumbs(collabId, limit = 4) {
+            const files = (logsById[collabId]?.evidenceFiles) || [];
+            if (!files.length) return { thumbs: [], total: 0 };
+            const ranked = files.map((file, origIdx) => ({
+                file,
+                origIdx,
+                prio: FILE_TYPE_PRIORITY[file.file_type] ?? 9
+            }));
+            ranked.sort((a, b) => (a.prio - b.prio) || (a.origIdx - b.origIdx));
+            return { thumbs: ranked.slice(0, limit), total: files.length };
+        }
+
+        function getPartnerPreviewStrip(partner, limit = 3) {
+            const collabs = [...(partner.collaborations || [])].sort(
+                (a, b) => (b.dateSortKey || '').localeCompare(a.dateSortKey || '') || b.collabId.localeCompare(a.collabId)
+            );
+            const seenPaths = new Set();
+            const uniqueItems = [];
+            let totalLinks = 0;
+
+            collabs.forEach(c => {
+                totalLinks += (c.linkCount || 0);
+                const files = (logsById[c.collabId]?.evidenceFiles) || [];
+                files.forEach((file, origIdx) => {
+                    if (!file.relative_path || seenPaths.has(file.relative_path)) return;
+                    seenPaths.add(file.relative_path);
+                    uniqueItems.push({
+                        file,
+                        collabId: c.collabId,
+                        origIdx,
+                        dateSortKey: c.dateSortKey || '',
+                        prio: FILE_TYPE_PRIORITY[file.file_type] ?? 9
+                    });
+                });
+            });
+
+            uniqueItems.sort((a, b) =>
+                (a.prio - b.prio) || b.dateSortKey.localeCompare(a.dateSortKey) || (a.origIdx - b.origIdx)
+            );
+            return {
+                thumbs: uniqueItems.slice(0, limit),
+                totalFiles: uniqueItems.length,
+                totalLinks,
+                extraCount: Math.max(0, uniqueItems.length - limit)
+            };
+        }
+
+        function openCollabLightboxAt(collabId, origIdx, evt) {
+            if (evt) {
+                evt.stopPropagation();
+                evt.preventDefault();
+            }
+            const log = logsById[collabId];
+            if (!log || !log.evidenceFiles || !log.evidenceFiles.length) return;
+            activeEvidenceCollabId = collabId;
+            activeFileTypeFilter = 'ALL';
+            currentGalleryFiles = log.evidenceFiles;
+            openLightbox(origIdx);
         }
 
         function wrapLabel(str, maxLen = 16) {
@@ -1474,22 +1586,48 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             }
             notice.classList.add('hidden');
 
-            grid.innerHTML = filtered.map(p => `
+            grid.innerHTML = filtered.map(p => {
+                const prev = getPartnerPreviewStrip(p, 3);
+                const gridCols = prev.thumbs.length === 1 ? 'grid-cols-1' : (prev.thumbs.length === 2 ? 'grid-cols-2' : 'grid-cols-3');
+                const stripHtml = prev.thumbs.length > 0 ? `
+                    <div class="mt-3 pt-2.5 border-t border-[#F0F5FA]">
+                        <div class="flex items-center justify-between text-[11px] font-bold text-[#475569] mb-1.5">
+                            <span>Bukti Kolaborasi (${prev.totalFiles} file • ${prev.totalLinks} tautan)</span>
+                        </div>
+                        <div class="grid ${gridCols} gap-1.5">
+                            ${prev.thumbs.map((t, i) => `
+                                <div class="h-16 sm:h-[72px] rounded-lg overflow-hidden bg-slate-100 border border-slate-200/80 relative group/thumb">
+                                    <img src="${escHtml(t.file.relative_path)}" alt="${escHtml(t.file.caption)}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover/thumb:scale-105 transition duration-300">
+                                    ${(i === 2 && prev.extraCount > 0) ? `<div class="absolute inset-0 bg-[#0A2463]/70 text-white text-[11px] font-extrabold flex items-center justify-center backdrop-blur-[1px]">+${prev.extraCount} bukti</div>` : ''}
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                ` : `
+                    <div class="mt-3 pt-2.5 border-t border-[#F0F5FA]">
+                        <div class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5">🔒 Arsip internal tersanitasi (${prev.totalLinks} tautan)</div>
+                    </div>
+                `;
+                return `
                 <div onclick="openPartnerModal('${p.id}')" class="material-card p-4 sm:p-5 flex flex-col justify-between cursor-pointer hover:border-[#0096C7] min-w-0">
                     <div class="min-w-0">
-                        <div class="flex flex-wrap items-start justify-between gap-1.5 mb-2.5">
-                            <span class="px-2.5 py-0.5 rounded-md text-[11px] font-extrabold border ${tierBadgeClass[p.tier] || ''}">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
-                            <div class="flex flex-wrap items-center gap-1">
-                                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${recencyBadgeClass[p.activityStatus] || 'bg-slate-100 text-slate-700 border-slate-200'}">${escHtml(p.activityStatus)}</span>
-                                <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border ${evBadgeClass[p.evidence] || ''}">${p.evidence === 'THIN_SINGLE_SOURCE' ? '⚠️ BUKTI TIPIS' : (p.evidence === 'STRONG_MULTI_SOURCE' ? '✓ MULTI-SUMBER' : 'DUAL-SUMBER')}</span>
+                        <div class="flex items-start gap-3 mb-2">
+                            ${renderPartnerLogo(p, 'card')}
+                            <div class="min-w-0 flex-1">
+                                <div class="flex flex-wrap items-center gap-1 mb-1">
+                                    <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold border ${tierBadgeClass[p.tier] || ''}">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
+                                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border ${recencyBadgeClass[p.activityStatus] || 'bg-slate-100 text-slate-700 border-slate-200'}">${escHtml(p.activityStatus)}</span>
+                                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border ${evBadgeClass[p.evidence] || ''}">${p.evidence === 'THIN_SINGLE_SOURCE' ? '⚠️ BUKTI TIPIS' : (p.evidence === 'STRONG_MULTI_SOURCE' ? '✓ MULTI-SUMBER' : 'DUAL-SUMBER')}</span>
+                                </div>
+                                <h3 class="font-extrabold text-[#0A2463] text-[15px] sm:text-base leading-snug break-words">${escHtml(p.name)}</h3>
                             </div>
                         </div>
-                        <h3 class="font-extrabold text-[#0A2463] text-base leading-snug break-words">${escHtml(p.name)}</h3>
-                        ${p.parentEntity ? `<div class="mt-1 inline-block px-2 py-0.5 rounded bg-indigo-50 text-indigo-800 text-[11px] font-bold break-words">↳ Sub-unit: ${escHtml(p.parentEntity)}</div>` : ''}
-                        <div class="text-xs font-semibold text-[#64748B] mt-1 break-words">${escHtml(p.category)} • Penghubung: ${escHtml(p.connector)}</div>
-                        <p class="text-[13px] text-[#334155] mt-2.5 line-clamp-3 leading-relaxed break-words">${escHtml(p.description)}</p>
+                        ${p.parentEntity ? `<div class="mb-1 inline-block px-2 py-0.5 rounded bg-indigo-50 text-indigo-800 text-[11px] font-bold break-words">↳ Sub-unit: ${escHtml(p.parentEntity)}</div>` : ''}
+                        <div class="text-xs font-semibold text-[#64748B] mt-0.5 break-words">${escHtml(p.category)} • Penghubung: ${escHtml(p.connector)}</div>
+                        <p class="text-[13px] text-[#334155] mt-2 line-clamp-2 leading-relaxed break-words">${escHtml(p.description)}</p>
+                        ${stripHtml}
                     </div>
-                    <div class="mt-4 pt-3 border-t border-[#E6EEF8] flex items-center justify-between gap-2 text-xs">
+                    <div class="mt-3.5 pt-2.5 border-t border-[#E6EEF8] flex items-center justify-between gap-2 text-xs">
                         <div class="flex flex-col leading-tight min-w-0">
                             <span class="font-extrabold text-[#0A2463]">Terakhir: ${escHtml(p.lastCollab)}</span>
                             <span class="text-[#64748B] mt-0.5 text-[11px]">Awal: ${escHtml(p.start)}</span>
@@ -1497,7 +1635,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <span class="px-2.5 py-1 rounded-full bg-[#0A2463] text-white font-bold text-[11px] shrink-0">${p.logs} Log</span>
                     </div>
                 </div>
-            `).join('');
+            `;
+            }).join('');
         }
 
         const platformBadgeMeta = {
@@ -1543,6 +1682,25 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             return `<div class="${wrapCls}">${linkBtn}${fileBtn}</div>`;
         }
 
+        function renderLogMiniThumbs(collabId, isInternalArchive) {
+            const safeCid = escHtml(collabId);
+            const { thumbs, total } = getBestCollabThumbs(collabId, 3);
+            if (!total) {
+                return `<div class="inline-flex items-center gap-1 px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-800 text-[10px] font-bold">${isInternalArchive ? '🔒 Arsip internal tersanitasi' : 'Tanpa berkas visual'}</div>`;
+            }
+            const extra = total - thumbs.length;
+            return `
+                <div class="flex items-center gap-1.5 flex-wrap">
+                    ${thumbs.map(t => `
+                        <button type="button" onclick="openCollabLightboxAt('${safeCid}', ${t.origIdx}, event)" class="w-11 h-11 rounded-md overflow-hidden border border-slate-200 shadow-sm bg-slate-100 hover:border-[#0096C7] transition shrink-0 group" title="Perbesar: ${escHtml(t.file.caption)}">
+                            <img src="${escHtml(t.file.relative_path)}" alt="${escHtml(t.file.caption)}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-200">
+                        </button>
+                    `).join('')}
+                    ${extra > 0 ? `<button type="button" onclick="openEvidenceFilesModal('${safeCid}')" class="h-11 min-w-[36px] px-1.5 rounded-md bg-[#EBF4FC] hover:bg-[#1E56A0] text-[#0A2463] hover:text-white border border-[#BFD9F2] text-[11px] font-extrabold transition shrink-0" title="Lihat semua ${total} berkas bukti">+${extra}</button>` : ''}
+                </div>
+            `;
+        }
+
         function renderLogsTable() {
             const tbody = document.getElementById('logsTableBody');
             const mobWrap = document.getElementById('logsMobileCards');
@@ -1577,7 +1735,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             }
             notice.classList.add('hidden');
 
-            tbody.innerHTML = filtered.map(l => `
+            tbody.innerHTML = filtered.map(l => {
+                const partnerObj = partnersById[l.partnerId];
+                return `
                 <tr class="hover:bg-[#F8FAFC] transition">
                     <td class="px-4 py-3 align-top">
                         <span class="inline-block px-2 py-0.5 rounded bg-[#EBF2FA] text-[#0A2463] font-extrabold text-[11px]">${escHtml(l.collabId)}</span>
@@ -1587,18 +1747,27 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         <span class="inline-block px-2 py-0.5 rounded border text-[10px] font-extrabold ${tierBadgeClass[l.tier] || ''}">${escHtml(l.tier)}</span>
                         <div class="text-[11px] text-[#475569] mt-1">${escHtml(l.connector)}</div>
                     </td>
-                    <td class="px-4 py-3 align-top font-bold text-[#0F172A] break-words">${escHtml(l.partner)}</td>
+                    <td class="px-4 py-3 align-top">
+                        <button type="button" onclick="openPartnerModal('${escHtml(l.partnerId)}')" class="flex items-center gap-2.5 min-w-0 text-left group w-full">
+                            ${renderPartnerLogo(partnerObj, 'mini')}
+                            <span class="font-bold text-[#0F172A] group-hover:text-[#1E56A0] group-hover:underline break-words leading-snug">${escHtml(l.partner)}</span>
+                        </button>
+                    </td>
                     <td class="px-4 py-3 align-top">
                         <div class="font-bold text-[#0A2463] break-words">${escHtml(l.program)}</div>
                         <div class="text-[11px] text-[#475569] mt-0.5 break-words">${escHtml(l.type)}</div>
                     </td>
-                    <td class="px-4 py-3 align-top">
+                    <td class="px-4 py-3 align-top space-y-2">
+                        ${renderLogMiniThumbs(l.collabId, l.isInternalArchive)}
                         ${renderEvidenceButtons(l.collabId, l.linkCount || 0, l.fileCount || 0, l.isInternalArchive, false)}
                     </td>
                 </tr>
-            `).join('');
+            `;
+            }).join('');
 
-            mobWrap.innerHTML = filtered.map(l => `
+            mobWrap.innerHTML = filtered.map(l => {
+                const partnerObj = partnersById[l.partnerId];
+                return `
                 <div class="material-card p-4 space-y-2.5 min-w-0">
                     <div class="flex flex-wrap items-center justify-between gap-1.5">
                         <div class="flex flex-wrap items-center gap-1.5">
@@ -1608,14 +1777,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                         </div>
                         <span class="text-xs font-extrabold text-[#0A2463]">${escHtml(l.date)}</span>
                     </div>
-                    <div class="text-xs font-bold text-[#1E56A0] break-words">${escHtml(l.partner)}</div>
+                    <button type="button" onclick="openPartnerModal('${escHtml(l.partnerId)}')" class="flex items-center gap-2.5 min-w-0 text-left w-full">
+                        ${renderPartnerLogo(partnerObj, 'mini')}
+                        <span class="text-xs font-bold text-[#1E56A0] break-words leading-snug">${escHtml(l.partner)}</span>
+                    </button>
                     <h4 class="text-sm font-extrabold text-[#0F172A] leading-snug break-words">${escHtml(l.program)}</h4>
                     <p class="text-[13px] text-[#475569] leading-relaxed break-words">${escHtml(l.type)}</p>
-                    <div class="pt-1">
+                    <div class="pt-0.5 overflow-x-auto no-scrollbar">
+                        ${renderLogMiniThumbs(l.collabId, l.isInternalArchive)}
+                    </div>
+                    <div class="pt-0.5">
                         ${renderEvidenceButtons(l.collabId, l.linkCount || 0, l.fileCount || 0, l.isInternalArchive, true)}
                     </div>
                 </div>
-            `).join('');
+            `;
+            }).join('');
         }
 
         function renderSingleMediaTable() {
@@ -1668,13 +1844,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                 (a, b) => (b.dateSortKey || '').localeCompare(a.dateSortKey || '') || b.collabId.localeCompare(a.collabId)
             );
             document.getElementById('partnerModalHeader').innerHTML = `
-                <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
-                    <span class="px-2.5 py-0.5 rounded-md text-[11px] font-extrabold bg-white/15 text-white border border-white/25">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
-                    <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-[#00B4D8]/25 text-[#E0F2FE] border border-[#90E0EF]/40">${escHtml(p.evidence)}</span>
-                    ${p.parentEntity ? `<span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-indigo-500/30 text-indigo-100 border border-indigo-300/40">Induk: ${escHtml(p.parentEntity)}</span>` : ''}
+                <div class="flex items-start gap-3.5 sm:gap-4 min-w-0">
+                    ${renderPartnerLogo(p, 'modal')}
+                    <div class="min-w-0 flex-1">
+                        <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                            <span class="px-2.5 py-0.5 rounded-md text-[11px] font-extrabold bg-white/15 text-white border border-white/25">${escHtml(p.tier)} • ${escHtml(p.id)}</span>
+                            <span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-[#00B4D8]/25 text-[#E0F2FE] border border-[#90E0EF]/40">${escHtml(p.evidence)}</span>
+                            ${p.parentEntity ? `<span class="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-indigo-500/30 text-indigo-100 border border-indigo-300/40">Induk: ${escHtml(p.parentEntity)}</span>` : ''}
+                        </div>
+                        <h3 class="text-base sm:text-xl font-extrabold text-white leading-snug break-words">${escHtml(p.name)}</h3>
+                        <p class="text-xs text-[#CAF0F8] mt-1 break-words">Alias: ${escHtml(p.alias)} • Penghubung: ${escHtml(p.connector)}</p>
+                    </div>
                 </div>
-                <h3 class="text-lg sm:text-xl font-extrabold text-white leading-snug break-words">${escHtml(p.name)}</h3>
-                <p class="text-xs text-[#CAF0F8] mt-1 break-words">Alias: ${escHtml(p.alias)} • Penghubung: ${escHtml(p.connector)}</p>
             `;
             document.getElementById('partnerModalBody').innerHTML = `
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs">
@@ -1718,11 +1899,37 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                     <div>
                         <h4 class="font-extrabold text-[#0A2463] text-xs uppercase mb-2">PROGRAM / KETERKAITAN TERVERIFIKASI (${cards.length})</h4>
                         <div class="space-y-2.5">
-                            ${cards.map(c => `
+                            ${cards.map(c => {
+                                const { thumbs, total } = getBestCollabThumbs(c.collabId, 4);
+                                const safeCid = escHtml(c.collabId);
+                                const moreCnt = total - thumbs.length;
+                                const colsCls = moreCnt > 0 ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-2 sm:grid-cols-4';
+                                const thumbsStrip = total > 0 ? `
+                                    <div class="pt-1.5">
+                                        <div class="grid ${colsCls} gap-2">
+                                            ${thumbs.map(t => `
+                                                <button type="button" onclick="openCollabLightboxAt('${safeCid}', ${t.origIdx}, event)" class="group relative h-16 sm:h-20 rounded-lg overflow-hidden border border-slate-200 bg-slate-100 hover:border-[#0096C7] transition focus:outline-none focus:ring-2 focus:ring-[#0096C7]" title="Perbesar: ${escHtml(t.file.caption)}">
+                                                    <img src="${escHtml(t.file.relative_path)}" alt="${escHtml(t.file.caption)}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                                                </button>
+                                            `).join('')}
+                                            ${moreCnt > 0 ? `
+                                                <button type="button" onclick="openEvidenceFilesModal('${safeCid}')" class="h-16 sm:h-20 rounded-lg border border-[#BFD9F2] bg-[#EBF4FC] hover:bg-[#1E56A0] text-[#0A2463] hover:text-white font-extrabold text-xs flex flex-col items-center justify-center transition shadow-sm" title="Buka semua ${total} file bukti">
+                                                    <span>+${moreCnt}</span>
+                                                    <span class="text-[10px] font-bold opacity-90">lainnya</span>
+                                                </button>
+                                            ` : ''}
+                                        </div>
+                                    </div>
+                                ` : `
+                                    <div class="pt-1">
+                                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-semibold">🔒 Arsip internal tersanitasi — tanpa berkas visual publik</span>
+                                    </div>
+                                `;
+                                return `
                                 <div class="bg-[#F8FBFF] border border-[#BFD9F2] p-3.5 rounded-xl space-y-2 min-w-0">
                                     <div class="flex flex-wrap items-center justify-between gap-2">
                                         <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
-                                            <span class="px-2 py-0.5 rounded bg-[#0A2463] text-white font-extrabold">${escHtml(c.collabId)}</span>
+                                            <span class="px-2 py-0.5 rounded bg-[#0A2463] text-white font-extrabold">${safeCid}</span>
                                             <span class="px-2 py-0.5 rounded bg-white border border-[#DCE6F2] font-bold text-[#334155]">${escHtml(c.date)}</span>
                                             <span class="px-2 py-0.5 rounded border font-bold ${tierBadgeClass[c.tier] || ''}">${escHtml(c.tier)}</span>
                                         </div>
@@ -1730,8 +1937,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                                     </div>
                                     <div class="text-[13px] sm:text-xs font-extrabold text-[#0A2463] leading-snug break-words">${escHtml(c.program)}</div>
                                     <div class="text-xs text-[#475569] leading-relaxed break-words">${escHtml(c.type)}</div>
+                                    ${thumbsStrip}
                                 </div>
-                            `).join('')}
+                            `;
+                            }).join('')}
                         </div>
                     </div>
                 </div>
@@ -2012,37 +2221,52 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 
 def rewrite_payload_for_root(payload: Dict[str, Any]) -> Dict[str, Any]:
-    """Deep-copy payload and rewrite ./bukti_file/ paths for root ./index.html serving."""
+    """Deep-copy payload and rewrite ./bukti_file/ and ./logo_mitra/ paths for root ./index.html serving."""
     root_payload = copy.deepcopy(payload)
     for log in root_payload.get("logs", []):
         for f in log.get("evidenceFiles", []):
             rp = f.get("relative_path", "")
             assert rp.startswith("./bukti_file/"), f"Unexpected relative_path in {log.get('collabId')}: {rp}"
             f["relative_path"] = ROOT_BUKTI_PREFIX + rp[len("./bukti_file/"):]
+    for p in root_payload.get("partners", []):
+        lp = p.get("logoPath")
+        if lp:
+            assert lp.startswith("./logo_mitra/"), f"Unexpected logoPath in {p.get('id')}: {lp}"
+            p["logoPath"] = ROOT_LOGO_PREFIX + lp[len("./logo_mitra/"):]
     return root_payload
 
 
-def verify_case_sensitive_evidence_paths(payload: Dict[str, Any], base_dir: Path) -> int:
-    """Verify every evidence file path exists on disk with exact case-sensitive segment matching."""
-    verified = 0
+def assert_case_sensitive_relpath(base_dir: Path, rel_path: str, label: str) -> None:
+    """Walk every segment of rel_path under base_dir confirming exact case-sensitive match on disk."""
+    rel_clean = rel_path[2:] if rel_path.startswith("./") else rel_path
+    parts = [seg for seg in rel_clean.replace("\\", "/").split("/") if seg]
+    cur = base_dir
+    for part in parts:
+        entries = os.listdir(cur)
+        assert part in entries, f"Case/path mismatch for {label} segment '{part}' in '{cur}'"
+        cur = cur / part
+    assert cur.is_file() and cur.stat().st_size > 0, f"Invalid or empty asset file ({label}): {cur}"
+
+
+def verify_case_sensitive_evidence_paths(payload: Dict[str, Any], base_dir: Path) -> tuple[int, int]:
+    """Verify every evidence file and partner logo path exists on disk with exact case-sensitive matching."""
+    verified_files = 0
     for log in payload.get("logs", []):
         for f in log.get("evidenceFiles", []):
-            rp = f.get("relative_path", "")
-            rel_clean = rp[2:] if rp.startswith("./") else rp
-            parts = [seg for seg in rel_clean.replace("\\", "/").split("/") if seg]
-            cur = base_dir
-            for part in parts:
-                entries = os.listdir(cur)
-                assert part in entries, f"Case/path mismatch for {log.get('collabId')} segment '{part}' in '{cur}'"
-                cur = cur / part
-            assert cur.is_file() and cur.stat().st_size > 0, f"Invalid or empty evidence file: {cur}"
-            verified += 1
-    return verified
+            assert_case_sensitive_relpath(base_dir, f.get("relative_path", ""), str(log.get("collabId")))
+            verified_files += 1
+    verified_logos = 0
+    for p in payload.get("partners", []):
+        lp = p.get("logoPath")
+        if lp:
+            assert_case_sensitive_relpath(base_dir, lp, str(p.get("id")))
+            verified_logos += 1
+    return verified_files, verified_logos
 
 
-def render_and_validate_html(payload: Dict[str, Any], out_path: Path, base_dir: Path) -> int:
-    """Verify paths, inject payload JSON, check privacy tokens, and write HTML output."""
-    verified_count = verify_case_sensitive_evidence_paths(payload, base_dir)
+def render_and_validate_html(payload: Dict[str, Any], out_path: Path, base_dir: Path) -> tuple[int, int]:
+    """Verify asset paths, inject payload JSON, check privacy tokens, and write HTML output."""
+    verified_files, verified_logos = verify_case_sensitive_evidence_paths(payload, base_dir)
     payload_json = json.dumps(payload, ensure_ascii=False)
     html_out = HTML_TEMPLATE.replace("__DASHBOARD_PAYLOAD_JSON__", payload_json)
 
@@ -2051,22 +2275,26 @@ def render_and_validate_html(payload: Dict[str, Any], out_path: Path, base_dir: 
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(html_out, encoding="utf-8")
-    return verified_count
+    return verified_files, verified_logos
 
 
 def main() -> None:
     payload = build_dashboard_payload()
-    verified_sub = render_and_validate_html(payload, OUT_HTML, OUT_HTML.parent)
-    print(f"DASHBOARD_BUILT: {OUT_HTML} ({OUT_HTML.stat().st_size:,} bytes, verified_files={verified_sub})")
+    vf_sub, vl_sub = render_and_validate_html(payload, OUT_HTML, OUT_HTML.parent)
+    print(f"DASHBOARD_BUILT: {OUT_HTML} ({OUT_HTML.stat().st_size:,} bytes, verified_files={vf_sub}, verified_logos={vl_sub})")
 
     root_payload = rewrite_payload_for_root(payload)
     for log in root_payload.get("logs", []):
         for f in log.get("evidenceFiles", []):
             assert not f.get("relative_path", "").startswith("./bukti_file/"), "Unrewritten relative_path remained"
-    verified_root = render_and_validate_html(root_payload, ROOT_INDEX_HTML, ROOT)
+    for p in root_payload.get("partners", []):
+        lp = p.get("logoPath")
+        if lp:
+            assert not lp.startswith("./logo_mitra/"), "Unrewritten logoPath remained"
+    vf_root, vl_root = render_and_validate_html(root_payload, ROOT_INDEX_HTML, ROOT)
     root_html = ROOT_INDEX_HTML.read_text(encoding="utf-8")
     assert "<base " not in root_html.lower(), "Unexpected <base> tag found in root index.html"
-    print(f"ROOT_INDEX_BUILT: {ROOT_INDEX_HTML} ({ROOT_INDEX_HTML.stat().st_size:,} bytes, verified_files={verified_root})")
+    print(f"ROOT_INDEX_BUILT: {ROOT_INDEX_HTML} ({ROOT_INDEX_HTML.stat().st_size:,} bytes, verified_files={vf_root}, verified_logos={vl_root})")
 
 
 if __name__ == "__main__":

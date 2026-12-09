@@ -36,6 +36,8 @@ CURATED_COLLABS_FILE = WEB_SCRAPE_DIR / "curated_collaborations.json"
 AUDIT_2022_FILE = WEB_SCRAPE_DIR / "2026-12-08_audit_tahun_2022.json"
 ENRICHED_EVIDENCE_FILE = WEB_SCRAPE_DIR / "2026-12-09_deep_evidence_enriched.json"
 BUKTI_DIR = MASTER_DIR / "laporan_akhir" / "bukti_file"
+LOGO_DIR = MASTER_DIR / "laporan_akhir" / "logo_mitra"
+LOGO_MANIFEST_FILE = LOGO_DIR / "logo_manifest.json"
 PRE_RECHECK_FILE = MASTER_DIR / "pre_recheck_metrics.json"
 
 DEFAULT_STR = "TIDAK_TERCANTUM"
@@ -1395,15 +1397,39 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(log_rows)
 
-    # Build master_ycist.json with parent_entity, tier_summary, evidence_enrichment_summary & sanitization audit
+    # Load portable partner logos manifest if available
+    logo_manifest: Dict[str, Any] = {}
+    if LOGO_MANIFEST_FILE.exists():
+        logo_manifest = json.loads(LOGO_MANIFEST_FILE.read_text(encoding="utf-8"))
+
+    # Build master_ycist.json with parent_entity, logos, tier_summary, evidence_enrichment_summary & sanitization audit
     master_partners = []
+    verified_logos_count = 0
+    monogram_fallback_ids: List[str] = []
     for pr in profil_rows:
         p_obj: Dict[str, Any] = dict(pr)
         p_obj["tahun_terakhir"] = int(pr["tahun_terakhir"]) if str(pr["tahun_terakhir"]).isdigit() else 0
         p_obj["tahun_awal"] = int(pr["tahun_awal"]) if str(pr["tahun_awal"]).isdigit() else 0
         p_obj["parent_entity"] = parent_map.get(pr["nama_mitra"], None)
+        l_entry = logo_manifest.get(pr["partner_id"], {})
+        lp = l_entry.get("logo_path")
+        if lp and (MASTER_DIR / "laporan_akhir" / lp.lstrip("./")).exists():
+            p_obj["logo_path"] = lp
+            p_obj["logo_source_url"] = l_entry.get("logo_source_url")
+            verified_logos_count += 1
+        else:
+            p_obj["logo_path"] = None
+            p_obj["logo_source_url"] = None
+            monogram_fallback_ids.append(pr["partner_id"])
         p_obj["collaborations"] = collabs_by_partner.get(pr["partner_id"], [])
         master_partners.append(p_obj)
+
+    logo_enrichment_summary = {
+        "total_partners": len(master_partners),
+        "verified_logos_count": verified_logos_count,
+        "monogram_fallback_count": len(monogram_fallback_ids),
+        "monogram_fallback_ids": monogram_fallback_ids,
+    }
 
     tier_partner_cnt = Counter(r["tier_relasi"] for r in profil_rows)
     tier_log_cnt = Counter(r["tier_relasi"] for r in log_rows)
@@ -1513,6 +1539,7 @@ def main() -> None:
             "thin_single_source_partners": sum(1 for r in profil_rows if r["tingkat_bukti"] == "THIN_SINGLE_SOURCE"),
         },
         "evidence_enrichment_summary": evidence_enrichment_summary,
+        "logo_enrichment_summary": logo_enrichment_summary,
         "ycist_profile": ycist_profile,
         "partners": master_partners,
         "single_coverage_media": gemini_data["single_coverage_media"],
@@ -1568,6 +1595,9 @@ def main() -> None:
     if enriched_items:
         laporan_dir = MASTER_DIR / "laporan_akhir"
         for p in master_partners:
+            if p.get("logo_path"):
+                lfp = laporan_dir / p["logo_path"].lstrip("./")
+                assert lfp.exists() and lfp.stat().st_size > 0, f"Missing or empty logo file: {lfp}"
             for c in p["collaborations"]:
                 for ef in c.get("evidence_files", []):
                     rp = laporan_dir / ef["relative_path"].lstrip("./")

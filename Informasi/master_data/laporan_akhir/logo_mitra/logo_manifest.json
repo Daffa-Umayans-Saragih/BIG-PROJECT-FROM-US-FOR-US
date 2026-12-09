@@ -1,0 +1,370 @@
+{
+  "MTR-001": {
+    "nama_mitra": "MIMPI Movement",
+    "logo_path": "./logo_mitra/MTR-001.png",
+    "logo_source_url": "https://www.instagram.com/mimpimovement/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-002": {
+    "nama_mitra": "Aequum Health Ltd",
+    "logo_path": "./logo_mitra/MTR-002.png",
+    "logo_source_url": "https://www.instagram.com/aequum.health.ltd/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-003": {
+    "nama_mitra": "Komisi X DPR RI",
+    "logo_path": "./logo_mitra/MTR-003.png",
+    "logo_source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Coat_of_arms_of_the_People%27s_Representative_Council_of_Indonesia.svg/330px-Coat_of_arms_of_the_People%27s_Representative_Council_of_Indonesia.svg.png",
+    "logo_source_type": "wikimedia",
+    "width": 256,
+    "height": 244
+  },
+  "MTR-004": {
+    "nama_mitra": "Yayasan Perguruan Sultan Iskandar Muda",
+    "logo_path": "./logo_mitra/MTR-004.png",
+    "logo_source_url": "https://ypsim.com/apple-icon.png?e903f129d94767af",
+    "logo_source_type": "website",
+    "width": 180,
+    "height": 180
+  },
+  "MTR-005": {
+    "nama_mitra": "King's College London ASEAN Society",
+    "logo_path": null,
+    "logo_source_url": null,
+    "logo_source_type": "monogram_fallback",
+    "width": 0,
+    "height": 0
+  },
+  "MTR-006": {
+    "nama_mitra": "Nusantara Innovation Forum",
+    "logo_path": "./logo_mitra/MTR-006.png",
+    "logo_source_url": "https://static.wixstatic.com/media/797653_09fd79a6a5e64ea0a3c142fee7b059f3~mv2.png/v1/fill/w_156,h_45,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo.png",
+    "logo_source_type": "website",
+    "width": 156,
+    "height": 45
+  },
+  "MTR-007": {
+    "nama_mitra": "SabangMerauke",
+    "logo_path": "./logo_mitra/MTR-007.png",
+    "logo_source_url": "https://www.instagram.com/sabangmerauke/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-008": {
+    "nama_mitra": "INKI Association",
+    "logo_path": "./logo_mitra/MTR-008.png",
+    "logo_source_url": "https://www.instagram.com/inki.association/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-009": {
+    "nama_mitra": "Universitas Satya Terra Bhinneka",
+    "logo_path": "./logo_mitra/MTR-009.png",
+    "logo_source_url": "https://satyaterrabhinneka.ac.id/assets/img/logo-universitas-satya-terra-bhinneka.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 67
+  },
+  "MTR-010": {
+    "nama_mitra": "Kementerian Pemuda dan Olahraga RI",
+    "logo_path": "./logo_mitra/MTR-010.png",
+    "logo_source_url": "https://www.kemenpora.go.id/assets/img/logo.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 129
+  },
+  "MTR-011": {
+    "nama_mitra": "Duta Muda Indonesia",
+    "logo_path": "./logo_mitra/MTR-011.png",
+    "logo_source_url": "https://www.instagram.com/officialdutamudasumut/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-012": {
+    "nama_mitra": "Majelis Permusyawaratan Rakyat RI",
+    "logo_path": "./logo_mitra/MTR-012.png",
+    "logo_source_url": "https://www.mpr.go.id/img/new-logo-mpr.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 247
+  },
+  "MTR-013": {
+    "nama_mitra": "Indika Foundation",
+    "logo_path": "./logo_mitra/MTR-013.png",
+    "logo_source_url": "https://indikafoundation.org/assets/logo-if-blue.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 74
+  },
+  "MTR-014": {
+    "nama_mitra": "Campaign.com",
+    "logo_path": "./logo_mitra/MTR-014.png",
+    "logo_source_url": "https://campaign.com/_next/image?url=https%3A%2F%2Fcdn.campaign.com%2Fcampaign%2F1763439865164_CampaignforGoodLogo0112.png&w=384&q=75",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 74
+  },
+  "MTR-015": {
+    "nama_mitra": "PeaceGeneration Indonesia",
+    "logo_path": "./logo_mitra/MTR-015.png",
+    "logo_source_url": "https://peacegen.id/themes/peacegen/assets/images/logo.svg",
+    "logo_source_type": "website",
+    "width": 127,
+    "height": 128
+  },
+  "MTR-016": {
+    "nama_mitra": "Yayasan Dunia Lebih Baik",
+    "logo_path": "./logo_mitra/MTR-016.png",
+    "logo_source_url": "https://www.dunialebihbaik.org/wp-content/uploads/2020/06/cropped-logo-for-ico-180x180.png",
+    "logo_source_type": "website",
+    "width": 160,
+    "height": 160
+  },
+  "MTR-017": {
+    "nama_mitra": "Pusat Data dan Teknologi Informasi Kemendikdasmen",
+    "logo_path": "./logo_mitra/MTR-017.png",
+    "logo_source_url": "https://pusdatin.kemendikdasmen.go.id/_next/image?url=%2Flogo-footer.png&w=1920&q=75",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 134
+  },
+  "MTR-018": {
+    "nama_mitra": "Centre for RISE Universitas Satya Terra Bhinneka",
+    "logo_path": "./logo_mitra/MTR-018.png",
+    "logo_source_url": "https://www.instagram.com/rise.stbhinneka/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-019": {
+    "nama_mitra": "Sustainability Living Lab Universitas Satya Terra Bhinneka",
+    "logo_path": "./logo_mitra/MTR-019.png",
+    "logo_source_url": "https://www.instagram.com/sll.stbhinneka/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-020": {
+    "nama_mitra": "Climate-U",
+    "logo_path": "./logo_mitra/MTR-020.png",
+    "logo_source_url": "https://static.wixstatic.com/media/f81108_3a3c4371da55479ea5dd0049163733e6~mv2.png/v1/fill/w_271,h_100,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1a%20TUCC_Logo_Main%20logo%20-%20Full%20Colour.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 96
+  },
+  "MTR-021": {
+    "nama_mitra": "Diktisaintek Berdampak (Kemdiktisaintek)",
+    "logo_path": "./logo_mitra/MTR-021.png",
+    "logo_source_url": "https://www.instagram.com/kemdiktisaintek.ri/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-022": {
+    "nama_mitra": "Healing Space Universitas Satya Terra Bhinneka",
+    "logo_path": "./logo_mitra/MTR-022.png",
+    "logo_source_url": "https://www.instagram.com/stbhinneka.healingspace/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-023": {
+    "nama_mitra": "Beneran Indonesia",
+    "logo_path": "./logo_mitra/MTR-023.png",
+    "logo_source_url": "https://img1.wsimg.com/isteam/ip/581e8267-d1bf-424a-a21a-2c6fbd6b3cc9/Logo%20Beneran%20Indonesia.png/:/rs=h:43,cg:true,m/qt=q:95",
+    "logo_source_type": "website",
+    "width": 131,
+    "height": 39
+  },
+  "MTR-024": {
+    "nama_mitra": "Dinas Kebudayaan, Pariwisata dan Ekonomi Kreatif Provinsi Sumatera Utara",
+    "logo_path": "./logo_mitra/MTR-024.png",
+    "logo_source_url": "https://www.instagram.com/disbudparekrafsumut/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-025": {
+    "nama_mitra": "UPTD Museum Negeri Sumatera Utara",
+    "logo_path": "./logo_mitra/MTR-025.png",
+    "logo_source_url": "https://www.instagram.com/museumsumut.official/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  },
+  "MTR-026": {
+    "nama_mitra": "Pengurus Provinsi Perbasi Sumatera Utara",
+    "logo_path": "./logo_mitra/MTR-026.png",
+    "logo_source_url": "https://perbasi.or.id/assets/images/perbasi/logo167x167.png",
+    "logo_source_type": "website",
+    "width": 117,
+    "height": 166
+  },
+  "MTR-027": {
+    "nama_mitra": "SMP IT Khairul Imam Medan",
+    "logo_path": "./logo_mitra/MTR-027.png",
+    "logo_source_url": "https://www.sit-khairulimam.sch.id/logo.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 242
+  },
+  "MTR-028": {
+    "nama_mitra": "SMA Muhammadiyah 02 Medan",
+    "logo_path": "./logo_mitra/MTR-028.png",
+    "logo_source_url": "https://smamdamedan.sch.id/wp-content/uploads/2023/02/Logo_Smamda-removebg-preview.png",
+    "logo_source_type": "website",
+    "width": 212,
+    "height": 213
+  },
+  "MTR-029": {
+    "nama_mitra": "Universitas Sumatera Utara",
+    "logo_path": "./logo_mitra/MTR-029.png",
+    "logo_source_url": "https://www.usu.ac.id/images/compressed/logos/logo-usu.webp?w=64&q=75",
+    "logo_source_type": "website",
+    "width": 128,
+    "height": 128
+  },
+  "MTR-030": {
+    "nama_mitra": "Universitas Negeri Medan",
+    "logo_path": "./logo_mitra/MTR-030.png",
+    "logo_source_url": "https://unimed.ac.id/themes/unimed-template/assets/logo_panjang.svg",
+    "logo_source_type": "website",
+    "width": 185,
+    "height": 56
+  },
+  "MTR-031": {
+    "nama_mitra": "Universitas Methodist Indonesia",
+    "logo_path": "./logo_mitra/MTR-031.png",
+    "logo_source_url": "https://commons.wikimedia.org/wiki/File:Logo_Universitas_Methodist_Indonesia.jpg",
+    "logo_source_type": "wikimedia",
+    "width": 243,
+    "height": 256
+  },
+  "MTR-032": {
+    "nama_mitra": "Analisadaily.com",
+    "logo_path": "./logo_mitra/MTR-032.png",
+    "logo_source_url": "https://analisadaily.com/images/logo.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 53
+  },
+  "MTR-033": {
+    "nama_mitra": "RMOLSUMUT.ID",
+    "logo_path": null,
+    "logo_source_url": null,
+    "logo_source_type": "monogram_fallback",
+    "width": 0,
+    "height": 0
+  },
+  "MTR-034": {
+    "nama_mitra": "iNewsMedan.id",
+    "logo_path": "./logo_mitra/MTR-034.png",
+    "logo_source_url": "https://static.inews.id/images/favicon/apple-icon.png",
+    "logo_source_type": "website",
+    "width": 192,
+    "height": 192
+  },
+  "MTR-035": {
+    "nama_mitra": "LensaMedan",
+    "logo_path": null,
+    "logo_source_url": null,
+    "logo_source_type": "monogram_fallback",
+    "width": 0,
+    "height": 0
+  },
+  "MTR-036": {
+    "nama_mitra": "Kitakini News",
+    "logo_path": "./logo_mitra/MTR-036.png",
+    "logo_source_url": "https://www.kitakininews.co.id/assets/icon-menu.png",
+    "logo_source_type": "website",
+    "width": 48,
+    "height": 43
+  },
+  "MTR-037": {
+    "nama_mitra": "Kingston School Medan",
+    "logo_path": "./logo_mitra/MTR-037.png",
+    "logo_source_url": "https://kingston-school.com/wp-content/uploads/2020/07/Logo-Kingston-School-White.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 60
+  },
+  "MTR-038": {
+    "nama_mitra": "PrimeOne School Medan",
+    "logo_path": "./logo_mitra/MTR-038.png",
+    "logo_source_url": "https://www.pos.sch.id/pos_media/2024/11/LOGO-POS.webp",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 65
+  },
+  "MTR-039": {
+    "nama_mitra": "SMA Negeri 1 Medan",
+    "logo_path": "./logo_mitra/MTR-039.png",
+    "logo_source_url": "https://smanegeri1medan.sch.id/wp-content/uploads/2025/05/cropped-logo-2-oke.png",
+    "logo_source_type": "website",
+    "width": 256,
+    "height": 254
+  },
+  "MTR-040": {
+    "nama_mitra": "SMA Negeri 13 Medan",
+    "logo_path": "./logo_mitra/MTR-040.png",
+    "logo_source_url": "https://sman13medan.sch.id/storage/01J7A31AN0T2TWGTA56HZCKK0S.png",
+    "logo_source_type": "website",
+    "width": 186,
+    "height": 172
+  },
+  "MTR-041": {
+    "nama_mitra": "SMA Negeri 8 Medan",
+    "logo_path": "./logo_mitra/MTR-041.png",
+    "logo_source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/573-SMAN_8_MEDAN.png/330px-573-SMAN_8_MEDAN.png",
+    "logo_source_type": "wikimedia",
+    "width": 221,
+    "height": 256
+  },
+  "MTR-042": {
+    "nama_mitra": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi RI",
+    "logo_path": "./logo_mitra/MTR-042.png",
+    "logo_source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg/330px-Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg.png",
+    "logo_source_type": "wikimedia",
+    "width": 253,
+    "height": 256
+  },
+  "MTR-043": {
+    "nama_mitra": "Komunitas ARMY Medan",
+    "logo_path": null,
+    "logo_source_url": null,
+    "logo_source_type": "monogram_fallback",
+    "width": 0,
+    "height": 0
+  },
+  "MTR-044": {
+    "nama_mitra": "Tanoto Foundation",
+    "logo_path": "./logo_mitra/MTR-044.png",
+    "logo_source_url": "https://www.tanotofoundation.org/wp-content/uploads/2025/01/white-logo-header.png",
+    "logo_source_type": "website",
+    "width": 177,
+    "height": 64
+  },
+  "MTR-045": {
+    "nama_mitra": "Penerbit Buku Kompas",
+    "logo_path": "./logo_mitra/MTR-045.png",
+    "logo_source_url": "https://buku.kompas.id/_nuxt/new-kompas-icon-white.TY5AB1Hv.svg",
+    "logo_source_type": "website",
+    "width": 125,
+    "height": 124
+  },
+  "MTR-046": {
+    "nama_mitra": "Lions Club Medan Lestari",
+    "logo_path": "./logo_mitra/MTR-046.png",
+    "logo_source_url": "https://www.instagram.com/lcmlestari/",
+    "logo_source_type": "instagram",
+    "width": 150,
+    "height": 150
+  }
+}
